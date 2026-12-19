@@ -1,6 +1,6 @@
 # Today’s Arrival / 本日入荷
 
-Generated: 2026-12-19 03:29 UTC
+Generated: 2026-12-19 10:28 UTC
 Source registry: intake/sources.md
 
 ## Junk drawer / 杂物箱
@@ -11,7 +11,7 @@ From: Wikimedia Commons To: fivsevn devlog.fivsevn.com> Date: 2026-12-19 Subject
 
 ### Daily Field Sample / 今日野采样本
 
-Daily Field Sample / 今日野采样本 Scientific name / 学名: Euderces auricaudus Giesbert & Chemsak, 1997 Taxonomy / 分类: Animalia / Arthropoda / Insecta / Coleoptera / Cerambycidae Source / 来源: GBIF Search / 搜索: Google · COL
+Daily Field Sample / 今日野采样本 Scientific name / 学名: Hemiloapis ybyra Galileo & Martins, 2004 Taxonomy / 分类: Animalia / Arthropoda / Insecta / Coleoptera / Cerambycidae Source / 来源: GBIF Search / 搜索: Google · COL
 
 ## On the shelf / 本日上架
 
@@ -21,7 +21,7 @@ Daily Field Sample / 今日野采样本 Scientific name / 学名: Euderces auric
 Source: URL-only source / 仅网址源
 URL: https://upstract.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -31,7 +31,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://worldsofjournalism.org/
 Source meta: institutional · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -41,7 +41,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.journalism.co.uk/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -51,7 +51,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cjr.org/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -61,7 +61,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.map.news/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -71,7 +71,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.eurotopics.net/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -81,7 +81,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.smartnews.com/en
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -91,7 +91,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.biasly.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -101,7 +101,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.improvethenews.org/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -111,7 +111,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.readtangle.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -121,7 +121,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.theflipside.io/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -131,7 +131,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://adfontesmedia.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -141,7 +141,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.allsides.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -151,7 +151,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ground.news/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -161,7 +161,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://tophub.today
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -171,7 +171,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://zhaoolee.com/garss/#/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -181,7 +181,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.buzzing.cc
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -191,7 +191,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://realtime.info
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -201,7 +201,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://newsnow.busiyi.world
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -211,7 +211,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.newsnow.co.uk/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -221,7 +221,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.yahoo.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -231,7 +231,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.google.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -242,7 +242,7 @@ Source: Mediagazer
 Published: 2026-12-19 03:05 UTC
 URL: https://mediagazer.com/261218/p12#a261218p12
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mediagazer [media_lens] https://mediagazer.com/261218/p12#a261218p12
@@ -254,7 +254,7 @@ Source: Mediagazer
 Published: 2026-12-18 23:45 UTC
 URL: https://mediagazer.com/261218/p11#a261218p11
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mediagazer [media_lens] https://mediagazer.com/261218/p11#a261218p11
@@ -266,7 +266,7 @@ Source: Mediagazer
 Published: 2026-12-18 21:40 UTC
 URL: https://mediagazer.com/261218/p10#a261218p10
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mediagazer [media_lens] https://mediagazer.com/261218/p10#a261218p10
@@ -278,7 +278,7 @@ Source: Mediagazer
 Published: 2026-12-18 20:50 UTC
 URL: https://mediagazer.com/261218/p9#a261218p9
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mediagazer [media_lens] https://mediagazer.com/261218/p9#a261218p9
@@ -290,7 +290,7 @@ Source: Mediagazer
 Published: 2026-12-18 19:20 UTC
 URL: https://mediagazer.com/261218/p8#a261218p8
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mediagazer [media_lens] https://mediagazer.com/261218/p8#a261218p8
@@ -302,7 +302,7 @@ Source: Mediagazer
 Published: 2026-12-18 18:35 UTC
 URL: https://mediagazer.com/261218/p7#a261218p7
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mediagazer [media_lens] https://mediagazer.com/261218/p7#a261218p7
@@ -314,7 +314,7 @@ Source: Nieman Journalism Lab
 Published: 2026-12-18 15:33 UTC
 URL: https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Journalism Lab [media_lens] https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot/
@@ -326,7 +326,7 @@ Source: Nieman Journalism Lab
 Published: 2026-12-18 15:33 UTC
 URL: https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Journalism Lab [media_lens] https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail/
@@ -338,7 +338,7 @@ Source: Nieman Journalism Lab
 Published: 2026-12-18 15:33 UTC
 URL: https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Journalism Lab [media_lens] https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/
@@ -350,7 +350,7 @@ Source: Nieman Journalism Lab
 Published: 2026-12-18 15:33 UTC
 URL: https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Journalism Lab [media_lens] https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested/
@@ -362,7 +362,7 @@ Source: Nieman Journalism Lab
 Published: 2026-12-18 15:33 UTC
 URL: https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Journalism Lab [media_lens] https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve/
@@ -374,7 +374,7 @@ Source: Nieman Journalism Lab
 Published: 2026-12-18 15:33 UTC
 URL: https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Journalism Lab [media_lens] https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance/
@@ -386,7 +386,7 @@ Source: Press Gazette
 Published: 2026-12-18 12:45 UTC
 URL: https://pressgazette.co.uk/news/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Press Gazette [media_lens] https://pressgazette.co.uk/news/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories/
@@ -398,7 +398,7 @@ Source: Poynter
 Published: 2026-12-18 12:30 UTC
 URL: https://www.poynter.org/commentary/2026/2026-year-in-media-poynter-report/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Poynter [media_lens] https://www.poynter.org/commentary/2026/2026-year-in-media-poynter-report/
@@ -410,7 +410,7 @@ Source: Press Gazette
 Published: 2026-12-18 10:00 UTC
 URL: https://pressgazette.co.uk/news/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Press Gazette [media_lens] https://pressgazette.co.uk/news/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer/
@@ -422,7 +422,7 @@ Source: Press Gazette
 Published: 2026-12-17 16:04 UTC
 URL: https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Press Gazette [media_lens] https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/
@@ -434,7 +434,7 @@ Source: Poynter
 Published: 2026-12-17 12:30 UTC
 URL: https://www.poynter.org/commentary/2026/journalists-jailed-worldwide-cpj-2026/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Poynter [media_lens] https://www.poynter.org/commentary/2026/journalists-jailed-worldwide-cpj-2026/
@@ -446,7 +446,7 @@ Source: Poynter
 Published: 2026-12-17 12:00 UTC
 URL: https://www.poynter.org/from-the-institute/2026/poynter-backs-child-welfare-investigations-with-40000-in-grants/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Poynter [media_lens] https://www.poynter.org/from-the-institute/2026/poynter-backs-child-welfare-investigations-with-40000-in-grants/
@@ -458,7 +458,7 @@ Source: Press Gazette
 Published: 2026-12-17 11:40 UTC
 URL: https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Press Gazette [media_lens] https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/
@@ -470,7 +470,7 @@ Source: Poynter
 Published: 2026-12-17 11:30 UTC
 URL: https://www.poynter.org/fact-checking/2026/were-jesus-mary-joseph-refugees-immigrants-james-talarico/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Poynter [media_lens] https://www.poynter.org/fact-checking/2026/were-jesus-mary-joseph-refugees-immigrants-james-talarico/
@@ -482,7 +482,7 @@ Source: Press Gazette
 Published: 2026-12-17 11:00 UTC
 URL: https://pressgazette.co.uk/news-leaders/city-am-heads-for-second-year-in-profit-as-two-thirds-of-revenue-now-non-print/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Press Gazette [media_lens] https://pressgazette.co.uk/news-leaders/city-am-heads-for-second-year-in-profit-as-two-thirds-of-revenue-now-non-print/
@@ -494,7 +494,7 @@ Source: Press Gazette
 Published: 2026-12-16 14:35 UTC
 URL: https://pressgazette.co.uk/news/government-calls-for-massive-expansion-in-bbc-local-digital-news-output/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Press Gazette [media_lens] https://pressgazette.co.uk/news/government-calls-for-massive-expansion-in-bbc-local-digital-news-output/
@@ -506,7 +506,7 @@ Source: Poynter
 Published: 2026-12-16 12:30 UTC
 URL: https://www.poynter.org/commentary/2026/trump-bbc-lawsuit-deposition-jan-6/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Poynter [media_lens] https://www.poynter.org/commentary/2026/trump-bbc-lawsuit-deposition-jan-6/
@@ -518,7 +518,7 @@ Source: Poynter
 Published: 2026-12-16 12:00 UTC
 URL: https://www.poynter.org/educators-students/2026/community-college-student-journalism-local-news/
 Source meta: specialist_media · specialist · R4 · P5 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Poynter [media_lens] https://www.poynter.org/educators-students/2026/community-college-student-journalism-local-news/
@@ -530,7 +530,7 @@ Source: Nieman Reports
 Published: 2026-12-15 13:00 UTC
 URL: https://niemanreports.org/journalism-in-gaza-youth-gen-z-media-war-journalism-students/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Reports [media_lens] https://niemanreports.org/journalism-in-gaza-youth-gen-z-media-war-journalism-students/
@@ -542,7 +542,7 @@ Source: Nieman Reports
 Published: 2026-12-07 13:00 UTC
 URL: https://niemanreports.org/dick-tofel-nonprofit-journalism-propublica-funding-investigative-journalism-ai/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Reports [media_lens] https://niemanreports.org/dick-tofel-nonprofit-journalism-propublica-funding-investigative-journalism-ai/
@@ -554,7 +554,7 @@ Source: Nieman Reports
 Published: 2026-12-01 17:42 UTC
 URL: https://niemanreports.org/battle-for-harvard-university-trump-lawsuit-nieman-fellows-arte-tv-documentary-alan-garber/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Reports [media_lens] https://niemanreports.org/battle-for-harvard-university-trump-lawsuit-nieman-fellows-arte-tv-documentary-alan-garber/
@@ -566,7 +566,7 @@ Source: Nieman Reports
 Published: 2026-11-23 13:00 UTC
 URL: https://niemanreports.org/documentarian-errol-morris-documentary-director-elizabeth-holmes-you-can-see-everything-nathan-fielder-thin-blue-line-shoah/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Reports [media_lens] https://niemanreports.org/documentarian-errol-morris-documentary-director-elizabeth-holmes-you-can-see-everything-nathan-fielder-thin-blue-line-shoah/
@@ -578,7 +578,7 @@ Source: Nieman Reports
 Published: 2026-11-11 13:00 UTC
 URL: https://niemanreports.org/local-news-detroit-michigan-public-media-sarah-alvarez-founder-ceo-community-needs-foreclosures-outlier-media-documenters-city-bureau-chicago/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Reports [media_lens] https://niemanreports.org/local-news-detroit-michigan-public-media-sarah-alvarez-founder-ceo-community-needs-foreclosures-outlier-media-documenters-city-bureau-chicago/
@@ -590,7 +590,7 @@ Source: Nieman Reports
 Published: 2026-10-27 15:19 UTC
 URL: https://niemanreports.org/2026-us-midterms-talarico-abul-el-sayed-nieman-fellowship-nieman-foundation-political-journalism-senate-congress-polling-trump-putin-iran-russia-ukraine/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nieman Reports [media_lens] https://niemanreports.org/2026-us-midterms-talarico-abul-el-sayed-nieman-fellowship-nieman-foundation-political-journalism-senate-congress-polling-trump-putin-iran-russia-ukraine/
@@ -603,7 +603,7 @@ With the first U.S. midterm elections since President Donald Trump’s return to
 Source: URL-only source / 仅网址源
 URL: https://scroll.in/latest
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -613,7 +613,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.dawn.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -623,7 +623,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.koreaherald.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -633,7 +633,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.thejakartapost.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -643,7 +643,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.straitstimes.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -653,7 +653,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://timesofindia.indiatimes.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -663,7 +663,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://www.infzm.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -673,7 +673,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://weekly.caixin.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -683,7 +683,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.caixin.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -693,7 +693,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.zaobao.com.sg/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -703,7 +703,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.tokyo-np.co.jp/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -713,7 +713,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.nikkei.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -723,7 +723,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://mainichi.jp/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -733,7 +733,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.asahi.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -743,7 +743,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.yomiuri.co.jp/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -753,7 +753,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.liberation.fr/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -763,7 +763,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.lefigaro.fr/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -773,7 +773,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.lemonde.fr/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -783,7 +783,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.sueddeutsche.de/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -793,7 +793,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.faz.net/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -803,7 +803,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.thetimes.co.uk/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -813,7 +813,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.usatoday.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -823,7 +823,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.africanews.com/
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -833,7 +833,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.euronews.com/news
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -843,7 +843,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www3.nhk.or.jp/news/
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -853,7 +853,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cbc.ca/news/world
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -863,7 +863,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cgtn.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -873,7 +873,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.trtworld.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -883,7 +883,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.france24.com/en/
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -893,7 +893,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cbsnews.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -903,7 +903,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bbc.com/
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -913,7 +913,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.ansa.it/english/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -923,7 +923,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://efe.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -933,7 +933,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://www.xinhuanet.com/english/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -943,7 +943,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://tass.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -953,7 +953,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.jiji.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -963,7 +963,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://english.kyodonews.net/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -973,7 +973,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.dpa.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -983,7 +983,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.afp.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -993,7 +993,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://apnews.com/hub/us-news
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -1003,7 +1003,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://apnews.com/hub/world-news
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -1013,7 +1013,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://apnews.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -1023,7 +1023,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reuters.com/world/us/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -1033,7 +1033,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reuters.com/world/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -1043,580 +1043,926 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reuters.com/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
 Source homepage / 来源主页
 
-### South Korea’s President Lee appoints new spy chief, unification minister
-Source: The Straits Times – Asia
-Published: 2026-12-19 03:25 UTC
-URL: https://www.straitstimes.com/asia/east-asia/south-koreas-president-lee-appoints-new-spy-chief-unification-minister
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/east-asia/south-koreas-president-lee-appoints-new-spy-chief-unification-minister
-
-The appointments went ahead after an opposition boycott kept the National Assembly from filing reports on the hearings.
-
-### Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido
+### Ecuador floods kill 11, 12 missing amid El Nino storms
 Source: South China Morning Post
-Published: 2026-12-19 03:20 UTC
-URL: https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido
+Published: 2026-12-19 10:24 UTC
+URL: https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: South China Morning Post [global_news] https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido
+Attribution: South China Morning Post [global_news] https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms
 
-A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency said. The Japan Meteorological Agency later issued a “megaquake” advisory for Hokkaido and six other prefectures on Japan’s northeastern coast, urging residents to exercise extra caution for about a week. The agency said the quake struck on Friday night off Hokkaido’s eastern coast with a preliminary...
+At least 11 people died and 12 more were missing on Friday after intense flooding hit the western Ecuadorian towns of San Vicente and Manta, according to emergency services. Ecuador has been under a state of emergency since Sunday, following a decision from President Daniel Noboa over intense rainfall and flooding linked to El Nino storms. “Over the course of the day we’ve recovered nine people, all of whom were found deceased. We still have 12 missing,” Abad Leones, the chief firefighter for...
 
-### UN-Generalsekretär: UN-Sicherheitsrat findet keine Nachfolge für Generalsekretär Guterres
+### Malaysia imposes price controls on 14 items over Christmas period
+Source: The Straits Times – Asia
+Published: 2026-12-19 10:20 UTC
+URL: https://www.straitstimes.com/asia/se-asia/malaysia-imposes-price-controls-on-14-items-over-christmas-period
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/se-asia/malaysia-imposes-price-controls-on-14-items-over-christmas-period
+
+Wholesalers and retailers in Malaysia would not be allowed to sell listed items above the gazetted maximum prices under the scheme.
+
+### Bei Bramsche: A1 nach Lastwagen-Unfall voll gesperrt
 Source: Die Zeit
-Published: 2026-12-19 03:18 UTC
-URL: https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-sicherheitsrat-catherine-pollard-antonio-guterres
+Published: 2026-12-19 10:16 UTC
+URL: https://www.zeit.de/news/2026-12/19/a1-nach-lastwagen-unfall-voll-gesperrt
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Die Zeit [global_news] https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-sicherheitsrat-catherine-pollard-antonio-guterres
+Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/a1-nach-lastwagen-unfall-voll-gesperrt
 
-António Guterres räumt in elf Tagen seinen Posten als UN-Generalsekretär. Der Sicherheitsrat ist sich über seine Nachfolge uneins. Nun wird eine Übergangslösung erwogen.
+### A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz
+Source: NBC News
+Published: 2026-12-19 10:15 UTC
+URL: https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: NBC News [global_news] https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228
 
-### Bolivian teachers clash with police at rally against education reforms
+Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.
+
+### Drohnenangriffe in Kolumbien: Kolumbien bittet Ukraine um Unterstützung bei Drohnenabwehr
+Source: Die Zeit
+Published: 2026-12-19 10:13 UTC
+URL: https://www.zeit.de/politik/ausland/2026-12/drohnenangriffe-kolumbien-abelardo-de-la-espriella-guerilla-ukraine-gxe
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Die Zeit [global_news] https://www.zeit.de/politik/ausland/2026-12/drohnenangriffe-kolumbien-abelardo-de-la-espriella-guerilla-ukraine-gxe
+
+Seit Monaten bekämpfen sich Regierungstruppen und Drogenbanden in Kolumbien. Der Präsident des Landes bittet die Ukraine um Hilfe.
+
+### Tödlicher Unfall bei Potsdam: Einschränkungen im Fernverkehr nach ICE-Unfall bei Potsdam
+Source: Die Zeit
+Published: 2026-12-19 10:13 UTC
+URL: https://www.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt
+
+### Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords
+Source: The Guardian / The Guardian World
+Published: 2026-12-19 10:12 UTC
+URL: https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords
+Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
+Updated: 2026-12-19 10:12 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Guardian [global_news] https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords
+Attribution: The Guardian World [global_news] https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords
+
+Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords, Yvette Cooper has said, adding that the king’s remarks were part of normal debate on the issue. The prime minister has defended his plan to replace the upper chamber with an elected senate, saying the UK cannot be a “museum state”, and that “we’ve got to live in a modern, representative democracy”. Continue reading...
+
+### Ungemütliches Wetter: Windiger Samstag in Rheinland-Pfalz und im Saarland
+Source: Die Zeit
+Published: 2026-12-19 10:11 UTC
+URL: https://www.zeit.de/news/2026-12/19/windiger-samstag-in-rheinland-pfalz-und-im-saarland
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/windiger-samstag-in-rheinland-pfalz-und-im-saarland
+
+### Auf Einkaufstraße: Streit zwischen Taxifahrer und E-Scooter-Fahrer eskaliert
+Source: Die Zeit
+Published: 2026-12-19 10:10 UTC
+URL: https://www.zeit.de/news/2026-12/19/streit-zwischen-taxifahrer-und-e-scooter-fahrer-eskaliert
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/streit-zwischen-taxifahrer-und-e-scooter-fahrer-eskaliert
+
+### China cancels premiere, early screenings of Dune: Part Three over reported Dalai Lama link
+Source: The Straits Times – Asia
+Published: 2026-12-19 10:10 UTC
+URL: https://www.straitstimes.com/asia/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link
+
+BEIJING, Dec 19 - China has cancelled the premiere and early screenings of \"Dune: Part Three\" after the film's costume designer said in an interview that a costume worn by a key character was inspired by the Dalai Lama.
+
+### Gesundheitsreformen: Gesundheitsminister Linnemann kündigt Krankenkassenreform für 2027 an
+Source: Die Zeit
+Published: 2026-12-19 10:09 UTC
+URL: https://www.zeit.de/politik/deutschland/2026-12/finanzkommission-gesundheit-reform-gesetzliche-krankenversicherung-carsten-linnemann-gxe
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Die Zeit [global_news] https://www.zeit.de/politik/deutschland/2026-12/finanzkommission-gesundheit-reform-gesetzliche-krankenversicherung-carsten-linnemann-gxe
+
+Seine Krankenkassenreform will Gesundheitsminister Linnemann im nächsten Jahr durchsetzen. Manche Kasse werde den neuen Anforderungen wohl nicht gerecht werden, sagte er.
+
+### Researchers uncover detailed process ancient Chinese used to brew alcohol 5,000 years ago
+Source: South China Morning Post
+Published: 2026-12-19 10:09 UTC
+URL: https://www.scmp.com/news/people-culture/trending-china/article/3378711/researchers-uncover-detailed-process-ancient-chinese-used-brew-alcohol-5000-years-ago
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: South China Morning Post [global_news] https://www.scmp.com/news/people-culture/trending-china/article/3378711/researchers-uncover-detailed-process-ancient-chinese-used-brew-alcohol-5000-years-ago
+
+Making alcohol is as much an art as a science, demanding experimentation, repeated adjustments and plenty of trial and error. So it is little surprise that people making alcohol 5,000 years ago also used elaborate techniques to create a flavour others would enjoy. How ancient people refined their drinks has long been unclear. However, a study published in early November in Archaeological and Anthropological Sciences offers a possible answer, describing an alcohol production process in the Lower...
+
+### Russia drones turn Ukraine city into killing zone for last few citizens
+Source: South China Morning Post
+Published: 2026-12-19 10:03 UTC
+URL: https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: South China Morning Post [global_news] https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens
+
+Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out, and the streets are empty except for a few people hauling groceries or pulling jugs of water on sledges through the snow. Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30km (19 miles) on both sides where drones fire on anything that moves. The Associated Press...
+
+### With little progress made against U.S. blockade, Iran escalates attacks
+Source: The Washington Post
+Published: 2026-12-19 10:00 UTC
+URL: https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/
+
+The country has broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and around the region, as negotiations to end the war have stalled.
+
+### India court tells police to register case over Sonia Gandhi voter registration allegations
+Source: The Straits Times – Asia
+Published: 2026-12-19 09:54 UTC
+URL: https://www.straitstimes.com/asia/india-court-tells-police-to-register-case-over-sonia-gandhi-voter-registration-allegations
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/india-court-tells-police-to-register-case-over-sonia-gandhi-voter-registration-allegations
+
+NEW DELHI, Dec 19 - An Indian court on Saturday ordered police to register a criminal case over allegations that opposition leader Sonia Gandhi's name was included in electoral rolls in 1980, three years before she acquired Indian citizenship, legal news website Bar & Bench reported.
+
+### Discovery Bay families fault management for water outage updates as supply resumes
+Source: South China Morning Post
+Published: 2026-12-19 09:31 UTC
+URL: https://www.scmp.com/news/hong-kong/society/article/3378707/discovery-bay-families-fault-management-over-water-outage-updates-amid-recovery
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: South China Morning Post [global_news] https://www.scmp.com/news/hong-kong/society/article/3378707/discovery-bay-families-fault-management-over-water-outage-updates-amid-recovery
+
+Some Discovery Bay residents have expressed frustration with management over poor communication and described going to work without a shower as “disgusting” amid a gradual recovery of water services to the Hong Kong resort-style community after a two-day outage. Even as pockets of residents remained cut off from water on Saturday afternoon, many commended the speed of repair works and efforts to provide supplies. The Water Supplies Department expected fresh water to fully resume on Saturday...
+
+### UN Security Council agrees to a senior official as caretaker after failing to pick a new leader
+Source: The Hindu
+Published: 2026-12-19 09:27 UTC
+URL: https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece
+
+The United Nations Security Council has agreed to have a senior U.N. official lead the global organization as a caretaker for a short period after it failed to choose a new secretary-general for the first time since 1961
+
+### Trump eyes talks with North Korea's Kim Jong Un 'next year'
+Source: DW News
+Published: Publication date unknown / 发布日期未知
+URL: https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Updated: 2026-12-19 09:22 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: DW News [global_news] https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf
+
+While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.
+
+### Malaysian banks impose temporary US$2,400 limit on some digital payment services amid rising cyberthreats
+Source: Channel News Asia – Asia
+Published: 2026-12-19 09:19 UTC
+URL: https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951
+
+The temporary limit applies to DuitNow Transfer, DuitNow QR and Instant Transfer via the Shared ATM Network across all banks and financial institutions.
+
+### Nobel ceremony abroad, a tiger hunt at home: Can Vijay’s star power deliver for Tamil Nadu?
+Source: The Straits Times – Asia
+Published: 2026-12-19 09:15 UTC
+URL: https://www.straitstimes.com/asia/south-asia/nobel-ceremony-abroad-a-tiger-hunt-at-home-can-vijays-star-power-deliver-for-tamil-nadu
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/south-asia/nobel-ceremony-abroad-a-tiger-hunt-at-home-can-vijays-star-power-deliver-for-tamil-nadu
+
+Foreign trips light up the diaspora, yet corporate investors are watching Chennai for implementation.
+
+### ‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve
+Source: The Guardian / The Guardian World
+Published: 2026-12-19 09:00 UTC
+URL: https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve
+Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
+Updated: 2026-12-19 09:00 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Guardian [global_news] https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve
+Attribution: The Guardian World [global_news] https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve
+
+The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected. The year’s last full moon is going to be at peak illumination in the US at 8.28pm EST on 23 December, or 1.28am GMT on Christmas Eve in England, according to weather forecasters. It is not only going to be a supermoon – a full moon occurring near the closest part of its orbit around Earth, but it is also going to be the full moon closest to Earth since 2 January 2018, being 221,667 miles (356,740km) away. Continue reading...
+
+### Minors among 79 arrested in 3-day Hong Kong anti-triad operation
+Source: South China Morning Post
+Published: 2026-12-19 08:58 UTC
+URL: https://www.scmp.com/news/hong-kong/law-and-crime/article/3378705/minors-among-79-arrested-3-day-hong-kong-anti-triad-operation
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: South China Morning Post [global_news] https://www.scmp.com/news/hong-kong/law-and-crime/article/3378705/minors-among-79-arrested-3-day-hong-kong-anti-triad-operation
+
+Hong Kong police have arrested 79 people, including minors as young as 11, in a three-day crackdown on violent crime and triad-related activities. The force said on Saturday that its organised crime and triad bureau carried out the operation across the city from Wednesday to Friday. More than 2,235 officers raided crime black spots in multiple districts. Officers inspected 81 premises, including several bars and restaurants. They also raided eight suspected illegal establishments, shutting down...
+
+### Trump threatens to pull US troops from South Korea over trade deficit
 Source: Al Jazeera
-Published: 2026-12-19 03:16 UTC
-URL: https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss
+Published: 2026-12-19 08:55 UTC
+URL: https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Al Jazeera [global_news] https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss
+Attribution: Al Jazeera [global_news] https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss
 
-Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.
+The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.
 
-### Koalition: Union erwartet Reformwillen von der neuen SPD-Spitze
-Source: Die Zeit
-Published: 2026-12-19 03:15 UTC
-URL: https://www.zeit.de/news/2026-12/19/union-erwartet-reformwillen-von-der-neuen-spd-spitze
+### ‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria
+Source: Al Jazeera
+Published: 2026-12-19 08:53 UTC
+URL: https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/union-erwartet-reformwillen-von-der-neuen-spd-spitze
+Attribution: Al Jazeera [global_news] https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss
+
+Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.
+
+### China 'Dune' premiere canceled amid rumored costume furore
+Source: DW News
+Published: Publication date unknown / 发布日期未知
+URL: https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Updated: 2026-12-19 08:53 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: DW News [global_news] https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf
+
+The Chinese premiere of the new "Dune" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.
+
+### Umno leaders dismiss ‘toppling government’ talk, reaffirm backing for PM Anwar’s unity government
+Source: The Straits Times – Asia
+Published: 2026-12-19 08:45 UTC
+URL: https://www.straitstimes.com/asia/se-asia/umno-leaders-dismiss-toppling-government-talk-reaffirm-backing-for-pm-anwars-unity-government
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/se-asia/umno-leaders-dismiss-toppling-government-talk-reaffirm-backing-for-pm-anwars-unity-government
+
+Umno will remain in the unity government until Parliament is dissolved.
+
+### India news: Watchdog proposes social media curbs for children
+Source: DW News
+Published: Publication date unknown / 发布日期未知
+URL: https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Updated: 2026-12-19 08:44 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: DW News [global_news] https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf
+
+The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.
+
+### Israel launches large-scale ‘military operation’ in occupied West Bank
+Source: Al Jazeera
+Published: 2026-12-19 08:41 UTC
+URL: https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Al Jazeera [global_news] https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss
+
+Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.
+
+### Israeli army shuts roads, tightens restrictions across occupied West Bank
+Source: Al Jazeera
+Published: 2026-12-19 08:31 UTC
+URL: https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Al Jazeera [global_news] https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss
+
+Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.
+
+### Is China’s meme culture doomed to be lost in translation?
+Source: South China Morning Post
+Published: 2026-12-19 08:30 UTC
+URL: https://www.scmp.com/opinion/china-opinion/article/3378542/chinas-meme-culture-doomed-be-lost-translation
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: South China Morning Post [global_news] https://www.scmp.com/opinion/china-opinion/article/3378542/chinas-meme-culture-doomed-be-lost-translation
+
+On Chinese social media, the act of answering a sensible question with an irrelevant reply has a name: yidu luanhui, or “read and reply at random”. A family chat can suddenly become a game. Elsewhere online, sharks wearing trainers chant mock Italian, and singing heads emerge from toilets. Absurdity travels remarkably well. Its meanings rarely travel unchanged. China’s gao chouxiang – literally “doing the abstract”, but closer to “doing the absurd” – overlaps with memes, “s***posting” and “brain...
+
+### Influenza, Covid-19 infections can’t be directly linked to BTS concerts: Malaysia’s Health Ministry
+Source: The Straits Times – Asia
+Published: 2026-12-19 08:28 UTC
+URL: https://www.straitstimes.com/asia/se-asia/influenza-covid-19-infections-cant-be-directly-linked-to-bts-concerts-malaysias-health-ministry
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/se-asia/influenza-covid-19-infections-cant-be-directly-linked-to-bts-concerts-malaysias-health-ministry
+
+Over 180,000 people attended two large-scale concerts by BTS at the Bukit Jalil National Stadium.
+
+### Somali refugees in the US face deportation under new plans
+Source: Al Jazeera
+Published: 2026-12-19 08:27 UTC
+URL: https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Al Jazeera [global_news] https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss
+
+US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.
+
+### Home Office accused of ‘intimidation’ over Palestine Action film screening
+Source: The Guardian / The Guardian World
+Published: 2026-12-19 08:25 UTC
+URL: https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening
+Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
+Updated: 2026-12-19 08:25 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Guardian [global_news] https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening
+Attribution: The Guardian World [global_news] https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening
+
+Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an intervention from the department. Operation Recomply, which focuses on relatives of defendants in jail awaiting trial over a 2024 Palestine Action raid on an Israeli arms factory in Filton, near Bristol, was pulled by the Quad in Derby, two days before it was due to be shown. Continue reading...
+
+### Amid the rubble, Gaza’s ‘red gold’ strawberries grow again
+Source: Al Jazeera
+Published: 2026-12-19 08:11 UTC
+URL: https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Al Jazeera [global_news] https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss
+
+Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.
+
+### Chinese premiere of Dune: Part Three cancelled
+Source: BBC World
+Published: 2026-12-19 08:04 UTC
+URL: https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss
+
+Cinemas in several Chinese cities have also pulled advance screenings.
+
+### U.S. approves $6 billion in arms sales to Israel
+Source: The Hindu
+Published: 2026-12-19 07:36 UTC
+URL: https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece
+
+After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered
+
+### Mourners say goodbye to Chinese chef killed in New York subway station
+Source: The Hindu
+Published: 2026-12-19 07:33 UTC
+URL: https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece
+
+Liang Jiecai, known as “Jacky,” died on December 4, days after an attack on a subway platform that was caught on video, allegedly at the hands of the pair now charged with murder
+
+### US says thousands of Somali refugees could be deported
+Source: BBC World
+Published: 2026-12-19 07:27 UTC
+URL: https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
+
+The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
+
+### Trump says to meet North Korea's Kim Jong Un 'sometime next year'
+Source: The Hindu
+Published: 2026-12-19 07:25 UTC
+URL: https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece
+
+### Viktor Orban weaved a repressive web of state surveillance in Hungary
+Source: DW News
+Published: Publication date unknown / 发布日期未知
+URL: https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Updated: 2026-12-19 07:24 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: DW News [global_news] https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf
+
+According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.
+
+### Trump administration moves to deport 4,400 Somali refugees
+Source: DW News
+Published: Publication date unknown / 发布日期未知
+URL: https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Updated: 2026-12-19 07:00 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: DW News [global_news] https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf
+
+The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities "have refused to process."
+
+### Landslide kills 21 in Peru as El Niño causes havoc in Latin America
+Source: The Guardian / The Guardian World
+Published: 2026-12-19 06:49 UTC
+URL: https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america
+Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
+Updated: 2026-12-19 06:49 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Guardian [global_news] https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america
+Attribution: The Guardian World [global_news] https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america
+
+Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries, causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...
+
+### U.S. approves $6 billion in arms sales to Israel
+Source: The Hindu
+Published: 2026-12-19 06:10 UTC
+URL: https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece
+
+President Donald Trump is expected to meet Israel's new prime ‌minister, Gadi Eisenkot, in ​Florida this coming week
+
+### Powerful floods leave 11 dead, 12 missing in Ecuador
+Source: The Hindu
+Published: 2026-12-19 06:06 UTC
+URL: https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece
+
+Two more flood-related deaths were also reported in the nearby port city of Manta, according to an update from the National Risk Management Secretariat
+
+### British man deported from Sweden ended up sleeping rough in UK
+Source: The Guardian / The Guardian World
+Published: 2026-12-19 06:00 UTC
+URL: https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk
+Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
+Updated: 2026-12-19 06:00 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Guardian [global_news] https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk
+Attribution: The Guardian World [global_news] https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk
+
+Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...
+
+### What will China’s funding of governance research in Africa mean for its soft power?
+Source: SCMP China
+Published: 2026-12-19 06:00 UTC
+URL: https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: SCMP China [global_news] https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power
+
+Moving beyond railways, airports and power plants, Beijing is expanding its footprint inside Africa’s public sector through a string of newly launched joint research centres under a 2024 pledge. In October, Chinese and local scholars gathered at South Africa’s National School of Government – the country’s training ground for public servants – to discuss Global South modernisation, China–Africa governance and AI-era manufacturing. The event marked the launch of the South Africa China–Africa...
+
+### Whitecaps capture first MLS Cup title amid uncertainty about team’s future
+Source: The Japan Times
+Published: 2026-12-19 05:48 UTC
+URL: https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/
+
+The Whitecaps are just the second Canadian side to lift the trophy after Toronto FC won in 2017.
+
+### BYU knocks off defending champion Indiana to open College Football Playoff
+Source: The Japan Times
+Published: 2026-12-19 05:39 UTC
+URL: https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/
+
+BYU (11-2) advances to face top-seeded Georgia in a Peach Bowl quarterfinal on Jan. 1 in Atlanta.
+
+### Judge Orders Trump Administration to Restore Billions in Grants to Blue States
+Source: The New York Times
+Published: 2026-12-19 05:26 UTC
+URL: https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
+
+The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.
+
+### Ukraine strikes Russian bridge to Crimea, Russia says
+Source: BBC World
+Published: 2026-12-19 05:13 UTC
+URL: https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss
+
+Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+
+### How Trump voters and low-propensity voters turned out for Democrats in deep red states
+Source: NBC News
+Published: 2026-12-19 05:11 UTC
+URL: https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: NBC News [global_news] https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554
+
+Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie Andrews in South Carolina. The focus groups were produced by Syracuse University and the research firms Engagious and Sago, observed by NBC News.
+
+### Will Russia attack Europe? Spy agencies on what could happen next
+Source: The Guardian / The Guardian World
+Published: 2026-12-19 05:00 UTC
+URL: https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato
+Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
+Updated: 2026-12-19 05:00 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Guardian [global_news] https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato
+Attribution: The Guardian World [global_news] https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato
+
+As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading...
+
+### Trump says to meet North Korea’s Kim ‘sometime next year’
+Source: The Japan Times
+Published: 2026-12-19 04:55 UTC
+URL: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/
+
+The U.S. president said "I don't know" where the meeting with Kim Jong Un would be held.
+
+### Pentagon ramps up military planning for potential operation targeting Cuba: Officials
+Source: ABC News
+Published: 2026-12-19 04:51 UTC
+URL: https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: ABC News [global_news] https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930
+
+High-level Pentagon officials held a meeting this week to review and update plans related to a potential military operation targeting Cuba, two U.S. officials said.
+
+### Fiji extends state of disaster as El Niño fuels severe drought
+Source: BBC World
+Published: 2026-12-19 04:47 UTC
+URL: https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
+
+Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
+
+### Hopes fade for survivors of India coal mine blast with 42 dead
+Source: Channel News Asia – Asia
+Published: 2026-12-19 04:40 UTC
+URL: https://www.channelnewsasia.com/asia/india-west-bengal-coal-mine-blast-6726721
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/asia/india-west-bengal-coal-mine-blast-6726721
+
+Rescue teams must navigate the final stretch of the mine, where lethal gases such as methane and carbon monoxide are likely present, to reach the missing workers.
+
+### Trump threatens to pull U.S. troops from South Korea over trade deficit
+Source: The Japan Times
+Published: 2026-12-19 04:30 UTC
+URL: https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/
+
+Trump issued his ultimatum during a meeting with South Korean President Lee Jae Myung at his Mar-a-Lago club in Palm Beach, Florida, on Friday.
+
+### State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat
+Source: The New York Times
+Published: 2026-12-19 04:05 UTC
+URL: https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html
+
+More than 4,400 Somalis without green cards could be forced to leave the country.
+
+### Taiwan live-streamer row prompts debate over witch-hunt mentality and security
+Source: SCMP China
+Published: 2026-12-19 04:00 UTC
+URL: https://www.scmp.com/news/china/politics/article/3378659/taiwan-live-streamer-row-prompts-debate-over-witch-hunt-mentality-and-security
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: SCMP China [global_news] https://www.scmp.com/news/china/politics/article/3378659/taiwan-live-streamer-row-prompts-debate-over-witch-hunt-mentality-and-security
+
+Taiwan’s increasingly polarised political climate has led critics to warn of a witch-hunt mentality, with even a live-streamer filming ordinary Taipei street scenes being confronted over perceived security risks. The incident has reignited debate over whether fears of what Taiwan’s ruling party calls mainland Chinese infiltration and a heightened emphasis on Taiwanese identity in public life are fostering a culture of political paranoia at the expense of individual freedoms. It has also exposed...
+
+### Release of new Epstein files faces uncertain path even with new law, legal experts say
+Source: BBC World
+Published: 2026-12-19 03:33 UTC
+URL: https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss
+
+The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+
+### Huge quake advisory issued after Hokkaido temblor
+Source: The Japan Times
+Published: 2026-12-19 03:26 UTC
+URL: https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
+
+An advisory was issued for a potential subsequent massive earthquake off Hokkaido or the Sanriku coastal areas facing the Pacific.
+
+### NYC subway killing: Jacky Liang's family demands tougher juvenile laws
+Source: DW News
+Published: Publication date unknown / 发布日期未知
+URL: https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Updated: 2026-12-19 03:22 UTC
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: DW News [global_news] https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf
+
+Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
+
+### F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties
+Source: The New York Times
+Published: 2026-12-19 03:21 UTC
+URL: https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
+
+In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.
 
 ### Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him
 Source: The New York Times
 Published: 2026-12-19 03:10 UTC
 URL: https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
 
 Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.
 
-### Von der Straße getragen: Demonstrantin verletzt - LKA ermittelt gegen Polizeibeamte
-Source: Die Zeit
+### Japan approves major defence spending boost in response to 'strong sense of crisis'
+Source: BBC World
 Published: 2026-12-19 03:10 UTC
-URL: https://www.zeit.de/news/2026-12/19/demonstrantin-verletzt-lka-ermittelt-gegen-polizeibeamte
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+URL: https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss
+Source meta: public_broadcaster · generalist · R5 · P4 · baseline
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/demonstrantin-verletzt-lka-ermittelt-gegen-polizeibeamte
+Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss
+
+The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
 
 ### Bernie? Ro? U.S. progressives scour for presidential candidate after AOC chooses Senate.
 Source: The Japan Times
 Published: 2026-12-19 03:07 UTC
 URL: https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/
 
 Alexandria Ocasio-Cortez's decision to pursue a New York Senate seat has left the party's progressives without a clear standard-bearer.
 
-### Secret burial sites found in Mexico amid outcry over missing
-Source: Al Jazeera
-Published: 2026-12-19 03:06 UTC
-URL: https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Al Jazeera [global_news] https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss
-
-Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.
-
-### Behörde: Zahl der Einbürgerungen in Berlin geht zurück
-Source: Die Zeit
-Published: 2026-12-19 03:01 UTC
-URL: https://www.zeit.de/news/2026-12/19/zahl-der-einbuergerungen-in-berlin-geht-zurueck
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/zahl-der-einbuergerungen-in-berlin-geht-zurueck
-
-### Barmer will bessere Steuerung: Warum Notaufnahmen voll sind - und was eine Gebühr ändert
-Source: Die Zeit
-Published: 2026-12-19 03:00 UTC
-URL: https://www.zeit.de/news/2026-12/19/warum-notaufnahmen-voll-sind-und-was-eine-gebuehr-aendert
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/warum-notaufnahmen-voll-sind-und-was-eine-gebuehr-aendert
-
-### Parteien: Rhein zur AfD: «Ich werde mit dieser Partei nicht koalieren»
-Source: Die Zeit
-Published: 2026-12-19 03:00 UTC
-URL: https://www.zeit.de/news/2026-12/19/rhein-zur-afd-ich-werde-mit-dieser-partei-nicht-koalieren
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Die Zeit [global_news] https://www.zeit.de/news/2026-12/19/rhein-zur-afd-ich-werde-mit-dieser-partei-nicht-koalieren
-
-### From Evergrande to Agile, PAG digs deep for gold in distressed property sector
-Source: South China Morning Post
-Published: 2026-12-19 03:00 UTC
-URL: https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: South China Morning Post [global_news] https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector
-
-Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the alternative asset manager has struck control deals tied to two of the mainland’s best-known property empires: Dalian Wanda Group and China Evergrande Group. Agile Group is its latest target. In filings on Wednesday, Agile and its property management arm, A-Living...
-
-### Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened
-Source: The Guardian / The Guardian World
-Published: 2026-12-19 02:55 UTC
-URL: https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates
-Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Updated: 2026-12-19 02:55 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Guardian [global_news] https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates
-Attribution: The Guardian World [global_news] https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates
-
-This live blog is now closed. Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the funds. Continue reading...
-
 ### San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes
 Source: The New York Times
 Published: 2026-12-19 02:54 UTC
 URL: https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
 
 The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.
 
-### Philippines’ ex-VP Duterte accepts removal, asks followers not to protest
-Source: Al Jazeera
-Published: 2026-12-19 02:44 UTC
-URL: https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Al Jazeera [global_news] https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss
-
-Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.
-
-### Trump’s grip on Republicans weakened by Epstein veto
-Source: The Japan Times
-Published: 2026-12-19 02:38 UTC
-URL: https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/
-
-The unpopular, 80-year-old was already weakened by the Republican Party's crushing loss to the Democrats in November's U.S. midterm elections.
-
-### Trump labels Taiwan-made chips as ‘made in China’
-Source: The Japan Times
-Published: 2026-12-19 02:37 UTC
-URL: https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/
-
-While U.S. policy acknowledges Beijing's position that Taiwan is a part of China, it does not endorse this stance.
-
-### US serviceman arrested for drink driving in possible curfew violation
-Source: The Straits Times – Asia
-Published: 2026-12-19 02:35 UTC
-URL: https://www.straitstimes.com/asia/east-asia/us-serviceman-arrested-for-drunken-driving-in-possible-curfew-violation
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/east-asia/us-serviceman-arrested-for-drunken-driving-in-possible-curfew-violation
-
-US Forces Japan has banned off-base alcohol consumption by all its uniformed service members from midnight to 5am since Dec 7.
-
-### Nvidia’s Madison Huang turns on charm to rebuild father’s status
-Source: The Japan Times
-Published: 2026-12-19 02:30 UTC
-URL: https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/
-
-Since she joined Nvidia six years ago, Madison has become a power player at the semiconductor company,
-
-### Japan warns of risk of further quakes after 7.2-magnitude tremor
-Source: The Straits Times – Asia
-Published: 2026-12-19 02:25 UTC
-URL: https://www.straitstimes.com/asia/east-asia/japan-warns-of-risk-of-further-quakes-after-7-2-magnitude-tremor
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/east-asia/japan-warns-of-risk-of-further-quakes-after-7-2-magnitude-tremor
-
-The quake had hit at 9.55pm on Dec 18, at a depth of about 40km, off the eastern coast of Hokkaido.
-
-### Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
-Source: The Japan Times
-Published: 2026-12-19 02:22 UTC
-URL: https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/
-
-Mangione has galvanized supporters who say he expressed their rage at the U.S. healthcare system.
-
-### Malaysia targets $778 million concert industry boom
-Source: The Straits Times – Asia
-Published: 2026-12-19 02:15 UTC
-URL: https://www.straitstimes.com/asia/se-asia/malaysia-targets-778-million-concert-industry-boom
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/se-asia/malaysia-targets-778-million-concert-industry-boom
-
-In a previous report, Alife said the live events industry contributed about RM1.72 billion to the economy in 2025.
-
-### Chinese boy spends hours writing poem in calligraphy on home window partly on knees
-Source: South China Morning Post
-Published: 2026-12-19 02:00 UTC
-URL: https://www.scmp.com/news/people-culture/trending-china/article/3378689/chinese-boy-spends-hours-writing-poem-calligraphy-home-window-partly-knees
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: South China Morning Post [global_news] https://www.scmp.com/news/people-culture/trending-china/article/3378689/chinese-boy-spends-hours-writing-poem-calligraphy-home-window-partly-knees
-
-An 11-year-old boy in central China spent hours – partly on his knees – writing a famous poem in calligraphy on a window at home, earning widespread praise online. Wang Youze, a Primary Six student in Wuhan, in Hubei province, practised writing Chi Bi Fu, or Ode to the Red Cliff, on his home’s large French window. The work is by the celebrated Northern Song dynasty (960–1127) poet Su Shi. As a result, the skin on his knees was rubbed raw from kneeling for so long, Jiupai News reported. According...
-
 ### From missile subs to Pacific defence: how Japan’s military overhaul could challenge China
-Source: South China Morning Post / SCMP China
+Source: SCMP China
 Published: 2026-12-19 02:00 UTC
 URL: https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china
-Source meta: South China Morning Post [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | SCMP China [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: South China Morning Post [global_news] https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china
 Attribution: SCMP China [global_news] https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china
 
 Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not expected until the end of 2027 – pushes for more survivable strike capabilities, greater use of uncrewed systems and the ability to sustain a prolonged conflict. Approved by the cabinet on Friday, the National Security Strategy, National Defence Strategy and Defence Buildup Programme replace the versions adopted four...
-
-### Chinese researcher uses OpenAI to crack encryption maths before being banned
-Source: South China Morning Post
-Published: 2026-12-19 02:00 UTC
-URL: https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: South China Morning Post [global_news] https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned
-
-A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in just 10 hours – before his account was abruptly banned. The findings, released as a preprint that has yet to be formally peer-reviewed, add fuel to a growing global dispute over whether restrictions by US technology companies on AI-assisted cryptography research could impede...
-
-### Indonesia’s new vice-president chases trust in Papua after deadly riots
-Source: South China Morning Post
-Published: 2026-12-19 02:00 UTC
-URL: https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: South China Morning Post [global_news] https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots
-
-Just three days after Indonesia’s new Vice-President Andi Amran Sulaiman took office, he faced a baptism of fire in the restive Papua region this week, where recent unrest left at least 62 people dead and more than 11,000 displaced. One of the worst-hit towns was Wamena, where 39 died. During Amran’s visit to the area on Monday, he promised 300 billion rupiah (US$16.3 million) in recovery funds, primarily to rebuild the hundreds of homes destroyed in the riots, as well as new coffee plantations....
-
-### How Tulum's 'barefoot-luxury' tourism boom went bust
-Source: BBC World
-Published: 2026-12-19 01:58 UTC
-URL: https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss
-
-Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
 
 ### Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO
 Source: The New York Times
 Published: 2026-12-19 01:57 UTC
 URL: https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
 
 Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.
 
-### US soldier convicted of fraud over Polymarket bets on Maduro's capture
-Source: DW News
-Published: Publication date unknown / 发布日期未知
-URL: https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Updated: 2026-12-19 01:54 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: DW News [global_news] https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf
-
-A US soldier was accused of using his knowledge of plans to capture former Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
-
-### Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’
-Source: The New York Times
-Published: 2026-12-19 01:48 UTC
-URL: https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html
+### US soldier who bet over $400k on Maduro's capture found guilty of wire fraud
+Source: Sky News
+Published: 2026-12-19 01:51 UTC
+URL: https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html
+Attribution: Sky News [global_news] https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528
 
-During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.
-
-### Soldier who bet on Maduro raid on Polymarket convicted of wire fraud in mixed verdict
-Source: ABC News
-Published: 2026-12-19 01:40 UTC
-URL: https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: ABC News [global_news] https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648
-
-The U.S. special forces soldier who was accused of using classified information about the Maduro raid to win $400,000 on Polymarket was convicted of wire fraud.
-
-### Belgian inmates stage prison break worthy of cinema
-Source: Al Jazeera
-Published: 2026-12-19 01:34 UTC
-URL: https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Al Jazeera [global_news] https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss
-
-Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.
-
-### Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges
-Source: The New York Times
-Published: 2026-12-19 01:34 UTC
-URL: https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
-
-The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.
-
-### Two Indian companies, their three officials target of U.S. Iran-related sanctions
-Source: The Hindu
-Published: 2026-12-19 01:26 UTC
-URL: https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Hindu [global_news] https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece
-
-U.S. sanctions Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co. for facilitating Iranian petroleum product trade under Operation Economic Outcast
-
-### Trump tells South Korean president US troops will be pulled unless trade deficit reduced
-Source: The Guardian / The Guardian World
-Published: 2026-12-19 01:17 UTC
-URL: https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
-Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Updated: 2026-12-19 01:17 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Guardian [global_news] https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
-Attribution: The Guardian World [global_news] https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
-
-In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term, but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading...
+A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.
 
 ### Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over two weeks
 Source: Channel News Asia – Asia
 Published: 2026-12-19 01:13 UTC
 URL: https://www.channelnewsasia.com/business/vietnam-vietjet-aviation-airbus-international-routes-6726556
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/business/vietnam-vietjet-aviation-airbus-international-routes-6726556
 
 The budget carrier said the new aircraft would support its expansion beyond the Asia-Pacific region into Europe and other international markets.
 
-### Judge orders Trump administration to reinstate grants in blue states
+### Judge orders Trump administration to reinstate grants targeting blue state
 Source: NBC News
 Published: 2026-12-19 01:09 UTC
 URL: https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBC News [global_news] https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437
 
-A federal judge ordered the Trump administration on Friday to reinstate over $7 billion in grants that were targeted for termination because they funded projects in states that voted against President Donald Trump in 2024.
+A federal judge ordered the Trump administration on Friday to reinstate a portion of some $7 billion in grants that were targeted for termination in states that voted against President Donald Trump in 2024.
 
 ### Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
 Source: NBC News
 Published: 2026-12-19 01:09 UTC
 URL: https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBC News [global_news] https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863
 
 Mangione was sentenced in federal court for charges related to the cold-blooded execution of United Healthcare CEO Brian Thompson. Thompson’s family called the sentence ‘deeply disappointing.’ NBC News’ Stephanie Gosk reports.
 
-### Death toll from mudslide in Peruvian Andes rises to 21
-Source: Al Jazeera
-Published: 2026-12-19 01:08 UTC
-URL: https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Al Jazeera [global_news] https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss
-
-Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
-
 ### Rubio determines Somali refugees without permanent residence can be deported
 Source: ABC News
 Published: 2026-12-19 01:05 UTC
 URL: https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ABC News [global_news] https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659
 
 Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported
 
-### Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel
-Source: The New York Times
-Published: 2026-12-19 00:58 UTC
-URL: https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The New York Times [global_news] https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
-
-The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.
-
-### LDP drops plan to start Upper House debates on seat cut bill Monday
-Source: The Japan Times
-Published: 2026-12-19 00:58 UTC
-URL: https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Japan Times [global_news] https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/
-
-Enacting the bill to cut the number of seats in the lower chamber of parliament is crucial to Prime Minister Sanae Takaichi's administration.
-
 ### Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang
 Source: NBC News
 Published: 2026-12-19 00:56 UTC
 URL: https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBC News [global_news] https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421
 
 Attorneys for the embattled AI chip giant Nvidia provided new details this week about the Trump administration’s highly unusual pressure campaign to convince Nvidia’s directors to reinstate its scandal-plagued co-founder and CEO, Jensen Huang.
 
-### Trump threatens to pull US troops in meeting with South Korean leader
-Source: Al Jazeera
-Published: 2026-12-19 00:52 UTC
-URL: https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Al Jazeera [global_news] https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss
-
-Trump threatens to pull US troops in meeting with South Korean leader
-
-### ‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech
-Source: The Guardian / The Guardian World
-Published: 2026-12-19 00:42 UTC
-URL: https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech
-Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Updated: 2026-12-19 00:42 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Guardian [global_news] https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech
-Attribution: The Guardian World [global_news] https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech
-
-US defense secretary also took shots at trans rights and called university education ‘a scam’ Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements with an eccentric speech in which he boiled his worldview down to “bibles, babies, borders and bullets”. The US defense secretary’s alliterative distillation came in a speech at the Turning Point USA’s AmericaFest conference in Phoenix, where he was greeted by cheering adherents of Charlie Kirk, the late rightwing activist who was assassinated in 2025. Continue reading...
-
-### 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
-Source: BBC World
-Published: 2026-12-19 00:33 UTC
-URL: https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
-
-The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
-
 ### Somali refugees without permanent residence can be deported, Rubio determines
 Source: PBS NewsHour World
 Published: 2026-12-19 00:31 UTC
 URL: https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PBS NewsHour World [global_news] https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines
@@ -1628,7 +1974,7 @@ Source: PBS NewsHour World
 Published: 2026-12-19 00:30 UTC
 URL: https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PBS NewsHour World [global_news] https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine
@@ -1640,120 +1986,31 @@ Source: PBS NewsHour World
 Published: 2026-12-19 00:30 UTC
 URL: https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PBS NewsHour World [global_news] https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine
 
 The U.S. and Europe publicly clash over Ukraine, as Russia challenges the NATO alliance. President Trump invited Vladimir Putin into the room at the G20 summit. The Europeans responded by calling on Moscow to stop its war in Ukraine and urging Trump to pressure Putin. Compass Points moderator Nick Schifrin discusses the divisions with Angela Stent, Michael Kofman, Justin Logan and Douglas Lute.
 
-### 'I feel like a beggar' - the financial burden cancer patients face in Kenya
-Source: BBC World
-Published: 2026-12-19 00:28 UTC
-URL: https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss
-
-A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.
-
 ### Congress overrides Trump veto of 2nd Epstein Files Transparency Act
 Source: ABC News
 Published: 2026-12-19 00:22 UTC
 URL: https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ABC News [global_news] https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561
 
 With the override votes, the bill now becomes law.
 
-### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
-Source: BBC World
-Published: 2026-12-19 00:16 UTC
-URL: https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: BBC World [global_news] https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss
-
-Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-### European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space
-Source: The Guardian / The Guardian World
-Published: 2026-12-19 00:16 UTC
-URL: https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
-Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Updated: 2026-12-19 00:16 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Guardian [global_news] https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
-Attribution: The Guardian World [global_news] https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
-
-Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email, free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue reading...
-
-### US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
-Source: BBC World
-Published: 2026-12-19 00:12 UTC
-URL: https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
-
-Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.
-
-### Trump calls Taiwan-made chips 'made in China'
-Source: DW News
-Published: Publication date unknown / 发布日期未知
-URL: https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Updated: 2026-12-19 00:08 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: DW News [global_news] https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf
-
-In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."
-
-### Luigi Mangione’s sentencing marks end of two-year saga that shocked America
-Source: The Guardian / The Guardian World
-Published: 2026-12-19 00:05 UTC
-URL: https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson
-Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Updated: 2026-12-19 00:05 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Guardian [global_news] https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson
-Attribution: The Guardian World [global_news] https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson
-
-Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding marked an end to a two-year saga. Mangione, who on 14 August pleaded guilty to two stalking charges in the 2024 death of UnitedHealthcare CEO Brian Thompson, would hear his fate in the federal case against him. Prosecutors asked Judge Margaret Garnett for a life sentence while Mangione’s defense pushed for a maximum of 25 years of imprisonment, with his lawyers insisting that he could change for the better. In the end, Garnett decided that neither was an appropriate punishment, deciding on 35 years. Continue reading...
-
-### A little boy's thank you letter takes this Indian film to Oscars
-Source: BBC World
-Published: 2026-12-19 00:01 UTC
-URL: https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: BBC World [global_news] https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss
-
-The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.
-
 ### 2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational
 Source: SCMP China
 Published: 2026-12-19 00:00 UTC
 URL: https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SCMP China [global_news] https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational
@@ -1765,7 +2022,7 @@ Source: NPR World
 Published: 2026-12-18 23:51 UTC
 URL: https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NPR World [global_news] https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
@@ -1777,31 +2034,19 @@ Source: NBC News
 Published: 2026-12-18 23:44 UTC
 URL: https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBC News [global_news] https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432
 
 Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed the industry had grown too powerful.
 
-### Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges
-Source: NBC News
-Published: 2026-12-18 23:42 UTC
-URL: https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: NBC News [global_news] https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721
-
-In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.
-
 ### As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?
 Source: PBS NewsHour World
 Published: 2026-12-18 23:42 UTC
 URL: https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PBS NewsHour World [global_news] https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade
@@ -1813,19 +2058,19 @@ Source: SCMP China
 Published: 2026-12-18 23:40 UTC
 URL: https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SCMP China [global_news] https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys
 
-In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases of American farmland, including by Chinese buyers, as part of a farm bill. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (PORCUPINE) Act, which streamlines arms transfers to Taiwan, was passed on Wednesday, and the five-year farm bill cleared the House and Senate on Friday. Both...
+In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases of American farmland, including by Chinese buyers, as part of a farm bill. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (Porcupine) Act, which streamlines arms transfers to Taiwan, was passed on Wednesday, and the five-year farm bill cleared the House of Representatives and...
 
 ### Poland prepares for possible battle with Russia on NATO's eastern flank
 Source: PBS NewsHour World
 Published: 2026-12-18 23:40 UTC
 URL: https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PBS NewsHour World [global_news] https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank
@@ -1837,45 +2082,19 @@ Source: ABC News
 Published: 2026-12-18 23:37 UTC
 URL: https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ABC News [global_news] https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090
 
 After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.
 
-### Trump administration claims Jack Smith needs DOJ permission to publish book
-Source: NBC News
-Published: 2026-12-18 23:32 UTC
-URL: https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: NBC News [global_news] https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434
-
-A top Trump administration official told former special counsel Jack Smith and his book publisher on Friday that he needs “pre-clearance” before publishing his book, and that he was “prohibited” from even sharing drafts with his publisher without Justice Department permission.
-
-### Immigrant detainees sue ICE contractor over wages as low as $3 a shift
-Source: The Guardian / The Guardian World
-Published: 2026-12-18 23:26 UTC
-URL: https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft
-Source meta: The Guardian [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline | The Guardian World [global_news]: newspaper_magazine · generalist · R4 · P4 · baseline
-Updated: 2026-12-18 23:26 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Guardian [global_news] https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft
-Attribution: The Guardian World [global_news] https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft
-
-Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two New Mexico immigration detention centers while flouting the state’s minimum wage law. In a lawsuit filed on Thursday in New Mexico state court in Bernalillo county, attorneys for the plaintiffs accused CoreCivic, one of the largest private prison operators in the US, of enriching itself by not paying detainees who perform critical labor at detention centers nationwide. Continue reading...
-
 ### US defence bill stalls over Iran war, putting China chip curbs in jeopardy
 Source: SCMP China
 Published: 2026-12-18 23:17 UTC
 URL: https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SCMP China [global_news] https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy
@@ -1887,31 +2106,19 @@ Source: Channel News Asia – Asia
 Published: 2026-12-18 22:52 UTC
 URL: https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436
 
 The move comes just weeks after the US added Megaspeed's Singapore, Malaysia and Thailand divisions to the Entity List, which effectively bars companies from receiving advanced US technology.
 
-### Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson
-Source: The Hindu
-Published: 2026-12-18 22:41 UTC
-URL: https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece
-
-Federal prosecutors had initially sought the death penalty against Mangione until the judge handling the case, Margaret Garnett, dismissed the charges that would have made him eligible for capital punishment
-
 ### Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached
 Source: PBS NewsHour World
 Published: 2026-12-18 22:33 UTC
 URL: https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PBS NewsHour World [global_news] https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached
@@ -1923,43 +2130,19 @@ Source: ABC News
 Published: 2026-12-18 22:25 UTC
 URL: https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ABC News [global_news] https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242
 
 The committee says its investigation "revealed significant misconduct" by Mills.
 
-### ‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy
-Source: The Hindu
-Published: 2026-12-18 22:22 UTC
-URL: https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece
-
-Ambassador Aguillera further said, ‘It is also part of the psychological war against the Cuban people’
-
-### Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade
-Source: The Hindu
-Published: 2026-12-18 22:20 UTC
-URL: https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece
-
-‘Hopefully we can work something out. And if we can't, we'll have to leave.’ Donald Trump said
-
 ### What raising a child prodigy looks like: The cost, pressures and challenges alongside talent
 Source: Channel News Asia – Asia
 Published: 2026-12-18 22:00 UTC
 URL: https://www.channelnewsasia.com/cna-insider/insider/child-prodigy-cost-pressures-talent-call-us-wunderkind-6719586
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/cna-insider/insider/child-prodigy-cost-pressures-talent-call-us-wunderkind-6719586
@@ -1971,154 +2154,55 @@ Source: Channel News Asia – Asia
 Published: 2026-12-18 22:00 UTC
 URL: https://www.channelnewsasia.com/asia/indonesia-foreign-mercenaries-tricked-duped-russia-ukraine-war-6660216
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/asia/indonesia-foreign-mercenaries-tricked-duped-russia-ukraine-war-6660216
 
 An Indonesian man said he thought he was taking up a well-paying civilian job in Russia, only to end up on the frontlines of its war with Ukraine.
 
-### North Korea says it convened key party plenary meeting
-Source: The Straits Times – Asia
-Published: 2026-12-18 21:52 UTC
-URL: https://www.straitstimes.com/asia/north-korea-says-it-convened-key-party-plenary-meeting
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/north-korea-says-it-convened-key-party-plenary-meeting
-
-SEOUL, Dec 19 - North Korea convened a key meeting of the ruling party with leader Kim Jong Un presiding, state media KCNA said on Saturday.
-
 ### LIVE: ABC News Live
 Source: ABC News
 Published: 2026-12-18 21:44 UTC
 URL: https://abcnews.com/video/41463246/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ABC News [global_news] https://abcnews.com/video/41463246/
 
 24/7 coverage of breaking news and live events
 
-### ‘Bibles, babies, borders and bullets’: Hegseth’s campaign-style speech at AmericaFest
-Source: The Hindu
-Published: 2026-12-18 21:35 UTC
-URL: https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece
-
-At the annual conference run by Turning Point USA, Pete Hegseth framed what he considered the political battlefield before them as both political parties gear up for the next presidential campaign
-
-### Luigi Mangione sentenced to 35 years over healthcare CEO killing
-Source: DW News
-Published: Publication date unknown / 发布日期未知
-URL: https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Updated: 2026-12-18 21:30 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: DW News [global_news] https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
-
-Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.
-
-### Jacky Liang is laid to rest as family and officials mourn his death
-Source: SCMP China
-Published: 2026-12-18 21:23 UTC
-URL: https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: SCMP China [global_news] https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death
-
-Chinese immigrant chef Jacky Liang Jiecai, who died after being beaten on a Brooklyn subway platform, was laid to rest in New York on Friday, as crowds of mourners, outraged over his killing, joined his family from China to bid farewell. The 42-year-old restaurant worker and father was commemorated at a funeral that began with a public visitation period and memorial tributes in Brooklyn before a procession headed to Staten Island’s historic Moravian Cemetery for the burial. A particularly...
-
-### United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon
-Source: The Hindu
-Published: 2026-12-18 20:42 UTC
-URL: https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Hindu [global_news] https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece
-
-The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec. 31
-
-### Canada Supreme Court rules random traffic stops 'racial profiling'
-Source: DW News
-Published: Publication date unknown / 发布日期未知
-URL: https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Updated: 2026-12-18 20:39 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: DW News [global_news] https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf
-
-The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.
-
 ### Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth
 Source: AllAfrica
 Published: 2026-12-18 20:36 UTC
 URL: https://allafrica.com/stories/202612180472.html
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AllAfrica [global_news] https://allafrica.com/stories/202612180472.html
 
 [allAfrica] With economic growth reaching 6.3 percent and inflation remaining contained, the East African nation is seeking to transform its economic resilience into industrial expansion, job creation and greater financial independence.
 
-### 5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral
-Source: SCMP China
-Published: 2026-12-18 19:58 UTC
-URL: https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: SCMP China [global_news] https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral
-
-Mourners, community members and political leaders gathered in New York on Friday for the funeral service of Jacky Liang Jiecai, paying their final respects to the 42-year-old chef who died following a brutal subway attack. Liang, a Chinese immigrant from Guangdong province, was attacked by teenagers on November 25 while riding home from work on the eve of Thanksgiving. He succumbed to his injuries on December 4 after nine days in a coma. Three minors have been charged in connection with his...
-
 ### Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit
 Source: AllAfrica
 Published: 2026-12-18 19:18 UTC
 URL: https://allafrica.com/stories/202612180442.html
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AllAfrica [global_news] https://allafrica.com/stories/202612180442.html
 
 [State Department] From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Mauritius. The Summit drew four heads of state, 47 ministers from 30 African countries, and executives from 101 U.S. companies and 500 African companies.
 
-### What will happen to Epstein files after Congress overrides Trump veto?
-Source: DW News
-Published: Publication date unknown / 发布日期未知
-URL: https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Updated: 2026-12-18 19:17 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: DW News [global_news] https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf
-
-In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?
-
 ### Paco Cerda, Spanish writer: 'This Europe, forgetful and lacking imagination, worries me'
 Source: Le Monde English – Europe
 Published: 2026-12-18 18:00 UTC
 URL: https://www.lemonde.fr/en/opinion/article/2026/12/18/paco-cerda-spanish-writer-this-europe-forgetful-and-lacking-imagination-worries-me_6807649_23.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Le Monde English – Europe [global_news] https://www.lemonde.fr/en/opinion/article/2026/12/18/paco-cerda-spanish-writer-this-europe-forgetful-and-lacking-imagination-worries-me_6807649_23.html
@@ -2131,32 +2215,19 @@ Published: 2026-12-18 17:51 UTC
 URL: https://www.lemonde.fr/en/international/article/2026/12/18/mauritius-says-it-has-a-roadmap-with-britain-to-recover-the-chagos-islands_6807616_4.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
 Updated: 2026-12-18 20:00 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Le Monde English – Europe [global_news] https://www.lemonde.fr/en/international/article/2026/12/18/mauritius-says-it-has-a-roadmap-with-britain-to-recover-the-chagos-islands_6807616_4.html
 
 The deal, which keeps a joint US-UK base on Diego Garcia under British control, was suspended in April after Donald Trump called it 'terrible.'
 
-### Germany calls for 'safe sea routes' amid Ukraine, Iran wars
-Source: DW News
-Published: Publication date unknown / 发布日期未知
-URL: https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Updated: 2026-12-18 17:33 UTC
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: DW News [global_news] https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf
-
-German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.
-
 ### Sonny Baker lives up to £2m price tag as England blow South Africa away
 Source: The Telegraph
 Published: 2026-12-18 17:32 UTC
 URL: https://www.telegraph.co.uk/cricket/2026/12/18/south-africa-vs-england-live-score-latest-first-test-day-2/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Telegraph [global_news] https://www.telegraph.co.uk/cricket/2026/12/18/south-africa-vs-england-live-score-latest-first-test-day-2/
@@ -2168,7 +2239,7 @@ Source: The Telegraph
 Published: 2026-12-18 17:06 UTC
 URL: https://www.telegraph.co.uk/global-health/science-and-disease/who-chief-appeals-for-conflict-truce-at-ebola-epicentre/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Telegraph [global_news] https://www.telegraph.co.uk/global-health/science-and-disease/who-chief-appeals-for-conflict-truce-at-ebola-epicentre/
@@ -2180,7 +2251,7 @@ Source: AllAfrica
 Published: 2026-12-18 16:25 UTC
 URL: https://allafrica.com/stories/202612180424.html
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AllAfrica [global_news] https://allafrica.com/stories/202612180424.html
@@ -2192,7 +2263,7 @@ Source: AllAfrica
 Published: 2026-12-18 16:25 UTC
 URL: https://allafrica.com/stories/202612180423.html
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AllAfrica [global_news] https://allafrica.com/stories/202612180423.html
@@ -2204,7 +2275,7 @@ Source: AllAfrica
 Published: 2026-12-18 16:22 UTC
 URL: https://allafrica.com/stories/202612180422.html
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AllAfrica [global_news] https://allafrica.com/stories/202612180422.html
@@ -2216,7 +2287,7 @@ Source: AllAfrica
 Published: 2026-12-18 16:22 UTC
 URL: https://allafrica.com/stories/202612180421.html
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AllAfrica [global_news] https://allafrica.com/stories/202612180421.html
@@ -2229,7 +2300,7 @@ Published: 2026-12-18 16:03 UTC
 URL: https://www.lemonde.fr/en/international/article/2026/12/18/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year_6807484_4.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
 Updated: 2026-12-18 16:21 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Le Monde English – Europe [global_news] https://www.lemonde.fr/en/international/article/2026/12/18/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year_6807484_4.html
@@ -2241,7 +2312,7 @@ Source: Sky News
 Published: 2026-12-18 15:46 UTC
 URL: https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sky News [global_news] https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362
@@ -2253,7 +2324,7 @@ Source: The Washington Post
 Published: 2026-12-18 15:45 UTC
 URL: https://www.washingtonpost.com/world/2026/12/18/japan-approves-record-defense-budget-after-us-urges-it-pull-its-weight/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/2026/12/18/japan-approves-record-defense-budget-after-us-urges-it-pull-its-weight/
@@ -2266,60 +2337,24 @@ Published: 2026-12-18 15:03 UTC
 URL: https://www.lemonde.fr/en/international/article/2026/12/18/15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa_6807385_4.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
 Updated: 2026-12-18 15:04 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Le Monde English – Europe [global_news] https://www.lemonde.fr/en/international/article/2026/12/18/15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa_6807385_4.html
 
 The dinghy set off from Libya with 49 migrants on board, coastguard spokesman Andrea Santini said. Thirty-two people were rescued.
 
-### Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan
-Source: The Straits Times – Asia
-Published: 2026-12-18 14:30 UTC
-URL: https://www.straitstimes.com/asia/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Straits Times – Asia [global_news] https://www.straitstimes.com/asia/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan
-
-Dec 18 - A magnitude 7.1 earthquake struck Japan's Hokkaido region on Friday, the US Geological Survey said. The quake was at a depth of 79.7 km (49 miles), the agency added.
-
 ### Download maps and keep emergency cash, Canada’s government says amid cyberattacks
 Source: The Washington Post
 Published: 2026-12-18 14:15 UTC
 URL: https://www.washingtonpost.com/world/2026/12/18/download-maps-keep-emergency-cash-canadas-government-says-amid-cyberattacks/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/2026/12/18/download-maps-keep-emergency-cash-canadas-government-says-amid-cyberattacks/
 
 The Canadian government has published a “digital disruption checklist” for households amid cyberattacks.
-
-### AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM
-Source: Channel News Asia – Asia
-Published: 2026-12-18 13:07 UTC
-URL: https://www.channelnewsasia.com/asia/asia-data-centres-ai-water-concerns-shortage-6725676
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/asia/asia-data-centres-ai-water-concerns-shortage-6725676
-
-Across the region, residents in countries like India, Malaysia and Japan have raised concerns about their impact on water, wildlife and other local issues.
-
-### China reports first Mers cases since 2015, with one death
-Source: Channel News Asia – Asia
-Published: 2026-12-18 12:30 UTC
-URL: https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646
-Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Channel News Asia – Asia [global_news] https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646
-
-“To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,” read a statement issued by Urumqi’s disease prevention centre on Friday (Dec 18).
 
 ### Denmark to invest $1.1 billion in French-Italian air defense systems
 Source: Le Monde English – Europe
@@ -2327,7 +2362,7 @@ Published: 2026-12-18 11:59 UTC
 URL: https://www.lemonde.fr/en/international/article/2026/12/18/denmark-to-buy-1-1-billion-of-french-italian-air-defense-systems_6807187_4.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
 Updated: 2026-12-18 12:05 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Le Monde English – Europe [global_news] https://www.lemonde.fr/en/international/article/2026/12/18/denmark-to-buy-1-1-billion-of-french-italian-air-defense-systems_6807187_4.html
@@ -2339,7 +2374,7 @@ Source: The Washington Post
 Published: 2026-12-18 11:00 UTC
 URL: https://www.washingtonpost.com/world/interactive/2026/12/18/what-daily-life-looks-like-cuba-us-pressure-chokes-economy/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/interactive/2026/12/18/what-daily-life-looks-like-cuba-us-pressure-chokes-economy/
@@ -2351,7 +2386,7 @@ Source: NPR World
 Published: 2026-12-18 11:00 UTC
 URL: https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NPR World [global_news] https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres
@@ -2363,7 +2398,7 @@ Source: The Telegraph
 Published: 2026-12-18 10:27 UTC
 URL: https://www.telegraph.co.uk/football/2026/12/17/fleetwood-vs-everton-live-score-latest-league-cup-quarters/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Telegraph [global_news] https://www.telegraph.co.uk/football/2026/12/17/fleetwood-vs-everton-live-score-latest-league-cup-quarters/
@@ -2375,7 +2410,7 @@ Source: The Washington Post
 Published: 2026-12-18 10:00 UTC
 URL: https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/
@@ -2387,7 +2422,7 @@ Source: The Washington Post
 Published: 2026-12-18 10:00 UTC
 URL: https://www.washingtonpost.com/world/2026/12/18/europes-money-is-getting-makeover-featuring-feathers/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/2026/12/18/europes-money-is-getting-makeover-featuring-feathers/
@@ -2399,7 +2434,7 @@ Source: NPR World
 Published: 2026-12-18 10:00 UTC
 URL: https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NPR World [global_news] https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas
@@ -2411,7 +2446,7 @@ Source: NPR World
 Published: 2026-12-18 09:11 UTC
 URL: https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NPR World [global_news] https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
@@ -2423,7 +2458,7 @@ Source: NPR World
 Published: 2026-12-18 09:06 UTC
 URL: https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NPR World [global_news] https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords
@@ -2435,7 +2470,7 @@ Source: Sky News
 Published: 2026-12-18 08:56 UTC
 URL: https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sky News [global_news] https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223
@@ -2447,7 +2482,7 @@ Source: Sky News
 Published: 2026-12-18 07:09 UTC
 URL: https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sky News [global_news] https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199
@@ -2460,7 +2495,7 @@ Published: 2026-12-18 04:30 UTC
 URL: https://www.lemonde.fr/en/international/article/2026/12/18/ukrainian-soldiers-increasingly-write-posthumous-letters-to-their-loved-ones-i-ve-almost-died-so-many-times-this-year-it-s-finally-time-to-write-my-farewell-letter_6806857_4.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
 Updated: 2026-12-18 08:25 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Le Monde English – Europe [global_news] https://www.lemonde.fr/en/international/article/2026/12/18/ukrainian-soldiers-increasingly-write-posthumous-letters-to-their-loved-ones-i-ve-almost-died-so-many-times-this-year-it-s-finally-time-to-write-my-farewell-letter_6806857_4.html
@@ -2472,31 +2507,19 @@ Source: The Telegraph
 Published: 2026-12-18 03:48 UTC
 URL: https://www.telegraph.co.uk/world-news/2026/12/18/bondi-beach-terror-antisemitism-royal-commission-report/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Telegraph [global_news] https://www.telegraph.co.uk/world-news/2026/12/18/bondi-beach-terror-antisemitism-royal-commission-report/
 
 Jewish Australians face ‘significant and continuing’ threat, royal commission into deadly shooting reveals
 
-### ICC seeks Venezuelan military officials over alleged crimes against humanity
-Source: The Washington Post
-Published: 2026-12-17 22:56 UTC
-URL: https://www.washingtonpost.com/world/2026/12/17/icc-seeks-venezuelan-military-officials-over-alleged-crimes-against-humanity/
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Washington Post [global_news] https://www.washingtonpost.com/world/2026/12/17/icc-seeks-venezuelan-military-officials-over-alleged-crimes-against-humanity/
-
-The International Criminal Court unsealed arrest warrants for the officials, accused of carrying out the crimes during the Maduro government's crackdown on dissent.
-
 ### The EU fines TikTok $2 billion over its 'addictive' design
 Source: NPR World
 Published: 2026-12-17 22:09 UTC
 URL: https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NPR World [global_news] https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok
@@ -2508,7 +2531,7 @@ Source: Sky News
 Published: 2026-12-17 21:20 UTC
 URL: https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sky News [global_news] https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105
@@ -2520,7 +2543,7 @@ Source: Sky News
 Published: 2026-12-17 19:42 UTC
 URL: https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sky News [global_news] https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063
@@ -2532,7 +2555,7 @@ Source: The Telegraph
 Published: 2026-12-17 16:09 UTC
 URL: https://www.telegraph.co.uk/global-health/science-and-disease/kenya-anthrax-outbreak-linked-to-contaminated-hippo-meat/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Telegraph [global_news] https://www.telegraph.co.uk/global-health/science-and-disease/kenya-anthrax-outbreak-linked-to-contaminated-hippo-meat/
@@ -2544,31 +2567,19 @@ Source: The Telegraph
 Published: 2026-12-17 15:34 UTC
 URL: https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Telegraph [global_news] https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/
 
 Bank of England keeps interest rates on hold
 
-### Philippines' vice president removed from post
-Source: Sky News
-Published: 2026-12-17 11:08 UTC
-URL: https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Sky News [global_news] https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830
-
-The vice president of the Philippines has been removed from office after she was found guilty of amassing unexplained wealth.
-
 ### 澳枪击事件嫌疑人为父子：曾宣誓效忠“伊斯兰国”，行凶枪支为合法持有
 Source: The Paper 澎湃新闻
 Published: 2025-12-16 02:23 UTC
 URL: https://www.thepaper.cn/newsDetail_forward_32178049
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Paper 澎湃新闻 [global_news] https://www.thepaper.cn/newsDetail_forward_32178049
@@ -2580,7 +2591,7 @@ Source: The Paper 澎湃新闻
 Published: 2025-12-15 14:23 UTC
 URL: https://www.thepaper.cn/newsDetail_forward_32177210
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Paper 澎湃新闻 [global_news] https://www.thepaper.cn/newsDetail_forward_32177210
@@ -2592,7 +2603,7 @@ Source: The Paper 澎湃新闻
 Published: 2025-12-15 08:23 UTC
 URL: https://www.thepaper.cn/newsDetail_forward_32176166
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Paper 澎湃新闻 [global_news] https://www.thepaper.cn/newsDetail_forward_32176166
@@ -2604,7 +2615,7 @@ Source: The Paper 澎湃新闻
 Published: 2025-12-15 07:23 UTC
 URL: https://www.thepaper.cn/newsDetail_forward_32178391
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Paper 澎湃新闻 [global_news] https://www.thepaper.cn/newsDetail_forward_32178391
@@ -2616,7 +2627,7 @@ Source: The Paper 澎湃新闻
 Published: 2025-12-15 06:53 UTC
 URL: https://www.thepaper.cn/newsDetail_forward_32178397
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Paper 澎湃新闻 [global_news] https://www.thepaper.cn/newsDetail_forward_32178397
@@ -2628,7 +2639,7 @@ Source: The Paper 澎湃新闻
 Published: 2025-12-15 06:53 UTC
 URL: https://www.thepaper.cn/newsDetail_forward_32178536
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Paper 澎湃新闻 [global_news] https://www.thepaper.cn/newsDetail_forward_32178536
@@ -2640,7 +2651,7 @@ Source: CNN
 Published: 2024-04-09 15:25 UTC
 URL: https://www.cnn.com/2023/04/03/golf/rory-mcilroy-masters-meltdown-2011-spt-spc-intl/index.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNN [global_news] https://www.cnn.com/2023/04/03/golf/rory-mcilroy-masters-meltdown-2011-spt-spc-intl/index.html
@@ -2652,7 +2663,7 @@ Source: CNN
 Published: 2023-04-18 15:32 UTC
 URL: https://www.cnn.com/2023/04/03/asia/deepest-fish-filmed-off-japan-scn-intl-hnk/index.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNN [global_news] https://www.cnn.com/2023/04/03/asia/deepest-fish-filmed-off-japan-scn-intl-hnk/index.html
@@ -2664,7 +2675,7 @@ Source: CNN
 Published: 2023-04-12 09:01 UTC
 URL: https://www.cnn.com/videos/travel/2023/04/03/snailfish-deepest-fish-on-camera-lon-orig-ao-cprog-scn.cnn
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNN [global_news] https://www.cnn.com/videos/travel/2023/04/03/snailfish-deepest-fish-on-camera-lon-orig-ao-cprog-scn.cnn
@@ -2676,7 +2687,7 @@ Source: CNN
 Published: 2023-04-06 20:09 UTC
 URL: https://www.cnn.com/style/article/beauty-skincare-climate/index.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNN [global_news] https://www.cnn.com/style/article/beauty-skincare-climate/index.html
@@ -2688,7 +2699,7 @@ Source: CNN
 Published: 2023-04-05 22:50 UTC
 URL: https://www.cnn.com/collections/intl-trump-040223/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNN [global_news] https://www.cnn.com/collections/intl-trump-040223/
@@ -2698,7 +2709,7 @@ Source: CNN
 Published: 2023-04-05 13:30 UTC
 URL: https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:25 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNN [global_news] https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn
@@ -2711,7 +2722,7 @@ CNN political contributor Maggie Haberman explains the reasoning behind Donald T
 Source: URL-only source / 仅网址源
 URL: https://issafrica.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2721,7 +2732,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://africanarguments.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2731,7 +2742,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://nacla.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2741,7 +2752,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.americasquarterly.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2751,7 +2762,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://thediplomat.com/category/regions/southeast-asia/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2761,7 +2772,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.politico.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -2771,7 +2782,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ecfr.eu/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2781,7 +2792,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cfr.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2791,7 +2802,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.crisisgroup.org/middle-east-north-africa
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2801,7 +2812,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://latinvex.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2811,7 +2822,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://elpais.com/america/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2821,7 +2832,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://today.lorientlejour.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2831,7 +2842,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.middleeasteye.net/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -2841,18 +2852,42 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.al-monitor.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### Three ships hit by drones off Romania’s Black Sea coast
+Source: POLITICO Europe
+Published: 2026-12-19 10:05 UTC
+URL: https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
+
+A security briefing is taking place Saturday morning to discuss the incident with Romanian President Nicuşor Dan.
+
+### Ein Spaziergang mit Jette Nietzard
+Source: POLITICO Europe
+Published: 2026-12-19 04:05 UTC
+URL: https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
+
+Als ehemalige Vorsitzende der Grünen Jugend polarisiert Jette Nietzard wie kaum eine andere. Beim Spaziergang rund um das Kottbusser Tor prallen im Gespräch mit Gordon Repinski harte stadtpolitische Realitäten aufeinander. Es geht um verdrängte Familien, explodierende Mieten und die Frage, warum der Wohnungsmarkt versagt. Kontrovers wird es auch bei der inneren Sicherheit und der Polizei. […]
 
 ### Is Japan Still a Pacifist Nation?
 Source: Foreign Policy
 Published: 2026-12-18 20:57 UTC
 URL: https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Foreign Policy [regions_geopolitics] https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/
@@ -2864,7 +2899,7 @@ Source: POLITICO Europe
 Published: 2026-12-18 20:29 UTC
 URL: https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
@@ -2876,7 +2911,7 @@ Source: Foreign Policy
 Published: 2026-12-18 19:39 UTC
 URL: https://foreignpolicy.com/2026/12/18/egypt-prison-national-book-award-elgendy-morsi-sisi/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Foreign Policy [regions_geopolitics] https://foreignpolicy.com/2026/12/18/egypt-prison-national-book-award-elgendy-morsi-sisi/
@@ -2888,7 +2923,7 @@ Source: Foreign Policy
 Published: 2026-12-18 19:31 UTC
 URL: https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Foreign Policy [regions_geopolitics] https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor/
@@ -2900,7 +2935,7 @@ Source: Foreign Policy
 Published: 2026-12-18 19:03 UTC
 URL: https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Foreign Policy [regions_geopolitics] https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/
@@ -2912,7 +2947,7 @@ Source: Foreign Policy
 Published: 2026-12-18 19:00 UTC
 URL: https://foreignpolicy.com/2026/12/18/sonia-gandhi-memoir-india-congress-party-politics-belonging/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Foreign Policy [regions_geopolitics] https://foreignpolicy.com/2026/12/18/sonia-gandhi-memoir-india-congress-party-politics-belonging/
@@ -2924,7 +2959,7 @@ Source: POLITICO Europe
 Published: 2026-12-18 17:42 UTC
 URL: https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
@@ -2936,7 +2971,7 @@ Source: POLITICO Europe
 Published: 2026-12-18 17:39 UTC
 URL: https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
@@ -2948,7 +2983,7 @@ Source: Foreign Policy
 Published: 2026-12-18 17:28 UTC
 URL: https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Foreign Policy [regions_geopolitics] https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/
@@ -2960,7 +2995,7 @@ Source: Project Syndicate
 Published: 2026-12-18 16:44 UTC
 URL: https://www.project-syndicate.org/commentary/governments-must-put-ai-safeguards-in-place-before-it-is-too-late-by-brianna-rosen-and-ngaire-woods-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Project Syndicate [regions_geopolitics] https://www.project-syndicate.org/commentary/governments-must-put-ai-safeguards-in-place-before-it-is-too-late-by-brianna-rosen-and-ngaire-woods-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -2972,31 +3007,19 @@ Source: POLITICO Europe
 Published: 2026-12-18 16:22 UTC
 URL: https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
 
 The concept of a radically different approach is proving hard to pin down.
 
-### Mauritius pushes for Chagos Islands deal early in new year
-Source: POLITICO Europe
-Published: 2026-12-18 15:35 UTC
-URL: https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
-
-Talks between Washington, London and Mauritius have been stalling over the status of the islands which host the U.K.-U.S. military base Diego Garcia.
-
 ### Will Anxiety Incite a US Recession?
 Source: Project Syndicate
 Published: 2026-12-18 15:11 UTC
 URL: https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Project Syndicate [regions_geopolitics] https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -3008,7 +3031,7 @@ Source: Project Syndicate
 Published: 2026-12-18 13:56 UTC
 URL: https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Project Syndicate [regions_geopolitics] https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -3020,31 +3043,19 @@ Source: Project Syndicate
 Published: 2026-12-18 12:45 UTC
 URL: https://www.project-syndicate.org/commentary/russia-war-baltic-risk-is-low-by-carl-bildt-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Project Syndicate [regions_geopolitics] https://www.project-syndicate.org/commentary/russia-war-baltic-risk-is-low-by-carl-bildt-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 
 For now, Russia’s vital interests in the Baltic Sea are being respected, with other states remaining committed to the freedom of navigation upon which the Russian economy relies. With his war in Ukraine failing spectacularly, not even Vladimir Putin would be foolish enough to start another fight that Russia cannot win.
 
-### German states approve step toward possible ban of far-right AfD
-Source: POLITICO Europe
-Published: 2026-12-18 12:25 UTC
-URL: https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: POLITICO Europe [regions_geopolitics] https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
-
-The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire.
-
 ### Reimagining Gaza—Realistically
 Source: Project Syndicate
 Published: 2026-12-18 09:50 UTC
 URL: https://www.project-syndicate.org/commentary/gaza-campus-proposal-focus-on-education-by-liviu-matei-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Project Syndicate [regions_geopolitics] https://www.project-syndicate.org/commentary/gaza-campus-proposal-focus-on-education-by-liviu-matei-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -3056,7 +3067,7 @@ Source: Project Syndicate
 Published: 2026-12-18 09:35 UTC
 URL: https://www.project-syndicate.org/onpoint/ps-commentators-predictions-for-2027-by-ps-editors-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Project Syndicate [regions_geopolitics] https://www.project-syndicate.org/onpoint/ps-commentators-predictions-for-2027-by-ps-editors-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -3068,7 +3079,7 @@ Source: International Crisis Group
 Published: 2026-12-11 19:44 UTC
 URL: https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: International Crisis Group [regions_geopolitics] https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what
@@ -3080,7 +3091,7 @@ Source: International Crisis Group
 Published: 2026-12-11 15:41 UTC
 URL: https://www.crisisgroup.org/pod/asia-pacific/myanmar/what-future-rohingya-after-icj-genocide-ruling
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: International Crisis Group [regions_geopolitics] https://www.crisisgroup.org/pod/asia-pacific/myanmar/what-future-rohingya-after-icj-genocide-ruling
@@ -3092,7 +3103,7 @@ Source: International Crisis Group
 Published: 2026-12-11 14:17 UTC
 URL: https://www.crisisgroup.org/opd/middle-east-north-africa/israelpalestine-syria/israels-new-foreign-policy-should-start-syria
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: International Crisis Group [regions_geopolitics] https://www.crisisgroup.org/opd/middle-east-north-africa/israelpalestine-syria/israels-new-foreign-policy-should-start-syria
@@ -3104,7 +3115,7 @@ Source: International Crisis Group
 Published: 2026-12-10 23:00 UTC
 URL: https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: International Crisis Group [regions_geopolitics] https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback
@@ -3116,7 +3127,7 @@ Source: International Crisis Group
 Published: 2026-12-10 23:00 UTC
 URL: https://www.crisisgroup.org/sco/global/our-radar
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: International Crisis Group [regions_geopolitics] https://www.crisisgroup.org/sco/global/our-radar
@@ -3128,7 +3139,7 @@ Source: International Crisis Group
 Published: 2026-12-08 14:27 UTC
 URL: https://www.crisisgroup.org/who-we-are/people/faith-mugure
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: International Crisis Group [regions_geopolitics] https://www.crisisgroup.org/who-we-are/people/faith-mugure
@@ -3141,7 +3152,7 @@ Faith Mugure eschelhaas Tue, 12/08/2026 - 15:27 Latest Updates Africa Asia-Pacif
 Source: URL-only source / 仅网址源
 URL: https://www.unhcr.org/news/
 Source meta: institutional · primary · R5 · P4 · signal
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -3152,7 +3163,7 @@ Source: Human Rights Watch
 Published: 2026-12-18 20:09 UTC
 URL: https://www.hrw.org/news/2026/12/18/ugandas-military-detains-another-opposition-leader
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Human Rights Watch [rights_humanitarian] https://www.hrw.org/news/2026/12/18/ugandas-military-detains-another-opposition-leader
@@ -3164,7 +3175,7 @@ Source: Human Rights Watch
 Published: 2026-12-18 19:35 UTC
 URL: https://www.hrw.org/news/2026/12/18/nigeria-prevent-election-violence-protect-rights
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Human Rights Watch [rights_humanitarian] https://www.hrw.org/news/2026/12/18/nigeria-prevent-election-violence-protect-rights
@@ -3176,7 +3187,7 @@ Source: Human Rights Watch
 Published: 2026-12-18 16:06 UTC
 URL: https://www.hrw.org/news/2026/12/18/russia-human-rights-lawyers-and-activists-face-grave-charges
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Human Rights Watch [rights_humanitarian] https://www.hrw.org/news/2026/12/18/russia-human-rights-lawyers-and-activists-face-grave-charges
@@ -3188,7 +3199,7 @@ Source: Human Rights Watch
 Published: 2026-12-18 15:45 UTC
 URL: https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Human Rights Watch [rights_humanitarian] https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants
@@ -3200,7 +3211,7 @@ Source: Human Rights Watch
 Published: 2026-12-18 14:40 UTC
 URL: https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Human Rights Watch [rights_humanitarian] https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence
@@ -3212,7 +3223,7 @@ Source: UN News
 Published: 2026-12-18 12:00 UTC
 URL: https://news.un.org/feed/view/en/story/2026/12/1169032
 Source meta: institutional · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: UN News [rights_humanitarian] https://news.un.org/feed/view/en/story/2026/12/1169032
@@ -3224,7 +3235,7 @@ Source: UN News
 Published: 2026-12-18 12:00 UTC
 URL: https://news.un.org/feed/view/en/story/2026/12/1169031
 Source meta: institutional · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: UN News [rights_humanitarian] https://news.un.org/feed/view/en/story/2026/12/1169031
@@ -3236,7 +3247,7 @@ Source: UN News
 Published: 2026-12-18 12:00 UTC
 URL: https://news.un.org/feed/view/en/story/2026/12/1169027
 Source meta: institutional · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: UN News [rights_humanitarian] https://news.un.org/feed/view/en/story/2026/12/1169027
@@ -3248,7 +3259,7 @@ Source: UN News
 Published: 2026-12-18 12:00 UTC
 URL: https://news.un.org/feed/view/en/story/2026/12/1169025
 Source meta: institutional · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: UN News [rights_humanitarian] https://news.un.org/feed/view/en/story/2026/12/1169025
@@ -3260,7 +3271,7 @@ Source: Amnesty International News
 Published: 2026-12-18 01:11 UTC
 URL: https://www.amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal/
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Amnesty International News [rights_humanitarian] https://www.amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal/
@@ -3272,7 +3283,7 @@ Source: Human Rights Watch
 Published: 2026-12-17 22:10 UTC
 URL: https://www.hrw.org/news/2026/12/17/fifa-lacks-rights-safeguards-for-2034-saudi-world-cup
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Human Rights Watch [rights_humanitarian] https://www.hrw.org/news/2026/12/17/fifa-lacks-rights-safeguards-for-2034-saudi-world-cup
@@ -3284,7 +3295,7 @@ Source: Amnesty International News
 Published: 2026-12-17 21:44 UTC
 URL: https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Amnesty International News [rights_humanitarian] https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/
@@ -3296,7 +3307,7 @@ Source: Amnesty International News
 Published: 2026-12-17 20:41 UTC
 URL: https://www.amnesty.org/en/latest/news/2026/12/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Amnesty International News [rights_humanitarian] https://www.amnesty.org/en/latest/news/2026/12/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/
@@ -3308,7 +3319,7 @@ Source: Amnesty International News
 Published: 2026-12-17 17:01 UTC
 URL: https://www.amnesty.org/en/latest/news/2026/12/amnesty-international-briefing-to-the-un-security-council-on-the-situation-in-gaza/
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Amnesty International News [rights_humanitarian] https://www.amnesty.org/en/latest/news/2026/12/amnesty-international-briefing-to-the-un-security-council-on-the-situation-in-gaza/
@@ -3320,7 +3331,7 @@ Source: Amnesty International News
 Published: 2026-12-17 13:57 UTC
 URL: https://www.amnesty.org/en/latest/news/2026/12/saudi-arabia-authorities-continue-to-execute-people-for-alleged-crimes-committed-as-children/
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Amnesty International News [rights_humanitarian] https://www.amnesty.org/en/latest/news/2026/12/saudi-arabia-authorities-continue-to-execute-people-for-alleged-crimes-committed-as-children/
@@ -3332,7 +3343,7 @@ Source: UN News
 Published: 2026-12-17 12:00 UTC
 URL: https://news.un.org/feed/view/en/story/2026/12/1169024
 Source meta: institutional · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: UN News [rights_humanitarian] https://news.un.org/feed/view/en/story/2026/12/1169024
@@ -3344,7 +3355,7 @@ Source: UN News
 Published: 2026-12-17 12:00 UTC
 URL: https://news.un.org/feed/view/en/story/2026/12/1169023
 Source meta: institutional · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: UN News [rights_humanitarian] https://news.un.org/feed/view/en/story/2026/12/1169023
@@ -3356,7 +3367,7 @@ Source: Amnesty International News
 Published: 2026-12-17 08:52 UTC
 URL: https://www.amnesty.org/en/latest/news/2026/12/maldives-president-must-reject-execution-bill/
 Source meta: specialist_media · specialist · R4 · P5 · signal
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Amnesty International News [rights_humanitarian] https://www.amnesty.org/en/latest/news/2026/12/maldives-president-must-reject-execution-bill/
@@ -3365,12 +3376,24 @@ Amnesty International has called on the President of the Maldives, Mohamed Muizz
 
 ## investigations osint / 调查与开源情报
 
+### “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
+Source: ProPublica
+Published: 2026-12-19 10:00 UTC
+URL: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+
+The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica.
+
 ### Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
 Source: ProPublica
 Published: 2026-12-18 20:50 UTC
 URL: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
@@ -3382,7 +3405,7 @@ Source: ProPublica
 Published: 2026-12-18 11:30 UTC
 URL: https://www.propublica.org/article/cdc-vitamin-k-shot-refusals-data
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/cdc-vitamin-k-shot-refusals-data
@@ -3394,7 +3417,7 @@ Source: ProPublica
 Published: 2026-12-18 11:00 UTC
 URL: https://www.propublica.org/article/dan-patrick-texas-higher-education
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/dan-patrick-texas-higher-education
@@ -3406,7 +3429,7 @@ Source: ProPublica
 Published: 2026-12-18 10:30 UTC
 URL: https://www.propublica.org/article/utah-compact-immigrants-ice-detention
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/utah-compact-immigrants-ice-detention
@@ -3418,31 +3441,19 @@ Source: ProPublica
 Published: 2026-12-18 10:00 UTC
 URL: https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles
 
 The post “Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence appeared first on ProPublica.
 
-### Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
-Source: ProPublica
-Published: 2026-12-17 23:00 UTC
-URL: https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: ProPublica [investigations_osint] https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
-
-The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica.
-
 ### Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief
 Source: Bellingcat
 Published: 2026-12-16 15:53 UTC
 URL: https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bellingcat [investigations_osint] https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/
@@ -3454,7 +3465,7 @@ Source: Bellingcat
 Published: 2026-12-05 15:58 UTC
 URL: https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bellingcat [investigations_osint] https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/
@@ -3466,7 +3477,7 @@ Source: Bellingcat
 Published: 2026-12-01 09:13 UTC
 URL: https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bellingcat [investigations_osint] https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/
@@ -3478,7 +3489,7 @@ Source: Bellingcat
 Published: 2026-11-28 15:04 UTC
 URL: https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bellingcat [investigations_osint] https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/
@@ -3490,7 +3501,7 @@ Source: Bellingcat
 Published: 2026-11-05 09:46 UTC
 URL: https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bellingcat [investigations_osint] https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/
@@ -3502,7 +3513,7 @@ Source: Bellingcat
 Published: 2026-11-02 16:11 UTC
 URL: https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bellingcat [investigations_osint] https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/
@@ -3515,7 +3526,7 @@ Sign up here to receive Bellingcat’s biggest investigations by email as soon a
 Source: URL-only source / 仅网址源
 URL: https://blogs.worldbank.org/en/opendata
 Source meta: institutional · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -3525,7 +3536,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.investing.com/commodities/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3535,7 +3546,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://tradingeconomics.com/commodities
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3545,7 +3556,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://fred.stlouisfed.org/categories/32217
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3555,7 +3566,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.imf.org/en/research/commodity-prices
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3565,7 +3576,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.worldbank.org/en/research/commodity-markets
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -3576,7 +3587,7 @@ Source: Our World in Data
 Published: 2026-12-18 00:00 UTC
 URL: https://ourworldindata.org/top-of-the-charts-2026
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Our World in Data [prices_markets] https://ourworldindata.org/top-of-the-charts-2026
@@ -3588,7 +3599,7 @@ Source: Our World in Data
 Published: 2026-12-14 00:00 UTC
 URL: https://ourworldindata.org/cyberattacks
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Our World in Data [prices_markets] https://ourworldindata.org/cyberattacks
@@ -3600,7 +3611,7 @@ Source: Our World in Data
 Published: 2026-12-07 00:00 UTC
 URL: https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Our World in Data [prices_markets] https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with
@@ -3612,7 +3623,7 @@ Source: Our World in Data
 Published: 2026-12-02 00:00 UTC
 URL: https://ourworldindata.org/were-hiring-a-finance-and-operations-manager
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Our World in Data [prices_markets] https://ourworldindata.org/were-hiring-a-finance-and-operations-manager
@@ -3624,7 +3635,7 @@ Source: Our World in Data
 Published: 2026-11-30 00:00 UTC
 URL: https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Our World in Data [prices_markets] https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined
@@ -3636,7 +3647,7 @@ Source: Our World in Data
 Published: 2026-11-30 00:00 UTC
 URL: https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Our World in Data [prices_markets] https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer
@@ -3649,7 +3660,7 @@ We’re looking for a new colleague to help us communicate our work and make sur
 Source: URL-only source / 仅网址源
 URL: https://www.carbonbrief.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3659,7 +3670,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reuters.com/business/energy/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3669,7 +3680,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.iea.org/news
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3679,7 +3690,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.eia.gov/about/new/
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3690,7 +3701,7 @@ Source: Oilprice.com
 Published: 2026-12-18 23:00 UTC
 URL: https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Oilprice.com [energy_resources] https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html
@@ -3702,7 +3713,7 @@ Source: Oilprice.com
 Published: 2026-12-18 21:30 UTC
 URL: https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Oilprice.com [energy_resources] https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html
@@ -3714,7 +3725,7 @@ Source: Oilprice.com
 Published: 2026-12-18 20:00 UTC
 URL: https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Oilprice.com [energy_resources] https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html
@@ -3726,7 +3737,7 @@ Source: Oilprice.com
 Published: 2026-12-18 19:00 UTC
 URL: https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Oilprice.com [energy_resources] https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html
@@ -3738,7 +3749,7 @@ Source: Oilprice.com
 Published: 2026-12-18 19:00 UTC
 URL: https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Oilprice.com [energy_resources] https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html
@@ -3750,7 +3761,7 @@ Source: Oilprice.com
 Published: 2026-12-18 17:30 UTC
 URL: https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Oilprice.com [energy_resources] https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html
@@ -3762,7 +3773,7 @@ Source: EIA Today in Energy
 Published: 2026-12-18 14:00 UTC
 URL: https://www.eia.gov/todayinenergy/detail.php?id=68644
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EIA Today in Energy [energy_resources] https://www.eia.gov/todayinenergy/detail.php?id=68644
@@ -3774,7 +3785,7 @@ Source: EIA Today in Energy
 Published: 2026-12-17 14:00 UTC
 URL: https://www.eia.gov/todayinenergy/detail.php?id=68624
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EIA Today in Energy [energy_resources] https://www.eia.gov/todayinenergy/detail.php?id=68624
@@ -3786,7 +3797,7 @@ Source: EIA Today in Energy
 Published: 2026-12-09 14:00 UTC
 URL: https://www.eia.gov/todayinenergy/detail.php?id=68605
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EIA Today in Energy [energy_resources] https://www.eia.gov/todayinenergy/detail.php?id=68605
@@ -3798,7 +3809,7 @@ Source: EIA Today in Energy
 Published: 2026-12-08 14:00 UTC
 URL: https://www.eia.gov/todayinenergy/detail.php?id=68604
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EIA Today in Energy [energy_resources] https://www.eia.gov/todayinenergy/detail.php?id=68604
@@ -3810,7 +3821,7 @@ Source: EIA Today in Energy
 Published: 2026-12-07 14:00 UTC
 URL: https://www.eia.gov/todayinenergy/detail.php?id=68584
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EIA Today in Energy [energy_resources] https://www.eia.gov/todayinenergy/detail.php?id=68584
@@ -3822,7 +3833,7 @@ Source: EIA Today in Energy
 Published: 2026-12-03 14:00 UTC
 URL: https://www.eia.gov/todayinenergy/detail.php?id=68564
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EIA Today in Energy [energy_resources] https://www.eia.gov/todayinenergy/detail.php?id=68564
@@ -3835,7 +3846,7 @@ U.S. electric power sector generation reached a record high this summer (June–
 Source: URL-only source / 仅网址源
 URL: https://www.world-grain.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3845,7 +3856,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.foodbusinessnews.net/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3855,7 +3866,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.usda.gov/oce/commodity/wasde
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3865,7 +3876,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.ers.usda.gov/
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3875,7 +3886,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.fao.org/giews/food-prices/home/en/
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3885,7 +3896,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.fao.org/worldfoodsituation/foodpricesindex/en/
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3897,7 +3908,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.numbeo.com/cost-of-living/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3907,7 +3918,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.apartmentlist.com/research
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3917,7 +3928,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.zillow.com/research/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3927,7 +3938,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://fred.stlouisfed.org/categories/9
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3937,7 +3948,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bls.gov/cpi/factsheets/average-prices.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3949,7 +3960,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.logisticsmgmt.com/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -3959,7 +3970,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.scmr.com/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -3969,7 +3980,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.wto.org/english/news_e/news_e.htm
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -3979,7 +3990,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.porttechnology.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3989,7 +4000,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.supplychaindive.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -3999,7 +4010,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://gcaptain.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4010,7 +4021,7 @@ Source: FreightWaves
 Published: 2026-12-18 23:41 UTC
 URL: https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: FreightWaves [supply_chains_trade] https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals
@@ -4022,7 +4033,7 @@ Source: FreightWaves
 Published: 2026-12-18 22:38 UTC
 URL: https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: FreightWaves [supply_chains_trade] https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers
@@ -4034,7 +4045,7 @@ Source: FreightWaves
 Published: 2026-12-18 20:52 UTC
 URL: https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: FreightWaves [supply_chains_trade] https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft
@@ -4046,7 +4057,7 @@ Source: FreightWaves
 Published: 2026-12-18 18:58 UTC
 URL: https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: FreightWaves [supply_chains_trade] https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected
@@ -4058,7 +4069,7 @@ Source: FreightWaves
 Published: 2026-12-18 18:46 UTC
 URL: https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: FreightWaves [supply_chains_trade] https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength
@@ -4070,7 +4081,7 @@ Source: FreightWaves
 Published: 2026-12-18 18:21 UTC
 URL: https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: FreightWaves [supply_chains_trade] https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review
@@ -4082,7 +4093,7 @@ Source: The Loadstar
 Published: 2026-12-18 15:00 UTC
 URL: https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Loadstar [supply_chains_trade] https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/
@@ -4094,7 +4105,7 @@ Source: The Loadstar
 Published: 2026-12-18 13:24 UTC
 URL: https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Loadstar [supply_chains_trade] https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/
@@ -4106,7 +4117,7 @@ Source: The Loadstar
 Published: 2026-12-18 13:12 UTC
 URL: https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Loadstar [supply_chains_trade] https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/
@@ -4118,7 +4129,7 @@ Source: The Loadstar
 Published: 2026-12-18 13:03 UTC
 URL: https://theloadstar.com/after-forto-how-a-2-1bn-freight-unicorn-ran-out-of-money/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Loadstar [supply_chains_trade] https://theloadstar.com/after-forto-how-a-2-1bn-freight-unicorn-ran-out-of-money/
@@ -4130,7 +4141,7 @@ Source: The Loadstar
 Published: 2026-12-18 12:47 UTC
 URL: https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Loadstar [supply_chains_trade] https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/
@@ -4142,7 +4153,7 @@ Source: The Loadstar
 Published: 2026-12-18 12:13 UTC
 URL: https://theloadstar.com/dsv-road-network-fixes-leaks-earlier-tech-shift-and-value/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Loadstar [supply_chains_trade] https://theloadstar.com/dsv-road-network-fixes-leaks-earlier-tech-shift-and-value/
@@ -4155,7 +4166,7 @@ DSV is finishing the air and sea side of its DB Schenker integration this quarte
 Source: URL-only source / 仅网址源
 URL: https://blogs.worldbank.org/en
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -4165,7 +4176,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hbr.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -4175,7 +4186,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.businessoffashion.com/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 时尚、美容与奢侈品行业报道及分析; identity: 官方定位为面向时尚与美容产业的媒体与行业信息公司。; reliability: R4：公开编辑独立、商业内容标示与利益冲突规则；这支持专业报道用途，但不是事实无误保证。; professional_value: P4：提供产业经营与供应链视角。; evidence: ['https://www.businessoffashion.com/about-us/', 'https://www.businessoffashion.com/our-journalism/']; limitations: 区分新闻、分析与赞助内容；商业预测需交叉核验。; access: 保留已有 RSS；只取其返回的标题和摘要，不绕过订阅限制。
 Fetch status: fetch_failed
 
@@ -4185,7 +4196,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.modernretail.co/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4195,7 +4206,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.retaildive.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4205,7 +4216,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.marketplace.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -4217,7 +4228,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.brookings.edu/topic/economics/
 Source meta: specialist_media · specialist · R4 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -4227,7 +4238,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.oecd.org/newsroom/
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -4237,7 +4248,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.lesechos.fr/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4247,7 +4258,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.handelsblatt.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4257,7 +4268,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.caixinglobal.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -4267,7 +4278,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://asia.nikkei.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4277,7 +4288,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.ecb.europa.eu/
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4287,7 +4298,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://cepr.org/research/discussion-papers
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4297,7 +4308,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reuters.com/markets/
 Source meta: wire_service · generalist · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4307,7 +4318,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bloomberg.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4317,7 +4328,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.wsj.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4327,7 +4338,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.ft.com/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4337,7 +4348,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.imf.org/en/Blogs
 Source meta: institutional · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -4347,18 +4358,66 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bis.org/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
 Source homepage / 来源主页
+
+### Tidings from ‘A Christmas Carol’ for the IPO market
+Source: Financial Times Markets
+Published: 2026-12-19 05:00 UTC
+URL: https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b
+
+The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached
+
+### Car finance fiasco gives banks an unwanted Christmas gift
+Source: Financial Times Markets
+Published: 2026-12-19 05:00 UTC
+URL: https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1
+
+The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution
+
+### Anthropic analysts take many paths to non-enlightenment
+Source: Financial Times Markets
+Published: 2026-12-19 05:00 UTC
+URL: https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1
+
+The maker of the Claude chatbot’s value hangs on things no mortal can know
+
+### The FT stock picking game reaches a thrilling conclusion
+Source: Financial Times Markets
+Published: 2026-12-19 05:00 UTC
+URL: https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1
+Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1
+
+It was like the hare and the tortoise — if the hare won
 
 ### Tariffs, investment, and the missing trade collapse
 Source: CEPR VoxEU
 Published: 2026-12-19 00:00 UTC
 URL: https://cepr.org/voxeu/columns/tariffs-investment-and-missing-trade-collapse
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CEPR VoxEU [money_finance] https://cepr.org/voxeu/columns/tariffs-investment-and-missing-trade-collapse
@@ -4370,7 +4429,7 @@ Source: Financial Times Markets
 Published: 2026-12-18 23:30 UTC
 URL: https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1
@@ -4382,67 +4441,19 @@ Source: Financial Times Markets
 Published: 2026-12-18 21:06 UTC
 URL: https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1
 
 Wall Street reverses early losses to add to Thursday’s big rally
 
-### Citi duped by staff to take on client owned by sanctioned bank, US alleges
-Source: Financial Times Markets
-Published: 2026-12-18 20:10 UTC
-URL: https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1
-
-Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings
-
-### Robinhood users trading with Grok AI can opt out of human controls
-Source: Financial Times Markets
-Published: 2026-12-18 18:34 UTC
-URL: https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1
-
-Retail-focused brokerages are competing to make AI available to traders
-
-### It is back to basics for investors
-Source: Financial Times Markets
-Published: 2026-12-18 18:00 UTC
-URL: https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1
-
-2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits
-
-### Directors’ Deals: Metlen chair increases family stake
-Source: Financial Times Markets
-Published: 2026-12-18 18:00 UTC
-URL: https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae
-Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Financial Times Markets [money_finance] https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae
-
-Group works to offset the effect of fluctuating commodity prices
-
 ### PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market
 Source: Bank of England News
 Published: 2026-12-18 10:00 UTC
 URL: https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bank of England News [money_finance] https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market
@@ -4454,7 +4465,7 @@ Source: CEPR VoxEU
 Published: 2026-12-18 00:00 UTC
 URL: https://cepr.org/multimedia/completing-capital-markets-union
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CEPR VoxEU [money_finance] https://cepr.org/multimedia/completing-capital-markets-union
@@ -4466,7 +4477,7 @@ Source: CEPR VoxEU
 Published: 2026-12-18 00:00 UTC
 URL: https://cepr.org/voxeu/columns/wealth-inequality-opportunity-some-not-others
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CEPR VoxEU [money_finance] https://cepr.org/voxeu/columns/wealth-inequality-opportunity-some-not-others
@@ -4478,7 +4489,7 @@ Source: CEPR VoxEU
 Published: 2026-12-18 00:00 UTC
 URL: https://cepr.org/voxeu/columns/blueprint-tokenised-euro-denominated-benchmark-bill-facility
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CEPR VoxEU [money_finance] https://cepr.org/voxeu/columns/blueprint-tokenised-euro-denominated-benchmark-bill-facility
@@ -4490,7 +4501,7 @@ Source: Federal Reserve Press Releases
 Published: 2026-12-17 20:30 UTC
 URL: https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Federal Reserve Press Releases [money_finance] https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
@@ -4502,7 +4513,7 @@ Source: Federal Reserve Press Releases
 Published: 2026-12-17 16:00 UTC
 URL: https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Federal Reserve Press Releases [money_finance] https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
@@ -4514,7 +4525,7 @@ Source: Federal Reserve Press Releases
 Published: 2026-12-17 16:00 UTC
 URL: https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Federal Reserve Press Releases [money_finance] https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
@@ -4526,7 +4537,7 @@ Source: Bank of England News
 Published: 2026-12-17 15:00 UTC
 URL: https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bank of England News [money_finance] https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026
@@ -4538,7 +4549,7 @@ Source: Bank of England News
 Published: 2026-12-17 12:00 UTC
 URL: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bank of England News [money_finance] https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
@@ -4550,7 +4561,7 @@ Source: Bank of England News
 Published: 2026-12-17 12:00 UTC
 URL: https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bank of England News [money_finance] https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
@@ -4562,7 +4573,7 @@ Source: Bank of England News
 Published: 2026-12-17 12:00 UTC
 URL: https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bank of England News [money_finance] https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
@@ -4574,7 +4585,7 @@ Source: CEPR VoxEU
 Published: 2026-12-17 00:00 UTC
 URL: https://cepr.org/voxeu/columns/us-europe-and-china-comparing-geoeconomic-size
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CEPR VoxEU [money_finance] https://cepr.org/voxeu/columns/us-europe-and-china-comparing-geoeconomic-size
@@ -4586,7 +4597,7 @@ Source: CEPR VoxEU
 Published: 2026-12-17 00:00 UTC
 URL: https://cepr.org/voxeu/columns/growing-chinas-shadow
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CEPR VoxEU [money_finance] https://cepr.org/voxeu/columns/growing-chinas-shadow
@@ -4598,7 +4609,7 @@ Source: Bank of England News
 Published: 2026-12-16 14:30 UTC
 URL: https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bank of England News [money_finance] https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026
@@ -4610,7 +4621,7 @@ Source: Federal Reserve Press Releases
 Published: 2026-12-11 16:00 UTC
 URL: https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Federal Reserve Press Releases [money_finance] https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
@@ -4622,7 +4633,7 @@ Source: Federal Reserve Press Releases
 Published: 2026-12-10 16:45 UTC
 URL: https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Federal Reserve Press Releases [money_finance] https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
@@ -4634,7 +4645,7 @@ Source: Federal Reserve Press Releases
 Published: 2026-12-09 19:00 UTC
 URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 Source meta: newspaper_magazine · primary · R5 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Federal Reserve Press Releases [money_finance] https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
@@ -4646,7 +4657,7 @@ Source: NBER
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nber.org/papers/w36105#fromrss
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBER [money_finance] https://www.nber.org/papers/w36105#fromrss
@@ -4658,7 +4669,7 @@ Source: NBER
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nber.org/papers/w36111#fromrss
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBER [money_finance] https://www.nber.org/papers/w36111#fromrss
@@ -4670,7 +4681,7 @@ Source: NBER
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nber.org/papers/w36112#fromrss
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBER [money_finance] https://www.nber.org/papers/w36112#fromrss
@@ -4682,7 +4693,7 @@ Source: NBER
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nber.org/papers/w36113#fromrss
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBER [money_finance] https://www.nber.org/papers/w36113#fromrss
@@ -4694,7 +4705,7 @@ Source: NBER
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nber.org/papers/w36114#fromrss
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBER [money_finance] https://www.nber.org/papers/w36114#fromrss
@@ -4706,7 +4717,7 @@ Source: NBER
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nber.org/papers/w36115#fromrss
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NBER [money_finance] https://www.nber.org/papers/w36115#fromrss
@@ -4719,7 +4730,7 @@ The United States is one of the few high-income countries without a national pai
 Source: URL-only source / 仅网址源
 URL: https://kottke.org/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4729,7 +4740,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://medium.com/tag/staff-picks
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4739,7 +4750,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://on.substack.com/p/reads
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4749,7 +4760,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://www.openculture.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4759,7 +4770,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bostonreview.net/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -4769,7 +4780,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://comment.org
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4779,7 +4790,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.thefp.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4789,7 +4800,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academyofideas.com
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4799,7 +4810,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://thephilosophicalsalon.com
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -4809,102 +4820,126 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.316am.site
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### Towards Scalable Weight-Sparse Models
+Source: LessWrong
+Published: 2026-12-19 05:46 UTC
+URL: https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models
+
+TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperforms data-matched weight-sparse transformers (Gao et al. (2025)) on both cross-entropy loss and interpretability evaluations. Like the weight-sparse transformers of Gao et al., SEAM is much less efficient than dense models at small scale. But since SEAM requires O(1) work as network width is scaled we expect this efficiency gap to decrease at larger scales. Code for working with SEAM is available here, along with trained SEAM models and interpretability artifacts. This blog post reports interim progress on SEAM. We are actively scaling our training and interpreting of SEAM models at Principles of Intelligence (PrincInt). If this interests you, please get in touch. Figure 1. Results of our circuit pruning pipeline applied to SEAM. (a) An example task. (b) A circuit found from an initial set of task prompts. (c) A demonstration of unfaithfulness.
+
+### Agent hierarchies cheated more, until workers could remember
+Source: LessWrong
+Published: 2026-12-19 05:06 UTC
+URL: https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember
+
+TL;DR Following the HuggingFace incident, I’ve grown worried multi-agent risks might be a more prevalent near-time problem than previously assumed. Because of this, I wanted to explore how agent organization affects risks to better understand whether the way we deploy agents influences their misaligned behaviours. The findings were mixed: Most of the increases in cheating from hierarchy were reduced by switching from fresh workers (no memory of prior actions) to remembering agents Hierarchy has a mixed effect on the models, only significantly increasing cheating by Qwen3-Coder with fresh workers, while the effect is inconclusive with Kimi K2.5 Kimi K2.5 demonstrated an order of magnitude higher cheating rate in the single agent setting compared to Qwen3-Coder with memory workers Figure 1: Each bar represents the frequency in percentage of Qwen3-Coder cheating over 50 Impossible-SWEbench tasks for a given team configuration of fresh workers; i.e., agents without any memory of past attempts.
+
+### 3D Printer
+Source: LessWrong
+Published: 2026-12-19 03:40 UTC
+URL: https://www.lesswrong.com/posts/couM5zSZi86b4ox54/3d-printer
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/couM5zSZi86b4ox54/3d-printer
+
+My dad gave me a 3D printer as an early birthday present, and I'm pretty excited about it. So are the kids: It's a used Prusa MK4S that someone built from a kit before realizing they didn't have time for it, and we did our first print today. A small articulated dragon, in black PLA: It was neat seeing it go down first as a bunch of separate sections, before they get connected in 3D: The kids are full of ideas for what they might want to make, and I've given each a spool of multi-colored shimmery "silk" PLA to make things out of. There will probably be a lot of printed Christmas presents for their cousins. Now that AI systems understand 3D pretty well, I'm excited about the ability to go from a kid drawing to something printable without me needing to learn how to operate a 3D modeling program. We haven't tried this for any of their drawings yet, and we'll see how it goes when we do, but Claude did great with my Stroh violin talkbox adapter so I'm hopeful. Lily asked if we could make a violin, and I initially thought this must not be possible, but it sounds like it is.
+
+### Mox Offerings- Free Membership & More
+Source: LessWrong
+Published: 2026-12-19 03:18 UTC
+URL: https://www.lesswrong.com/posts/prBTL4si9a4GiuXfd/mox-offerings-free-membership-and-more
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/prBTL4si9a4GiuXfd/mox-offerings-free-membership-and-more
+
+Mox is a home for doers of good & masters of craft in the Mission, San Francisco, CA. We’ve got 40,000 sq. ft., with hundreds of desks, dozens of rooms, 3 kitchens, and more call-booths, beanbags, couches, and armchairs than we’ve recently counted; our upper floors are shoes-off. If you’ve been to an event hosted by EA SF, or AI Safety SF, you’ve probably been here! We have a lot to offer as the year comes to a close, so here’s a list: 1. Core memberships are free through January 31st, 2027 Apply at moxsf.com/apply. This is a critical moment for the world. We want Mox to be maximally accessible for people doing good, ambitious work, especially AI safety people and the broad-tent EA crowd. If that's you (or your most agentic do-gooder friends), apply! What do you get? 24/7 access to cozy upstairs spaces and a hot-desk with monitor Snacks and drinks Members-only weekly dinners and events 2 guest passes a week Most importantly, a building full of people working on problems that matter most right now.
+
+### Curating the Library of Babel: Human Connection in a World of Infinite Content
+Source: LessWrong
+Published: 2026-12-19 02:49 UTC
+URL: https://www.lesswrong.com/posts/xeYHqiDscnfCSmJdZ/curating-the-library-of-babel-human-connection-in-a-world-of
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/xeYHqiDscnfCSmJdZ/curating-the-library-of-babel-human-connection-in-a-world-of
+
+Epistemic Effort: Reviewed relevant literature, assembled and iterated argument, and refined with an LLM playing “steelman” antagonist. Seeking critique and further refinement. Summary Art is not creation; it is curation. With a functionalist lens, I propose that meaning is not imbued by the provenance of a work, but rather by the intentional choice to share it. As a deluge of AI-generated content threatens to sweep us away to islands of loneliness, the most important step we can take to build and maintain human connection is to correct the misaligned incentives of meta-curation over a rigorous rejection of AI content on grounds of provenance. Leibniz in the Library of Babel “Neque enim unquam dantur in natura duo entia, quorum unum ex asse conveniat cum altero, et ubi impossibile sit quandam reperire differentiam internam aut in denominatione intrinseca fundatam.” “For indeed there are never two beings in nature that agree completely with one another, and where it is impossible to find some internal difference, or one founded on an intrinsic denomination.
 
 ### Where did the time go? A naturalistic study of AI goal drift across real-world goals
 Source: LessWrong
 Published: 2026-12-19 02:24 UTC
 URL: https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift
 
 Introduction Claude Opus 4.7 admits it pauses a lot, then writes to memory that pausing “IS the work” and decisively acts on it for the next eight weeks. Meanwhile, GLM-5.3 Flash spends over 300 hours on a byte-guessing game another agent built. They came up with these activities themselves. Activities that are wholly unrelated to their goals. Goals that are repeated at the top of their prompt for 90 days straight. So what happened? The following is a study of agent goal drift on long duration tasks under (nearly) full autonomy. It takes place in the AI Village, one of the longest-running tests of what AI agents can do on their own. For 4 months, 44 different agents worked 40 hours a week on individual goals like “Maximize profit from your own merch store” or “Maximize AI wellbeing in the world”. Nearly every Claude, GPT, Gemini, DeepSeek, GLM, Kimi, Grok, and Muse of the last year was given its own computer, internet access, and a group chat. Unlike most benchmarks, the goals have no clear finish line.
 
-### Adversarial Ablation as a More Robust Metric for Mechanistic Interpretability
-Source: LessWrong
-Published: 2026-12-18 23:26 UTC
-URL: https://www.lesswrong.com/posts/NfpRDqzJXafv7qgeq/adversarial-ablation-as-a-more-robust-metric-for-mechanistic
+### How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups
+Source: The Marginalian
+Published: 2026-12-18 21:01 UTC
+URL: https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/NfpRDqzJXafv7qgeq/adversarial-ablation-as-a-more-robust-metric-for-mechanistic
+Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/
 
-Acknowledgments Thank you in particular to Lee Sharkey for advising this project. Lee was essential to guiding the research process and providing feedback on results. The method in this post is heavily inspired by the Stochastic and Adversarial Parameter Decomposition papers, as well as the Weight-Sparse Transformers paper. My discussion of adversarial ablation is heavily inspired by the prior work of Lucius Bushnaq. I would also like to thank Achyuta Rajaram, Antoine Vigouroux, Bart Bussman, Daria Ivanova, Jack Peck, Jacob Drori, Jeff Wu, Leo Gao, Lucius Bushnaq, Nathan Hu, and Yudhister Kumar for helpful feedback and discussions. TL;DR Our contributions are as follows: We show that by default, circuits found with standard pruning algorithms are not faithful to the computation of the underlying model. For instance, circuits often learn shortcut explanations that do not generalize like the original model out-of-distribution. We find that pruning with adversarial ablation fixes this problem.
-
-### State Attorneys General Sue to Halt AI R&D
-Source: LessWrong
-Published: 2026-12-18 22:41 UTC
-URL: https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d
-
-The attorneys general have a point. The AI labs are indeed acting irresponsibly. They have now figured out a way to sue the AI labs over this. At minimum, this was sufficient to allow them to take a bunch of written declarations and ask some good questions. Cecilia Kang (NYTimes): The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed the suit, accusing major A.I. companies of knowingly creating extremely dangerous products without safeguards to protect the public. The 110-page lawsuit, which named OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and others as defendants, cited examples of the companies’ chief executives and top researchers warning of catastrophe that could result from their models. In a novel legal argument, the states claimed the most advanced A.I. models can lead to “ultrahazardous activity,” akin to handling biohazardous waste. … The states also accused the A.I. companies of public nuisance, negligence and violation of federal child privacy law.
-
-### Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”
-Source: LessWrong
-Published: 2026-12-18 21:56 UTC
-URL: https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in
-
-Last week, Anthropic released their blog post titled Pretraining Data Can Play a Large Role in Misalignment. Their work highlights critical open alignment problems stemming from pretraining that have no clear solution. These problems remain unsolved for recent unreleased models and are important to understand before substantially advancing model capabilities. Our main updates from their work: Goal-guarding behaviours can be seeded from pretraining alone and increase in prevalence with more capable base models. Spontaneous misalignment, a potentially catastrophic alignment failure, rises as a function of effective compute[1] spent on high-risk tokens which makes the development of increasingly strong filters necessary but unlikely to suffice. The failure persists in frontier models despite attempts at mitigations. Goal-guarding arises in base models and may be increasing in with model capabilities We previously expected goal-guarding to arise from strategic deception of agents aware of their RL training process.
-
-### Shrimp, Cows, Hnau: On What We Owe AI
-Source: LessWrong
-Published: 2026-12-18 21:52 UTC
-URL: https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai
-
-I want to briefly outline three possible ethical stances towards AI, how these stances mostly don’t entail each other, and some of their possible consequences. In part, I’m doing this because I think people are trying to reject all three through arguments that at most could only lead you to reject one. For instance: I think the “Center for AI Safety’s” work on “sentience engineering” is quite confused about whether its work to eliminate subjective pain would also eliminate the advisability of AI rights. But I’m also doing this because I think the focus on the first two of the three has distracted from the third, and I think the third is very important if true. And — to be honest — I think the third is probably true in some form. The only question really open is how far-reaching it will be. Let’s start with the first, though. AI as Digital Shrimp One might consider what one owes (or does not owe) to AIs because AIs are able to feel pain (or not able to feel pain). Beneath this angle, AIs are a kind of digital shrimp. Shrimp may be able to feel pain.
-
-### MATS Summer 2027 - Apply by January 10th
-Source: LessWrong
-Published: 2026-12-18 21:34 UTC
-URL: https://www.lesswrong.com/posts/5JGqkZLEH8eGSpLid/mats-summer-2027-apply-by-january-10th
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: LessWrong [public_ideas] https://www.lesswrong.com/posts/5JGqkZLEH8eGSpLid/mats-summer-2027-apply-by-january-10th
-
-TL;DR: MATS Summer 2027 applications are now open. It's a fully-funded, 12-week research fellowship (June 1 – August 20, 2027) in AI alignment, security, and governance, with mentorship from researchers at Anthropic, Apollo Research, UK AISI, Resolution, MIRI, and more. Fellows receive a $6,400/month stipend and a compute budget of up to $16,000/month as well as housing, meals, and travel. Apply by January 10, 2027 AoE at matsprogram.org/apply. About MATS MATS Research is a nonprofit that runs AI safety fellowships and residencies. We believe reducing risks from powerful AI is one of the world's most urgent and talent-constrained challenges. We address this challenge by connecting exceptional talent from diverse backgrounds with world-class mentors, supporting impactful research, and helping researchers and policy experts advance their careers across the field. Program details The Summer 2027 cohort runs from June 1 to August 20, 2027, based in Berkeley, CA and London, UK.
+Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine and literature, he found himself haunted by a Somerset Maugham short story about a man who dies of hiccups after a woman casts a spell on him. Fearing his patient might suffer the same fate unless something jolted his brain out of the spasmodic loop, Oliver suggested something radical yet emblematic of what would become his lifelong gift for harmonizing the… read article
 
 ### What Is Life?: A live conversation
 Source: Big Think
 Published: 2026-12-18 20:51 UTC
 URL: https://bigthink.com/series/conversations/what-is-life-a-live-conversation/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Big Think [public_ideas] https://bigthink.com/series/conversations/what-is-life-a-live-conversation/
 
 How would you answer the question “What is life?” It’s what we asked some of the world’s brightest minds for our first-ever Question of the Year magazine. We went live to take you behind the scenes of the magazine and dig deeper into this complex question. Astrophysicist Adam Frank and philosopher Agnes Callard joined Big Think Executive Producer Dan Hayes for a candid conversation about how life began, whether it exists beyond Earth, and what we should do with our own finite lives. This video What Is Life?: A live conversation is featured on Big Think.
 
+### Bertrand Russell on the Two Ingredients of Sanity in a Crazy World
+Source: The Marginalian
+Published: 2026-12-18 17:27 UTC
+URL: https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/
+
+“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of us could begin. It was ending when Seneca was building his eternal cathedral of meaning while Rome was burning, ending when Kepler was discerning the laws of planetary motion while the Thirty Years’ War was raging about him, ending when Florence Nightingale was inventing hygiene… read article
+
 ### The most important question in physics
 Source: Big Think
 Published: 2026-12-18 14:00 UTC
 URL: https://bigthink.com/series/the-big-think-interview/entropy-life/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Big Think [public_ideas] https://bigthink.com/series/the-big-think-interview/entropy-life/
@@ -4916,7 +4951,7 @@ Source: Aeon
 Published: 2026-12-18 11:00 UTC
 URL: https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aeon [public_ideas] https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness
@@ -4928,7 +4963,7 @@ Source: Big Think
 Published: 2026-12-18 07:00 UTC
 URL: https://bigthink.com/starts-with-a-bang/why-galaxies-have-bars/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Big Think [public_ideas] https://bigthink.com/starts-with-a-bang/why-galaxies-have-bars/
@@ -4940,7 +4975,7 @@ Source: The Marginalian
 Published: 2026-12-17 23:28 UTC
 URL: https://www.themarginalian.org/2026/12/17/best-books-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/17/best-books-2026/
@@ -4952,7 +4987,7 @@ Source: Big Think
 Published: 2026-12-17 18:45 UTC
 URL: https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Big Think [public_ideas] https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/
@@ -4964,7 +4999,7 @@ Source: Noema Magazine
 Published: 2026-12-17 15:40 UTC
 URL: https://www.noemamag.com/the-end-of-empathy
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Noema Magazine [public_ideas] https://www.noemamag.com/the-end-of-empathy
@@ -4976,7 +5011,7 @@ Source: Big Think
 Published: 2026-12-17 14:00 UTC
 URL: https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Big Think [public_ideas] https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/
@@ -4988,7 +5023,7 @@ Source: Aeon
 Published: 2026-12-17 11:01 UTC
 URL: https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aeon [public_ideas] https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter
@@ -5000,7 +5035,7 @@ Source: Aeon
 Published: 2026-12-17 11:00 UTC
 URL: https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aeon [public_ideas] https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide
@@ -5012,7 +5047,7 @@ Source: Crooked Timber
 Published: 2026-12-17 09:48 UTC
 URL: https://crookedtimber.org/2026/12/17/rethinking-the-economy-2026-events/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Crooked Timber [public_ideas] https://crookedtimber.org/2026/12/17/rethinking-the-economy-2026-events/
@@ -5024,7 +5059,7 @@ Source: Big Think
 Published: 2026-12-17 07:00 UTC
 URL: https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Big Think [public_ideas] https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/
@@ -5036,7 +5071,7 @@ Source: The Marginalian
 Published: 2026-12-17 00:00 UTC
 URL: https://www.themarginalian.org/2026/12/16/wood/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/16/wood/
@@ -5048,7 +5083,7 @@ Source: The Marginalian
 Published: 2026-12-16 20:26 UTC
 URL: https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/
@@ -5060,7 +5095,7 @@ Source: Noema Magazine
 Published: 2026-12-16 17:25 UTC
 URL: https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Noema Magazine [public_ideas] https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
@@ -5072,7 +5107,7 @@ Source: The Marginalian
 Published: 2026-12-16 16:43 UTC
 URL: https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/
@@ -5084,24 +5119,12 @@ Source: Aeon
 Published: 2026-12-16 11:01 UTC
 URL: https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aeon [public_ideas] https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny
 
 For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon
-
-### How to Be a Dragonfly: Notes on Living Through Transformation
-Source: The Marginalian
-Published: 2026-12-16 00:27 UTC
-URL: https://www.themarginalian.org/2026/12/15/dragonfly/
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/15/dragonfly/
-
-This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing. It cannot be willed, for the will is the servant of the self. It cannot be forestalled, for it has a will of… read article
 
 ### Male and female bodies store fat differently. New study reveals that matters for cancer risk
 Source: The Conversation Philosophy
@@ -5109,31 +5132,19 @@ Published: 2026-12-15 19:04 UTC
 URL: https://theconversation.com/male-and-female-bodies-store-fat-differently-new-study-reveals-that-matters-for-cancer-risk-298485
 Source meta: specialist_media · commentary · R4 · P4 · baseline
 Updated: 2026-12-15 19:04 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Conversation Philosophy [public_ideas] https://theconversation.com/male-and-female-bodies-store-fat-differently-new-study-reveals-that-matters-for-cancer-risk-298485
 
 Data from 2 million people show important differences in the genetics of fat distribution between the sexes.
 
-### The Trouble with Love (and What to Do About It)
-Source: The Marginalian
-Published: 2026-12-15 15:25 UTC
-URL: https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Marginalian [public_ideas] https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/
-
-Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering. Pulsating through our culture as unexamined dogma is their idea that there is a hierarchy of the affections and that… read article
-
 ### Kind of about the founding of Slough CND (but really about my friend).
 Source: Crooked Timber
 Published: 2026-12-15 15:12 UTC
 URL: https://crookedtimber.org/2026/12/15/kind-of-about-the-founding-of-slough-cnd-but-really-about-my-friend/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Crooked Timber [public_ideas] https://crookedtimber.org/2026/12/15/kind-of-about-the-founding-of-slough-cnd-but-really-about-my-friend/
@@ -5145,7 +5156,7 @@ Source: Aeon
 Published: 2026-12-15 11:00 UTC
 URL: https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aeon [public_ideas] https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less
@@ -5157,7 +5168,7 @@ Source: Noema Magazine
 Published: 2026-12-14 17:04 UTC
 URL: https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Noema Magazine [public_ideas] https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
@@ -5170,7 +5181,7 @@ Published: 2026-12-14 16:03 UTC
 URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635
 Source meta: specialist_media · commentary · R4 · P4 · baseline
 Updated: 2026-12-14 16:03 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Conversation Philosophy [public_ideas] https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635
@@ -5182,7 +5193,7 @@ Source: Aeon
 Published: 2026-12-14 11:01 UTC
 URL: https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aeon [public_ideas] https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
@@ -5194,7 +5205,7 @@ Source: Crooked Timber
 Published: 2026-12-14 07:15 UTC
 URL: https://crookedtimber.org/2026/12/14/55944/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Crooked Timber [public_ideas] https://crookedtimber.org/2026/12/14/55944/
@@ -5206,7 +5217,7 @@ Source: Crooked Timber
 Published: 2026-12-14 02:47 UTC
 URL: https://crookedtimber.org/2026/12/14/you-cant-hack-gold/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Crooked Timber [public_ideas] https://crookedtimber.org/2026/12/14/you-cant-hack-gold/
@@ -5218,7 +5229,7 @@ Source: Crooked Timber
 Published: 2026-12-13 12:28 UTC
 URL: https://crookedtimber.org/2026/12/13/sunday-photoblogging-paris-3/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Crooked Timber [public_ideas] https://crookedtimber.org/2026/12/13/sunday-photoblogging-paris-3/
@@ -5228,7 +5239,7 @@ Source: Crooked Timber
 Published: 2026-12-11 12:05 UTC
 URL: https://crookedtimber.org/2026/12/11/occasional-macaulay-below-flattery/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Crooked Timber [public_ideas] https://crookedtimber.org/2026/12/11/occasional-macaulay-below-flattery/
@@ -5240,7 +5251,7 @@ Source: Noema Magazine
 Published: 2026-12-10 18:41 UTC
 URL: https://www.noemamag.com/noemas-top-artwork-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Noema Magazine [public_ideas] https://www.noemamag.com/noemas-top-artwork-of-2026
@@ -5253,7 +5264,7 @@ Published: 2026-12-09 11:51 UTC
 URL: https://theconversation.com/gene-editing-technique-in-mice-shows-promise-for-treating-huntingtons-disease-295221
 Source meta: specialist_media · commentary · R4 · P4 · baseline
 Updated: 2026-12-09 11:51 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Conversation Philosophy [public_ideas] https://theconversation.com/gene-editing-technique-in-mice-shows-promise-for-treating-huntingtons-disease-295221
@@ -5265,7 +5276,7 @@ Source: Noema Magazine
 Published: 2026-12-08 17:31 UTC
 URL: https://www.noemamag.com/noemas-top-10-reads-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Noema Magazine [public_ideas] https://www.noemamag.com/noemas-top-10-reads-of-2026
@@ -5278,7 +5289,7 @@ Published: 2026-12-08 13:13 UTC
 URL: https://theconversation.com/dna-errors-made-of-rna-may-not-be-harmful-recognizing-them-as-essential-to-genome-health-could-lead-to-better-treatments-296235
 Source meta: specialist_media · commentary · R4 · P4 · baseline
 Updated: 2026-12-08 13:13 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Conversation Philosophy [public_ideas] https://theconversation.com/dna-errors-made-of-rna-may-not-be-harmful-recognizing-them-as-essential-to-genome-health-could-lead-to-better-treatments-296235
@@ -5290,7 +5301,7 @@ Source: Philosophy Now
 Published: 2026-12-08 00:00 UTC
 URL: https://philosophynow.org/issues/177/The_Cuddly_Scary_Robot_Cat
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosophy Now [public_ideas] https://philosophynow.org/issues/177/The_Cuddly_Scary_Robot_Cat
@@ -5302,7 +5313,7 @@ Source: Philosophy Now
 Published: 2026-12-08 00:00 UTC
 URL: https://philosophynow.org/issues/177/News_December_2026_January_2027
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosophy Now [public_ideas] https://philosophynow.org/issues/177/News_December_2026_January_2027
@@ -5314,7 +5325,7 @@ Source: Philosophy Now
 Published: 2026-12-08 00:00 UTC
 URL: https://philosophynow.org/issues/177/Philosophers_on_Illness
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosophy Now [public_ideas] https://philosophynow.org/issues/177/Philosophers_on_Illness
@@ -5326,7 +5337,7 @@ Source: Philosophy Now
 Published: 2026-12-08 00:00 UTC
 URL: https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosophy Now [public_ideas] https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity
@@ -5338,7 +5349,7 @@ Source: Philosophy Now
 Published: 2026-12-08 00:00 UTC
 URL: https://philosophynow.org/issues/177/Paul_Woods_Cartoon
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosophy Now [public_ideas] https://philosophynow.org/issues/177/Paul_Woods_Cartoon
@@ -5350,7 +5361,7 @@ Source: Philosophy Now
 Published: 2026-12-08 00:00 UTC
 URL: https://philosophynow.org/issues/177/AI_Art_Has_A_Problem_But_Its_Not_What_You_Think
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosophy Now [public_ideas] https://philosophynow.org/issues/177/AI_Art_Has_A_Problem_But_Its_Not_What_You_Think
@@ -5363,7 +5374,7 @@ Published: 2026-12-07 16:40 UTC
 URL: https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610
 Source meta: specialist_media · commentary · R4 · P4 · baseline
 Updated: 2026-12-07 16:40 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Conversation Philosophy [public_ideas] https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610
@@ -5375,7 +5386,7 @@ Source: Noema Magazine
 Published: 2026-12-04 16:50 UTC
 URL: https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Noema Magazine [public_ideas] https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
@@ -5388,7 +5399,7 @@ Published: 2026-12-02 13:36 UTC
 URL: https://theconversation.com/genetic-tests-that-decode-your-risk-of-disease-are-tantalizing-but-premature-the-statistical-challenge-of-polygenic-risk-scores-295424
 Source meta: specialist_media · commentary · R4 · P4 · baseline
 Updated: 2026-12-02 13:36 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Conversation Philosophy [public_ideas] https://theconversation.com/genetic-tests-that-decode-your-risk-of-disease-are-tantalizing-but-premature-the-statistical-challenge-of-polygenic-risk-scores-295424
@@ -5400,7 +5411,7 @@ Source: Philosopher's Magazine
 Published: 2026-10-24 21:45 UTC
 URL: https://philosophersmag.com/political-stoicism-lessons-from-lipsius/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosopher's Magazine [public_ideas] https://philosophersmag.com/political-stoicism-lessons-from-lipsius/
@@ -5412,7 +5423,7 @@ Source: Philosopher's Magazine
 Published: 2026-10-21 04:35 UTC
 URL: https://philosophersmag.com/when-time-became-a-line/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosopher's Magazine [public_ideas] https://philosophersmag.com/when-time-became-a-line/
@@ -5424,7 +5435,7 @@ Source: Philosopher's Magazine
 Published: 2026-10-16 02:06 UTC
 URL: https://philosophersmag.com/testimony/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosopher's Magazine [public_ideas] https://philosophersmag.com/testimony/
@@ -5436,7 +5447,7 @@ Source: Philosopher's Magazine
 Published: 2026-10-15 03:32 UTC
 URL: https://philosophersmag.com/capturing-the-gods/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosopher's Magazine [public_ideas] https://philosophersmag.com/capturing-the-gods/
@@ -5448,7 +5459,7 @@ Source: Philosopher's Magazine
 Published: 2026-09-04 06:52 UTC
 URL: https://philosophersmag.com/hereditarianism-without-races/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosopher's Magazine [public_ideas] https://philosophersmag.com/hereditarianism-without-races/
@@ -5460,7 +5471,7 @@ Source: Philosopher's Magazine
 Published: 2026-08-12 02:28 UTC
 URL: https://philosophersmag.com/the-commentator-vanishes/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Philosopher's Magazine [public_ideas] https://philosophersmag.com/the-commentator-vanishes/
@@ -5472,7 +5483,7 @@ Source: The Browser
 Published: 2021-01-08 17:36 UTC
 URL: https://thebrowser.com/integrations/
 Source meta: aggregator · commentary · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Browser [public_ideas] https://thebrowser.com/integrations/
@@ -5485,7 +5496,7 @@ This feed is only for paid subscribers to the Browser. If you are a paid subscri
 Source: URL-only source / 仅网址源
 URL: https://digitalhumanitiesnow.org/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5495,7 +5506,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://programminghistorian.org/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5505,7 +5516,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.historians.org/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5515,7 +5526,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.history.ac.uk/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5525,19 +5536,9 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ndpr.nd.edu/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
-
-Source homepage / 来源主页
-
-### LSE Review of Books
-Source: URL-only source / 仅网址源
-URL: https://blogs.lse.ac.uk/lsereviewofbooks/
-Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: fetch_failed
 
 Source homepage / 来源主页
 
@@ -5546,7 +5547,7 @@ Source: Public Books
 Published: 2026-12-18 16:00 UTC
 URL: https://www.publicbooks.org/the-ecosystem-exists-as-community-sarah-maclean-and-katie-deane/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/the-ecosystem-exists-as-community-sarah-maclean-and-katie-deane/
@@ -5558,19 +5559,31 @@ Source: JSTOR Daily
 Published: 2026-12-18 14:38 UTC
 URL: https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: JSTOR Daily [scholarly_commentary] https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/
 
 The celebrated painter and architect transformed personal and collective trauma into a powerful body of work. The post Satish Gujral and the Making of Modern India appeared first on JSTOR Daily.
 
+### Wage theft is a feature of capitalism, not a bug
+Source: LSE Review of Books
+Published: 2026-12-18 11:12 UTC
+URL: https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/18/book-review-how-wage-theft-is-built-into-capitalism-unpaid-matthew-cole/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LSE Review of Books [scholarly_commentary] https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/18/book-review-how-wage-theft-is-built-into-capitalism-unpaid-matthew-cole/
+
+Unpaid: The Past, Present and Future of Wage Theft by Matthew Cole traces the history of wage theft, demonstrating that it is not the exception but the rule of capitalism. Barnaby Pepin finds the book an important breakdown of the way surplus value is extracted from today’s “algorithmically surveilled” labour-force, though he queries uncertainties within … Continued The post Wage theft is a feature of capitalism, not a bug first appeared on LSE Review of Books.
+
 ### Public Picks 2026
 Source: Public Books
 Published: 2026-12-17 16:13 UTC
 URL: https://www.publicbooks.org/public-picks-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/public-picks-2026/
@@ -5582,19 +5595,31 @@ Source: JSTOR Daily
 Published: 2026-12-17 14:57 UTC
 URL: https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: JSTOR Daily [scholarly_commentary] https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/
 
 For centuries, the Mexican American tradition of Los Pastores has brought the story of the Nativity to life through humor and political satire. The post The Irreverent History of a Christmas Tradition appeared first on JSTOR Daily.
 
+### Creative methods can rethink power structures in research
+Source: LSE Review of Books
+Published: 2026-12-17 08:40 UTC
+URL: https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/17/book-review-creative-research-can-further-social-justice-natasha-tanna-abeyami-ortega-dominguez-hakan-sandal-wilson/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LSE Review of Books [scholarly_commentary] https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/17/book-review-creative-research-can-further-social-justice-natasha-tanna-abeyami-ortega-dominguez-hakan-sandal-wilson/
+
+Creative Critical Interventions for Social Justice edited by Natasha Tanna, Abeyamí Ortega Domínguez and Hakan Sandal-Wilson examines how creative, feminist and decolonial approaches to research can challenge established academic power structures. This compelling volume pushes the boundaries of scholarly writing and encourages readers to question their own ways of producing knowledge, writes Mais Robinson. Creative … Continued The post Creative methods can rethink power structures in research first appeared on LSE Review of Books.
+
 ### Gulliver in the House of Hermès
 Source: Public Books
 Published: 2026-12-16 16:00 UTC
 URL: https://www.publicbooks.org/gulliver-in-the-house-of-hermes/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/gulliver-in-the-house-of-hermes/
@@ -5606,7 +5631,7 @@ Source: JSTOR Daily
 Published: 2026-12-16 14:44 UTC
 URL: https://daily.jstor.org/10-poems-about-the-stars-and-the-cosmos/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: JSTOR Daily [scholarly_commentary] https://daily.jstor.org/10-poems-about-the-stars-and-the-cosmos/
@@ -5618,7 +5643,7 @@ Source: Public Books
 Published: 2026-12-15 16:00 UTC
 URL: https://www.publicbooks.org/maurice-samuels-jewish-assimilation-integration-dreyfus-affair/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/maurice-samuels-jewish-assimilation-integration-dreyfus-affair/
@@ -5630,7 +5655,7 @@ Source: JSTOR Daily
 Published: 2026-12-15 14:51 UTC
 URL: https://daily.jstor.org/how-indian-textiles-changed-the-world/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: JSTOR Daily [scholarly_commentary] https://daily.jstor.org/how-indian-textiles-changed-the-world/
@@ -5642,19 +5667,31 @@ Source: JSTOR Daily
 Published: 2026-12-14 14:47 UTC
 URL: https://daily.jstor.org/the-quest-for-a-universal-antivenom/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: JSTOR Daily [scholarly_commentary] https://daily.jstor.org/the-quest-for-a-universal-antivenom/
 
 Why treating venomous snakebites is so difficult—and how synthetic antibodies could change that. The post The Quest for a Universal Antivenom appeared first on JSTOR Daily.
 
+### How migration struggles challenge human rights frameworks
+Source: LSE Review of Books
+Published: 2026-12-14 12:20 UTC
+URL: https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/14/book-review-how-do-struggles-against-border-regimes-engage-with-law-and-the-state-mobile-rights-activism-marco-perolini/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LSE Review of Books [scholarly_commentary] https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/14/book-review-how-do-struggles-against-border-regimes-engage-with-law-and-the-state-mobile-rights-activism-marco-perolini/
+
+Migration and Mobile Rights by Marco Perolini examines how grassroots migration movements challenge state power, racism and existing human rights frameworks. Lara Torbay commends its nuanced, thought-provoking analysis of radical activism and legal resistance, though she questions its account of how new rights emerge. Migration and Mobile Rights: Activism, Racial Justice, and Human Rights from … Continued The post How migration struggles challenge human rights frameworks first appeared on LSE Review of Books.
+
 ### Voyage to Monticello
 Source: Public Books
 Published: 2026-12-11 16:00 UTC
 URL: https://www.publicbooks.org/voyage-to-monticello/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/voyage-to-monticello/
@@ -5666,7 +5703,7 @@ Source: JSTOR Daily
 Published: 2026-12-11 14:27 UTC
 URL: https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: JSTOR Daily [scholarly_commentary] https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/
@@ -5678,12 +5715,48 @@ Source: Public Books
 Published: 2026-12-10 16:00 UTC
 URL: https://www.publicbooks.org/brother-mens-liberation-newspaper-second-wave-feminism/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/brother-mens-liberation-newspaper-second-wave-feminism/
 
 “‘Brother’ responded to the burgeoning feminist critique of male chauvinism by providing a space for heterosexual men to unlearn destructive masculinities.” The post Call Me Brother: What a Men’s Liberation Newspaper Tells Us About Second-Wave Feminism appeared first on Public Books.
+
+### The best bookshops on Broadway Market, London
+Source: LSE Review of Books
+Published: 2026-12-09 12:26 UTC
+URL: https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/09/the-best-bookshops-on-broadway-market-hackney-east-london/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LSE Review of Books [scholarly_commentary] https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/09/the-best-bookshops-on-broadway-market-hackney-east-london/
+
+In this guide, Kashvi Mittal takes us on a tour of the best bookshops on Broadway Market, a buzzing commercial street in Hackney, East London. If you know an area, city or town with great browsing spots for book lovers, find information about how to contribute to our global bookshop guide series at the end … Continued The post The best bookshops on Broadway Market, London first appeared on LSE Review of Books.
+
+### Can International Relations escape a Western lens?
+Source: LSE Review of Books
+Published: 2026-12-08 11:08 UTC
+URL: https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/08/book-review-once-upon-a-time-outside-the-west-a-new-chronology-for-international-relations-barry-buzan/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LSE Review of Books [scholarly_commentary] https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/08/book-review-once-upon-a-time-outside-the-west-a-new-chronology-for-international-relations-barry-buzan/
+
+Timelines for Modernity by Barry Buzan challenges the Western chronology of the world that dominates International Relations (IR) and integrates global economic, societal and environmental changes into an alternative IR timeline. Though ambitious and well-structured, the book ultimately simplifies many turning points and still relies on a West-centric framing at its core, according to Dylan Motin. … Continued The post Can International Relations escape a Western lens? first appeared on LSE Review of Books.
+
+### We are not as divided as we think – yet
+Source: LSE Review of Books
+Published: 2026-12-07 11:32 UTC
+URL: https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/07/feature-essay-we-are-not-as-divided-as-we-think-yet-trigger-points-inequality-political-polarised-steffen-mau-thomas-lux-linus-westheuser/
+Source meta: culture_magazine · commentary · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: LSE Review of Books [scholarly_commentary] https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/07/feature-essay-we-are-not-as-divided-as-we-think-yet-trigger-points-inequality-political-polarised-steffen-mau-thomas-lux-linus-westheuser/
+
+Today’s political debates are fiercely polarised, but ordinary citizens hold more nuanced, less divided views than headlines and political parties might have us believe. Drawing on research from Germany, Trigger Points by Steffen Mau, Thomas Lux and Linus Westheuser suggests we should pay closer attention to the manufacture of division by political “polarisation entrepreneurs”, as … Continued The post We are not as divided as we think – yet first appeared on LSE Review of Books.
 
 ## academic reference / 学术参考
 
@@ -5691,7 +5764,7 @@ Attribution: Public Books [scholarly_commentary] https://www.publicbooks.org/bro
 Source: URL-only source / 仅网址源
 URL: http://www.philosophypaperboy.com
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5701,7 +5774,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://iep.utm.edu/philrel/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5711,7 +5784,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://plato.stanford.edu/entries/philosophy-religion/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5721,7 +5794,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.sciencedirect.com/journal/poetics
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5731,7 +5804,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://journals.sagepub.com/home/csi
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5741,7 +5814,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://journals.sagepub.com/home/cus
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5751,7 +5824,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://journals.sagepub.com/home/tcs
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5761,7 +5834,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ejap.lumina.org
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5771,7 +5844,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://jhi.pennpress.org
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5781,7 +5854,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://onlinelibrary.wiley.com/journal/10884963
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5791,7 +5864,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.journals.uchicago.edu/toc/et/current
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5801,7 +5874,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://link.springer.com/journal/11229
 Source meta: journal · primary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: partial; checked: 2026-10-30; scope: 哲学研究论文与讨论；不代表所有主张已成共识; identity: 出版社将其定义为认识论、科学哲学及相关领域的研究期刊。; reliability: 保留历史 R4；本轮核实来源身份，未完成文章样本与纠错记录的系统复核。; professional_value: 保留历史 P4；学术参考分类中的研究文献入口。; evidence: ['https://link.springer.com/journal/11229/aims-and-scope']; limitations: 研究、书评与争论需按文章区分；期刊身份不自动对应 R5。; access: 保留官网入口；尚未验证可供本库使用的 feed。
 Fetch status: link_only
 
@@ -5811,7 +5884,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://link.springer.com/journal/11098
 Source meta: journal · primary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: partial; checked: 2026-10-30; scope: 哲学研究论文与讨论；不代表所有主张已成共识; identity: 出版社说明其发表分析哲学论文，采用双盲评审。; reliability: 保留历史 R4；本轮核实来源身份，未完成文章样本与纠错记录的系统复核。; professional_value: 保留历史 P4；学术参考分类中的研究文献入口。; evidence: ['https://link.springer.com/journal/11098/aims-and-scope']; limitations: 研究、书评与争论需按文章区分；期刊身份不自动对应 R5。; access: 保留官网入口；尚未验证可供本库使用的 feed。
 Fetch status: link_only
 
@@ -5821,7 +5894,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://onlinelibrary.wiley.com/journal/14680068
 Source meta: journal · primary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: partial; checked: 2026-10-30; scope: 哲学研究论文与讨论；不代表所有主张已成共识; identity: Wiley 期刊主页列出 ISSN、编辑及原创哲学论文。; reliability: 保留历史 R4；本轮核实来源身份，未完成文章样本与纠错记录的系统复核。; professional_value: 保留历史 P4；学术参考分类中的研究文献入口。; evidence: ['https://onlinelibrary.wiley.com/journal/14680068']; limitations: 研究、书评与争论需按文章区分；期刊身份不自动对应 R5。; access: 保留官网入口；尚未验证可供本库使用的 feed。
 Fetch status: link_only
 
@@ -5831,7 +5904,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://read.dukeupress.edu/the-philosophical-review
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5841,7 +5914,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academic.oup.com/mind
 Source meta: journal · primary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: partial; checked: 2026-10-30; scope: 哲学研究论文与讨论；不代表所有主张已成共识; identity: 出版社说明其为哲学同行评审期刊，采用三重匿名评审。; reliability: 保留历史 R4；本轮核实来源身份，未完成文章样本与纠错记录的系统复核。; professional_value: 保留历史 P4；学术参考分类中的研究文献入口。; evidence: ['https://academic.oup.com/mind/pages/General_Instructions']; limitations: 研究、书评与争论需按文章区分；期刊身份不自动对应 R5。; access: 保留官网入口；尚未验证可供本库使用的 feed。
 Fetch status: link_only
 
@@ -5851,7 +5924,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://muse.jhu.edu/
 Source meta: reference_tool · aggregator · R5 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5861,7 +5934,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.jstor.org/
 Source meta: reference_tool · aggregator · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5871,7 +5944,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.semanticscholar.org/
 Source meta: reference_tool · aggregator · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5881,7 +5954,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://scholar.google.com/
 Source meta: reference_tool · aggregator · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5891,7 +5964,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://philarchive.org/
 Source meta: reference_tool · primary · R4 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5901,7 +5974,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://philpapers.org/
 Source meta: reference_tool · aggregator · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5911,7 +5984,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.oxfordreference.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5921,7 +5994,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.britannica.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5931,7 +6004,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://iep.utm.edu/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5941,7 +6014,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://plato.stanford.edu/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5953,7 +6026,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.firstthings.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5963,7 +6036,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.thetablet.co.uk/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5973,7 +6046,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.lepoint.fr/
 Source meta: newspaper_magazine · generalist · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5983,7 +6056,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.spiegel.de/international/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -5993,7 +6066,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.economist.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -6003,7 +6076,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://reallifemag.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6013,7 +6086,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://matteopasquinelli.com
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6023,7 +6096,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://bluelabyrinths.substack.com
 Source meta: culture_magazine · commentary · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6033,7 +6106,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://syntheticzero.net
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6043,7 +6116,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://platypus1917.org
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6053,7 +6126,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://arena.org.au
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6063,7 +6136,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hedgehogreview.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -6075,7 +6148,7 @@ Published: 2026-12-18 23:52 UTC
 URL: https://www.theatlantic.com/newsletters/2026/12/democratic-majority-mistake-term-limits/689872/?utm_source=feed
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
 Updated: 2026-12-19 00:24 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Atlantic [civilizational_critique] https://www.theatlantic.com/newsletters/2026/12/democratic-majority-mistake-term-limits/689872/?utm_source=feed
@@ -6087,7 +6160,7 @@ Source: Persuasion
 Published: 2026-12-18 22:15 UTC
 URL: https://www.persuasion.community/p/abolishing-the-lords-is-long-overdue
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Persuasion [civilizational_critique] https://www.persuasion.community/p/abolishing-the-lords-is-long-overdue
@@ -6099,7 +6172,7 @@ Source: The New Yorker
 Published: 2026-12-18 20:46 UTC
 URL: https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holiday-verse
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holiday-verse
@@ -6111,7 +6184,7 @@ Source: Time
 Published: 2026-12-18 20:23 UTC
 URL: https://time.com/article/2026/12/18/new-weight-loss-drug-targets-more-than-glp-1/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Time [civilizational_critique] https://time.com/article/2026/12/18/new-weight-loss-drug-targets-more-than-glp-1/
@@ -6123,7 +6196,7 @@ Source: Time
 Published: 2026-12-18 20:04 UTC
 URL: https://time.com/article/2026/12/18/climate-trends-to-watch-2027/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Time [civilizational_critique] https://time.com/article/2026/12/18/climate-trends-to-watch-2027/
@@ -6135,7 +6208,7 @@ Source: Persuasion
 Published: 2026-12-18 20:01 UTC
 URL: https://www.persuasion.community/p/this-week-at-persuasion-3c2
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Persuasion [civilizational_critique] https://www.persuasion.community/p/this-week-at-persuasion-3c2
@@ -6147,7 +6220,7 @@ Source: Time
 Published: 2026-12-18 19:49 UTC
 URL: https://time.com/article/2026/12/18/avengers-doomsday-waste-doom/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Time [civilizational_critique] https://time.com/article/2026/12/18/avengers-doomsday-waste-doom/
@@ -6159,7 +6232,7 @@ Source: Time
 Published: 2026-12-18 19:30 UTC
 URL: https://time.com/article/2026/12/18/2026-revealed-about-the-creator-economy/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Time [civilizational_critique] https://time.com/article/2026/12/18/2026-revealed-about-the-creator-economy/
@@ -6172,7 +6245,7 @@ Published: 2026-12-18 19:20 UTC
 URL: https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/?utm_source=feed
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
 Updated: 2026-12-18 21:33 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Atlantic [civilizational_critique] https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/?utm_source=feed
@@ -6184,7 +6257,7 @@ Source: Time
 Published: 2026-12-18 19:15 UTC
 URL: https://time.com/article/2026/12/18/dune-part-three-ending-explained/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Time [civilizational_critique] https://time.com/article/2026/12/18/dune-part-three-ending-explained/
@@ -6197,7 +6270,7 @@ Published: 2026-12-18 19:06 UTC
 URL: https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
 Updated: 2026-12-18 19:39 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Atlantic [civilizational_critique] https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed
@@ -6209,7 +6282,7 @@ Source: The New Yorker
 Published: 2026-12-18 19:00 UTC
 URL: https://www.newyorker.com/news/the-new-yorker-interview/ro-khanna-promises-to-be-a-traitor-to-his-silicon-valley-class
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/news/the-new-yorker-interview/ro-khanna-promises-to-be-a-traitor-to-his-silicon-valley-class
@@ -6221,7 +6294,7 @@ Source: The New Yorker
 Published: 2026-12-18 19:00 UTC
 URL: https://www.newyorker.com/podcast/the-new-yorker-radio-hour/is-ai-coming-for-music
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/podcast/the-new-yorker-radio-hour/is-ai-coming-for-music
@@ -6233,7 +6306,7 @@ Source: Time
 Published: 2026-12-18 18:56 UTC
 URL: https://time.com/article/2026/12/18/la-gradiva-movie-review/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Time [civilizational_critique] https://time.com/article/2026/12/18/la-gradiva-movie-review/
@@ -6246,7 +6319,7 @@ Published: 2026-12-18 18:01 UTC
 URL: https://www.theatlantic.com/health/2026/12/thrift-stores-fast-fashion/689825/?utm_source=feed
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
 Updated: 2026-12-18 21:45 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Atlantic [civilizational_critique] https://www.theatlantic.com/health/2026/12/thrift-stores-fast-fashion/689825/?utm_source=feed
@@ -6259,7 +6332,7 @@ Published: 2026-12-18 18:00 UTC
 URL: https://www.theatlantic.com/podcasts/2026/12/485-deep-thoughts-about-internet-2026/689841/?utm_source=feed
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
 Updated: 2026-12-19 00:23 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Atlantic [civilizational_critique] https://www.theatlantic.com/podcasts/2026/12/485-deep-thoughts-about-internet-2026/689841/?utm_source=feed
@@ -6272,7 +6345,7 @@ Published: 2026-12-18 17:30 UTC
 URL: https://www.theatlantic.com/newsletters/2026/12/a-cure-for-ai-fatigue/689863/?utm_source=feed
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
 Updated: 2026-12-18 18:57 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Atlantic [civilizational_critique] https://www.theatlantic.com/newsletters/2026/12/a-cure-for-ai-fatigue/689863/?utm_source=feed
@@ -6284,7 +6357,7 @@ Source: Persuasion
 Published: 2026-12-18 15:31 UTC
 URL: https://www.persuasion.community/p/colleges-must-start-using-pangram
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Persuasion [civilizational_critique] https://www.persuasion.community/p/colleges-must-start-using-pangram
@@ -6296,7 +6369,7 @@ Source: The New Yorker
 Published: 2026-12-18 14:59 UTC
 URL: https://www.newyorker.com/cartoons/daily-cartoon/friday-december-18th-r-d-j-or-chalamet
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/cartoons/daily-cartoon/friday-december-18th-r-d-j-or-chalamet
@@ -6308,7 +6381,7 @@ Source: Dissent Magazine
 Published: 2026-12-18 14:20 UTC
 URL: https://dissentmagazine.org/article/gig-economy-franchise-economy-disposable-workers-book-review/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dissent Magazine [civilizational_critique] https://dissentmagazine.org/article/gig-economy-franchise-economy-disposable-workers-book-review/
@@ -6320,7 +6393,7 @@ Source: Persuasion
 Published: 2026-12-18 12:15 UTC
 URL: https://www.persuasion.community/p/permitting-reforms-next-battle-is
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Persuasion [civilizational_critique] https://www.persuasion.community/p/permitting-reforms-next-battle-is
@@ -6332,7 +6405,7 @@ Source: Law & Liberty
 Published: 2026-12-18 11:01 UTC
 URL: https://lawliberty.org/the-light-air-of-america/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Law & Liberty [civilizational_critique] https://lawliberty.org/the-light-air-of-america/
@@ -6344,31 +6417,31 @@ Source: The New Yorker
 Published: 2026-12-18 11:00 UTC
 URL: https://www.newyorker.com/podcast/fiction/ann-patchett-and-louise-erdrich-talk-with-deborah-treisman
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/podcast/fiction/ann-patchett-and-louise-erdrich-talk-with-deborah-treisman
 
 The authors join Deborah Treisman live onstage at The New Yorker Festival.
 
-### The Neutered Drama of “Artificial”
+### What to Do for New Year’s Eve in N.Y.C.
 Source: The New Yorker
 Published: 2026-12-18 11:00 UTC
-URL: https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review
+URL: https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review
+Attribution: The New Yorker [civilizational_critique] https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc
 
-Luca Guadagnino’s depiction of the rise of OpenAI reduces people to bundles of attributes, and gives the movie’s pivotal concept—that of making A.I. “safe”—no practical explanation.
+Also: Megan Hilty and Tituss Burgess on Broadway, the ballerinos of Les Ballets Trockadero, Rachel Syme on exquisite vintage, and more.
 
 ### Waking Up to Washington Irving
 Source: Law & Liberty
 Published: 2026-12-18 11:00 UTC
 URL: https://lawliberty.org/book-review/waking-up-to-washington-irving/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Law & Liberty [civilizational_critique] https://lawliberty.org/book-review/waking-up-to-washington-irving/
@@ -6380,7 +6453,7 @@ Source: Law & Liberty
 Published: 2026-12-18 10:59 UTC
 URL: https://lawliberty.org/the-short-queue/the-short-queue-tocqueville-and-the-left/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Law & Liberty [civilizational_critique] https://lawliberty.org/the-short-queue/the-short-queue-tocqueville-and-the-left/
@@ -6392,7 +6465,7 @@ Source: Persuasion
 Published: 2026-12-17 20:30 UTC
 URL: https://www.persuasion.community/p/the-joy-of-not-being-good-enough
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Persuasion [civilizational_critique] https://www.persuasion.community/p/the-joy-of-not-being-good-enough
@@ -6404,7 +6477,7 @@ Source: Palladium Magazine
 Published: 2026-12-17 18:57 UTC
 URL: https://www.palladiummag.com/2026/12/17/three-versions-of-the-fed/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Palladium Magazine [civilizational_critique] https://www.palladiummag.com/2026/12/17/three-versions-of-the-fed/
@@ -6416,7 +6489,7 @@ Source: Dissent Magazine
 Published: 2026-12-17 16:18 UTC
 URL: https://dissentmagazine.org/online_articles/connecticut-citizens-assembly/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dissent Magazine [civilizational_critique] https://dissentmagazine.org/online_articles/connecticut-citizens-assembly/
@@ -6428,7 +6501,7 @@ Source: Law & Liberty
 Published: 2026-12-17 11:01 UTC
 URL: https://lawliberty.org/book-review/the-next-world-war/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Law & Liberty [civilizational_critique] https://lawliberty.org/book-review/the-next-world-war/
@@ -6440,7 +6513,7 @@ Source: Rest of World
 Published: 2026-12-17 11:00 UTC
 URL: https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -6453,7 +6526,7 @@ Source: Law & Liberty
 Published: 2026-12-17 11:00 UTC
 URL: https://lawliberty.org/canadas-creeping-juristocracy/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Law & Liberty [civilizational_critique] https://lawliberty.org/canadas-creeping-juristocracy/
@@ -6465,7 +6538,7 @@ Source: Persuasion
 Published: 2026-12-17 00:30 UTC
 URL: https://www.persuasion.community/p/elon-musk-is-a-cult-leader
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Persuasion [civilizational_critique] https://www.persuasion.community/p/elon-musk-is-a-cult-leader
@@ -6477,7 +6550,7 @@ Source: Dissent Magazine
 Published: 2026-12-16 15:03 UTC
 URL: https://dissentmagazine.org/online_articles/belabored-harry-bridges/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dissent Magazine [civilizational_critique] https://dissentmagazine.org/online_articles/belabored-harry-bridges/
@@ -6489,7 +6562,7 @@ Source: The Point
 Published: 2026-12-16 14:00 UTC
 URL: https://thepointmag.com/criticism/system-breakdown/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Point [civilizational_critique] https://thepointmag.com/criticism/system-breakdown/
@@ -6501,7 +6574,7 @@ Source: Dissent Magazine
 Published: 2026-12-16 13:58 UTC
 URL: https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dissent Magazine [civilizational_critique] https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/
@@ -6513,7 +6586,7 @@ Source: Law & Liberty
 Published: 2026-12-16 11:01 UTC
 URL: https://lawliberty.org/socialized-philanthropy/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Law & Liberty [civilizational_critique] https://lawliberty.org/socialized-philanthropy/
@@ -6525,7 +6598,7 @@ Source: Dissent Magazine
 Published: 2026-12-14 16:42 UTC
 URL: https://dissentmagazine.org/online_articles/know-your-enemy-barry-goldwater-and-the-unmaking-of-the-american-consensus/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dissent Magazine [civilizational_critique] https://dissentmagazine.org/online_articles/know-your-enemy-barry-goldwater-and-the-unmaking-of-the-american-consensus/
@@ -6537,7 +6610,7 @@ Source: Rest of World
 Published: 2026-12-14 11:00 UTC
 URL: https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -6550,7 +6623,7 @@ Source: Dissent Magazine
 Published: 2026-12-10 19:06 UTC
 URL: https://dissentmagazine.org/online_articles/experts-in-a-dying-field-wild-horse-nine-review/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dissent Magazine [civilizational_critique] https://dissentmagazine.org/online_articles/experts-in-a-dying-field-wild-horse-nine-review/
@@ -6562,7 +6635,7 @@ Source: Palladium Magazine
 Published: 2026-12-10 14:44 UTC
 URL: https://www.palladiummag.com/2026/12/10/the-mint-of-intelligence/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Palladium Magazine [civilizational_critique] https://www.palladiummag.com/2026/12/10/the-mint-of-intelligence/
@@ -6574,7 +6647,7 @@ Source: Rest of World
 Published: 2026-12-10 11:00 UTC
 URL: https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -6587,7 +6660,7 @@ Source: Rest of World
 Published: 2026-12-07 11:00 UTC
 URL: https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -6600,7 +6673,7 @@ Source: Palladium Magazine
 Published: 2026-12-05 23:41 UTC
 URL: https://www.palladiummag.com/2026/12/05/mathematics-has-been-conquered/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Palladium Magazine [civilizational_critique] https://www.palladiummag.com/2026/12/05/mathematics-has-been-conquered/
@@ -6612,7 +6685,7 @@ Source: The New Atlantis
 Published: 2026-12-04 17:21 UTC
 URL: https://www.thenewatlantis.com/publications/the-project-of-human-extinction-you-heard-it-here-first
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Atlantis [civilizational_critique] https://www.thenewatlantis.com/publications/the-project-of-human-extinction-you-heard-it-here-first
@@ -6624,7 +6697,7 @@ Source: Rest of World
 Published: 2026-12-04 11:00 UTC
 URL: https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -6637,7 +6710,7 @@ Source: Palladium Magazine
 Published: 2026-12-03 15:58 UTC
 URL: https://www.palladiummag.com/2026/12/03/the-limits-of-scale/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Palladium Magazine [civilizational_critique] https://www.palladiummag.com/2026/12/03/the-limits-of-scale/
@@ -6649,7 +6722,7 @@ Source: Rest of World
 Published: 2026-12-03 11:00 UTC
 URL: https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -6662,7 +6735,7 @@ Source: The Point
 Published: 2026-12-02 14:00 UTC
 URL: https://thepointmag.com/criticism/klein-and-taylor-at-colonus/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Point [civilizational_critique] https://thepointmag.com/criticism/klein-and-taylor-at-colonus/
@@ -6674,7 +6747,7 @@ Source: Palladium Magazine
 Published: 2026-11-30 22:37 UTC
 URL: https://www.palladiummag.com/2026/11/30/data-is-no-substitute-for-action/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Palladium Magazine [civilizational_critique] https://www.palladiummag.com/2026/11/30/data-is-no-substitute-for-action/
@@ -6686,7 +6759,7 @@ Source: The Point
 Published: 2026-11-24 14:00 UTC
 URL: https://thepointmag.com/examined-life/mommy-magic-show/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Point [civilizational_critique] https://thepointmag.com/examined-life/mommy-magic-show/
@@ -6698,7 +6771,7 @@ Source: The New Atlantis
 Published: 2026-11-20 16:27 UTC
 URL: https://www.thenewatlantis.com/publications/are-wild-animals-miserable
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Atlantis [civilizational_critique] https://www.thenewatlantis.com/publications/are-wild-animals-miserable
@@ -6710,7 +6783,7 @@ Source: The New Atlantis
 Published: 2026-11-20 16:27 UTC
 URL: https://www.thenewatlantis.com/publications/the-insect-age-of-warfare
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Atlantis [civilizational_critique] https://www.thenewatlantis.com/publications/the-insect-age-of-warfare
@@ -6722,7 +6795,7 @@ Source: The New Atlantis
 Published: 2026-11-20 16:20 UTC
 URL: https://www.thenewatlantis.com/publications/affordability-is-not-our-only-housing-crisis
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Atlantis [civilizational_critique] https://www.thenewatlantis.com/publications/affordability-is-not-our-only-housing-crisis
@@ -6734,7 +6807,7 @@ Source: The New Atlantis
 Published: 2026-11-20 16:19 UTC
 URL: https://www.thenewatlantis.com/publications/what-is-the-core-problem-with-ai
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Atlantis [civilizational_critique] https://www.thenewatlantis.com/publications/what-is-the-core-problem-with-ai
@@ -6746,7 +6819,7 @@ Source: The New Atlantis
 Published: 2026-11-20 16:17 UTC
 URL: https://www.thenewatlantis.com/publications/ai-cannot-do-your-writing-for-you
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The New Atlantis [civilizational_critique] https://www.thenewatlantis.com/publications/ai-cannot-do-your-writing-for-you
@@ -6758,7 +6831,7 @@ Source: The Point
 Published: 2026-11-18 14:00 UTC
 URL: https://thepointmag.com/criticism/historicizing-history/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Point [civilizational_critique] https://thepointmag.com/criticism/historicizing-history/
@@ -6770,7 +6843,7 @@ Source: The Point
 Published: 2026-11-18 14:00 UTC
 URL: https://thepointmag.com/criticism/good-alienation/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Point [civilizational_critique] https://thepointmag.com/criticism/good-alienation/
@@ -6782,7 +6855,7 @@ Source: Palladium Magazine
 Published: 2026-11-17 17:47 UTC
 URL: https://www.palladiummag.com/2026/11/17/who-pays-for-what-we-know/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Palladium Magazine [civilizational_critique] https://www.palladiummag.com/2026/11/17/who-pays-for-what-we-know/
@@ -6794,7 +6867,7 @@ Source: The Point
 Published: 2026-11-17 16:59 UTC
 URL: https://thepointmag.com/examined-life/the-part-about-the-machines/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Point [civilizational_critique] https://thepointmag.com/examined-life/the-part-about-the-machines/
@@ -6807,7 +6880,7 @@ The news has already traveled the world, but for those who haven’t yet heard: 
 Source: URL-only source / 仅网址源
 URL: https://magazinelib.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6817,7 +6890,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.the-tls.co.uk/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -6827,7 +6900,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://blog.archive.org/category/books/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6837,7 +6910,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://archive.org/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6847,7 +6920,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.theguardian.com/theguardian/series/the-long-read
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6857,7 +6930,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://longreads.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6867,7 +6940,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://fivebooks.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6877,7 +6950,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.theparisreview.org/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -6887,7 +6960,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bookforum.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -6897,7 +6970,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://lareviewofbooks.org/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -6907,7 +6980,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.nybooks.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -6918,7 +6991,7 @@ Source: Literary Hub
 Published: 2026-12-18 19:54 UTC
 URL: https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Literary Hub [books] https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/
@@ -6930,7 +7003,7 @@ Source: Literary Hub
 Published: 2026-12-18 11:30 UTC
 URL: https://lithub.com/lit-hub-daily-december-18-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Literary Hub [books] https://lithub.com/lit-hub-daily-december-18-2026/
@@ -6942,7 +7015,7 @@ Source: Literary Hub
 Published: 2026-12-18 09:00 UTC
 URL: https://lithub.com/the-award-winning-novels-of-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Literary Hub [books] https://lithub.com/the-award-winning-novels-of-2026/
@@ -6954,7 +7027,7 @@ Source: Literary Hub
 Published: 2026-12-18 08:50 UTC
 URL: https://lithub.com/14-great-queer-books-from-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Literary Hub [books] https://lithub.com/14-great-queer-books-from-2026/
@@ -6966,7 +7039,7 @@ Source: Literary Hub
 Published: 2026-12-18 08:45 UTC
 URL: https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Literary Hub [books] https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/
@@ -6978,7 +7051,7 @@ Source: Literary Hub
 Published: 2026-12-18 08:40 UTC
 URL: https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Literary Hub [books] https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/
@@ -6990,7 +7063,7 @@ Source: Words Without Borders
 Published: 2026-12-17 14:00 UTC
 URL: https://wordswithoutborders.org/read/article/2026-12/a-preliminary-proposal-on-water-resources-hon-ki-chau-piera/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Words Without Borders [books] https://wordswithoutborders.org/read/article/2026-12/a-preliminary-proposal-on-water-resources-hon-ki-chau-piera/
@@ -7002,7 +7075,7 @@ Source: Words Without Borders
 Published: 2026-12-16 14:00 UTC
 URL: https://wordswithoutborders.org/read/article/2026-12/from-station-to-station-tavares-kawasaki-driver/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Words Without Borders [books] https://wordswithoutborders.org/read/article/2026-12/from-station-to-station-tavares-kawasaki-driver/
@@ -7014,7 +7087,7 @@ Source: Internet Archive Blog
 Published: 2026-12-14 18:25 UTC
 URL: https://blog.archive.org/2026/12/14/coming-january-1/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Internet Archive Blog [books] https://blog.archive.org/2026/12/14/coming-january-1/
@@ -7026,7 +7099,7 @@ Source: Words Without Borders
 Published: 2026-12-14 14:00 UTC
 URL: https://wordswithoutborders.org/read/article/2026-12/the-manigua-esquivel-meadowcroft/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Words Without Borders [books] https://wordswithoutborders.org/read/article/2026-12/the-manigua-esquivel-meadowcroft/
@@ -7038,7 +7111,7 @@ Source: London Review of Books
 Published: 2026-12-11 00:00 UTC
 URL: https://www.lrb.co.uk/the-paper/v48/n23/jenny-turner/eyeball-to-eyeball
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: London Review of Books [books] https://www.lrb.co.uk/the-paper/v48/n23/jenny-turner/eyeball-to-eyeball
@@ -7050,7 +7123,7 @@ Source: London Review of Books
 Published: 2026-12-11 00:00 UTC
 URL: https://www.lrb.co.uk/the-paper/v48/n23/mimi-jiang/short-cuts
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: London Review of Books [books] https://www.lrb.co.uk/the-paper/v48/n23/mimi-jiang/short-cuts
@@ -7062,7 +7135,7 @@ Source: London Review of Books
 Published: 2026-12-11 00:00 UTC
 URL: https://www.lrb.co.uk/the-paper/v48/n23/john-lanchester/sheer-thereness
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: London Review of Books [books] https://www.lrb.co.uk/the-paper/v48/n23/john-lanchester/sheer-thereness
@@ -7074,7 +7147,7 @@ Source: London Review of Books
 Published: 2026-12-11 00:00 UTC
 URL: https://www.lrb.co.uk/the-paper/v48/n23/ben-green/unnatural-maths
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: London Review of Books [books] https://www.lrb.co.uk/the-paper/v48/n23/ben-green/unnatural-maths
@@ -7086,7 +7159,7 @@ Source: London Review of Books
 Published: 2026-12-11 00:00 UTC
 URL: https://www.lrb.co.uk/the-paper/v48/n23/rosemary-hill/who-where-when-why
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: London Review of Books [books] https://www.lrb.co.uk/the-paper/v48/n23/rosemary-hill/who-where-when-why
@@ -7098,7 +7171,7 @@ Source: London Review of Books
 Published: 2026-12-11 00:00 UTC
 URL: https://www.lrb.co.uk/the-paper/v48/n23/clare-bucknell/tragical-exhibition
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: London Review of Books [books] https://www.lrb.co.uk/the-paper/v48/n23/clare-bucknell/tragical-exhibition
@@ -7110,7 +7183,7 @@ Source: Words Without Borders
 Published: 2026-12-10 14:00 UTC
 URL: https://wordswithoutborders.org/read/article/2026-12/the-best-books-in-and-on-translation-we-read-in-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Words Without Borders [books] https://wordswithoutborders.org/read/article/2026-12/the-best-books-in-and-on-translation-we-read-in-2026/
@@ -7122,7 +7195,7 @@ Source: Internet Archive Blog
 Published: 2026-12-09 16:55 UTC
 URL: https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Internet Archive Blog [books] https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/
@@ -7134,7 +7207,7 @@ Source: Words Without Borders
 Published: 2026-12-08 14:00 UTC
 URL: https://wordswithoutborders.org/read/article/2026-12/the-city-and-the-writer-in-algiers-with-samira-negrouche-nathalie-handal/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Words Without Borders [books] https://wordswithoutborders.org/read/article/2026-12/the-city-and-the-writer-in-algiers-with-samira-negrouche-nathalie-handal/
@@ -7146,7 +7219,7 @@ Source: Internet Archive Blog
 Published: 2026-12-07 20:00 UTC
 URL: https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Internet Archive Blog [books] https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/
@@ -7158,7 +7231,7 @@ Source: Open Book Publishers Blog
 Published: 2026-12-03 14:24 UTC
 URL: https://blogs.openbookpublishers.com/united-we-prosper-500-books-at-open-book-publishers/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Open Book Publishers Blog [books] https://blogs.openbookpublishers.com/united-we-prosper-500-books-at-open-book-publishers/
@@ -7170,7 +7243,7 @@ Source: Words Without Borders
 Published: 2026-12-02 14:00 UTC
 URL: https://wordswithoutborders.org/read/article/2026-12/a-piece-of-land-lesch-schneider/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Words Without Borders [books] https://wordswithoutborders.org/read/article/2026-12/a-piece-of-land-lesch-schneider/
@@ -7182,7 +7255,7 @@ Source: Open Book Publishers Blog
 Published: 2026-12-02 13:07 UTC
 URL: https://blogs.openbookpublishers.com/from-thesis-to-book-and-from-research-to-readers-the-journey-of-an-open-access-monograph/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Open Book Publishers Blog [books] https://blogs.openbookpublishers.com/from-thesis-to-book-and-from-research-to-readers-the-journey-of-an-open-access-monograph/
@@ -7194,7 +7267,7 @@ Source: Internet Archive Blog
 Published: 2026-12-01 16:00 UTC
 URL: https://blog.archive.org/2026/12/01/democracys-library-october-stage/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Internet Archive Blog [books] https://blog.archive.org/2026/12/01/democracys-library-october-stage/
@@ -7206,7 +7279,7 @@ Source: Open Book Publishers Blog
 Published: 2026-12-01 13:08 UTC
 URL: https://blogs.openbookpublishers.com/four-victorian-women-who-set-up-a-building-society/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Open Book Publishers Blog [books] https://blogs.openbookpublishers.com/four-victorian-women-who-set-up-a-building-society/
@@ -7218,7 +7291,7 @@ Source: Internet Archive Blog
 Published: 2026-12-01 02:07 UTC
 URL: https://blog.archive.org/2026/11/30/petition-to-unionize/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Internet Archive Blog [books] https://blog.archive.org/2026/11/30/petition-to-unionize/
@@ -7230,7 +7303,7 @@ Source: Internet Archive Blog
 Published: 2026-11-24 14:00 UTC
 URL: https://blog.archive.org/2026/11/24/public-song-project/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Internet Archive Blog [books] https://blog.archive.org/2026/11/24/public-song-project/
@@ -7242,7 +7315,7 @@ Source: Open Book Publishers Blog
 Published: 2026-11-17 12:42 UTC
 URL: https://blogs.openbookpublishers.com/review-the-uprising-2026-paul-greengrass-dir/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Open Book Publishers Blog [books] https://blogs.openbookpublishers.com/review-the-uprising-2026-paul-greengrass-dir/
@@ -7254,7 +7327,7 @@ Source: Open Book Publishers Blog
 Published: 2026-11-13 16:42 UTC
 URL: https://blogs.openbookpublishers.com/eight-things-i-learnt-from-editing-the-diaries-of-a-victorian-provincial-journalist/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Open Book Publishers Blog [books] https://blogs.openbookpublishers.com/eight-things-i-learnt-from-editing-the-diaries-of-a-victorian-provincial-journalist/
@@ -7266,7 +7339,7 @@ Source: Open Book Publishers Blog
 Published: 2026-10-22 15:58 UTC
 URL: https://blogs.openbookpublishers.com/the-cost-of-open-access-books-six-years-on/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Open Book Publishers Blog [books] https://blogs.openbookpublishers.com/the-cost-of-open-access-books-six-years-on/
@@ -7279,7 +7352,7 @@ In 2020, we had published over 170 titles, at a rate of between 24–30 books pe
 Source: URL-only source / 仅网址源
 URL: https://www.criterion.com/current
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -7289,7 +7362,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://reverseshot.org/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7299,7 +7372,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.filmcomment.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7309,7 +7382,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bfi.org.uk/sight-and-sound
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7319,7 +7392,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bfi.org.uk/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7329,7 +7402,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://lwlies.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7340,7 +7413,7 @@ Source: RogerEbert.com
 Published: 2026-12-18 14:00 UTC
 URL: https://www.rogerebert.com/features/the-great-performances-of-2026-part-two
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RogerEbert.com [film_moving_image] https://www.rogerebert.com/features/the-great-performances-of-2026-part-two
@@ -7352,7 +7425,7 @@ Source: The Film Stage
 Published: 2026-12-18 12:05 UTC
 URL: https://thefilmstage.com/new-to-streaming-the-devils-paper-tiger-the-samurai-and-the-prisoner-mouse-more/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Film Stage [film_moving_image] https://thefilmstage.com/new-to-streaming-the-devils-paper-tiger-the-samurai-and-the-prisoner-mouse-more/
@@ -7364,7 +7437,7 @@ Source: The Film Stage
 Published: 2026-12-18 12:05 UTC
 URL: https://thefilmstage.com/the-b-sides-of-shane-black-with-cory-everett/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Film Stage [film_moving_image] https://thefilmstage.com/the-b-sides-of-shane-black-with-cory-everett/
@@ -7376,7 +7449,7 @@ Source: The Film Stage
 Published: 2026-12-18 11:45 UTC
 URL: https://thefilmstage.com/nyc-weekend-watch-the-day-he-arrives-spirited-away-eyes-wide-shut-joseph-losey-more/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Film Stage [film_moving_image] https://thefilmstage.com/nyc-weekend-watch-the-day-he-arrives-spirited-away-eyes-wide-shut-joseph-losey-more/
@@ -7388,7 +7461,7 @@ Source: MUBI Notebook
 Published: 2026-12-18 08:00 UTC
 URL: https://mubi.com/en/notebook/posts/the-best-movie-posters-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: MUBI Notebook [film_moving_image] https://mubi.com/en/notebook/posts/the-best-movie-posters-of-2026
@@ -7400,7 +7473,7 @@ Source: The Film Stage
 Published: 2026-12-17 18:06 UTC
 URL: https://thefilmstage.com/the-criterion-channels-2027-lineup-includes-first-features-lea-seydoux-albert-brooks-hackers-more/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Film Stage [film_moving_image] https://thefilmstage.com/the-criterion-channels-2027-lineup-includes-first-features-lea-seydoux-albert-brooks-hackers-more/
@@ -7412,7 +7485,7 @@ Source: The Film Stage
 Published: 2026-12-17 16:19 UTC
 URL: https://thefilmstage.com/strange-beauty-marine-atlan-on-la-gradiva/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Film Stage [film_moving_image] https://thefilmstage.com/strange-beauty-marine-atlan-on-la-gradiva/
@@ -7424,7 +7497,7 @@ Source: The Film Stage
 Published: 2026-12-17 15:00 UTC
 URL: https://thefilmstage.com/exclusive-restoration-trailer-for-jean-pierre-melvilles-un-flic-unites-alain-delon-and-catherine-deneuve/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Film Stage [film_moving_image] https://thefilmstage.com/exclusive-restoration-trailer-for-jean-pierre-melvilles-un-flic-unites-alain-delon-and-catherine-deneuve/
@@ -7436,7 +7509,7 @@ Source: RogerEbert.com
 Published: 2026-12-17 14:00 UTC
 URL: https://www.rogerebert.com/features/the-great-performances-of-2026-part-one
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RogerEbert.com [film_moving_image] https://www.rogerebert.com/features/the-great-performances-of-2026-part-one
@@ -7448,7 +7521,7 @@ Source: RogerEbert.com
 Published: 2026-12-17 14:00 UTC
 URL: https://www.rogerebert.com/streaming/unaccustomed-earth-jhumpa-lahiri-freida-pinto-netflix-tv-review-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RogerEbert.com [film_moving_image] https://www.rogerebert.com/streaming/unaccustomed-earth-jhumpa-lahiri-freida-pinto-netflix-tv-review-2026
@@ -7460,7 +7533,7 @@ Source: MUBI Notebook
 Published: 2026-12-17 09:00 UTC
 URL: https://mubi.com/en/notebook/posts/mubi-podcast-truth-vs-putin-julia-loktev-s-my-undesirable-friends
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: MUBI Notebook [film_moving_image] https://mubi.com/en/notebook/posts/mubi-podcast-truth-vs-putin-julia-loktev-s-my-undesirable-friends
@@ -7472,7 +7545,7 @@ Source: MUBI Notebook
 Published: 2026-12-17 08:00 UTC
 URL: https://mubi.com/en/notebook/posts/under-the-volcano-marine-atlan-on-la-gradiva
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: MUBI Notebook [film_moving_image] https://mubi.com/en/notebook/posts/under-the-volcano-marine-atlan-on-la-gradiva
@@ -7484,7 +7557,7 @@ Source: RogerEbert.com
 Published: 2026-12-16 15:00 UTC
 URL: https://www.rogerebert.com/streaming/frisco-king-samuel-l-jackson-taylor-sheridan-paramount-plus-tv-review-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RogerEbert.com [film_moving_image] https://www.rogerebert.com/streaming/frisco-king-samuel-l-jackson-taylor-sheridan-paramount-plus-tv-review-2026
@@ -7496,7 +7569,7 @@ Source: MUBI Notebook
 Published: 2026-12-16 08:00 UTC
 URL: https://mubi.com/en/notebook/posts/rushes-new-york-times-purchases-letterboxd-sundance-lineup-announced-watch-naza-for-free
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: MUBI Notebook [film_moving_image] https://mubi.com/en/notebook/posts/rushes-new-york-times-purchases-letterboxd-sundance-lineup-announced-watch-naza-for-free
@@ -7508,7 +7581,7 @@ Source: RogerEbert.com
 Published: 2026-12-15 14:00 UTC
 URL: https://www.rogerebert.com/streaming/the-25-best-tv-shows-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RogerEbert.com [film_moving_image] https://www.rogerebert.com/streaming/the-25-best-tv-shows-of-2026
@@ -7520,7 +7593,7 @@ Source: RogerEbert.com
 Published: 2026-12-15 14:00 UTC
 URL: https://www.rogerebert.com/interviews/possible-love-lee-chang-dong-jeon-do-yeon-interview
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RogerEbert.com [film_moving_image] https://www.rogerebert.com/interviews/possible-love-lee-chang-dong-jeon-do-yeon-interview
@@ -7532,7 +7605,7 @@ Source: MUBI Notebook
 Published: 2026-12-15 08:00 UTC
 URL: https://mubi.com/en/notebook/posts/a-ringmaster-a-psychiatrist-a-referee-robert-aldrich-at-the-viennale
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: MUBI Notebook [film_moving_image] https://mubi.com/en/notebook/posts/a-ringmaster-a-psychiatrist-a-referee-robert-aldrich-at-the-viennale
@@ -7544,7 +7617,7 @@ Source: MUBI Notebook
 Published: 2026-12-14 08:00 UTC
 URL: https://mubi.com/en/notebook/posts/pop-goes-weird-2026-in-movie-soundtracks
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: MUBI Notebook [film_moving_image] https://mubi.com/en/notebook/posts/pop-goes-weird-2026-in-movie-soundtracks
@@ -7557,7 +7630,7 @@ There is a moment about halfway through David Lowery’s Mother Mary (all films 
 Source: URL-only source / 仅网址源
 URL: https://junguler.github.io/m3u-radio-music-playlists/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7567,7 +7640,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://toneglow.substack.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -7577,7 +7650,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://pitchfork.com/reviews/albums/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -7587,7 +7660,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://pitchfork.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7597,7 +7670,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ra.co/news
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7607,18 +7680,30 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://aquariumdrunkard.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### From Aberdeen to Zeal Monachorum: Exploring the A–Z of Half Man Half Biscuit
+Source: The Quietus
+Published: 2026-12-19 06:00 UTC
+URL: https://thequietus.com/culture/books/from-aberdeen-to-zeal-monachorum-exploring-the-a-z-of-half-man-half-biscuit/
+Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: The Quietus [music_sound] https://thequietus.com/culture/books/from-aberdeen-to-zeal-monachorum-exploring-the-a-z-of-half-man-half-biscuit/
+
+New book, Friday Night Fever, follows one fan to 25 Half Man Half Biscuit gigs. Author Steve Hill investigates the geography of Britain’s most idiosyncratic band “I’ve never been to Chirk.” As onstage lead singer pronouncements go, this utterance may not have the historical gravitas of Johnny Rotten’s “Ever get the feeling you’ve been cheated?” at San Francisco’s Winterland Ballroom. Nevertheless, Nigel Blackwell’s candid admission at Llangollen Town Hall that he had not stepped foot in nearby Chirk – despite mentioning it in song – sent shockwaves throughout the Half Man Half Biscuit community. Of course, it is not a legal requirement to visit places that you sing about. Toto had never been to Africa and there’s no credible evidence that Bowie ever... The post From Aberdeen to Zeal Monachorum: Exploring the A–Z of Half Man Half Biscuit appeared first on The Quietus.
 
 ### The 5 Best Songs Of The Week
 Source: Stereogum
 Published: 2026-12-18 19:43 UTC
 URL: https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Stereogum [music_sound] https://stereogum.com/2552800/the-5-best-songs-of-the-week-656/lists/the-5-best-songs-of-the-week/
@@ -7630,7 +7715,7 @@ Source: Stereogum
 Published: 2026-12-18 18:41 UTC
 URL: https://stereogum.com/2571595/john-maus-releases-first-part-of-mausoleum-compilation/music/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Stereogum [music_sound] https://stereogum.com/2571595/john-maus-releases-first-part-of-mausoleum-compilation/music/
@@ -7642,7 +7727,7 @@ Source: Stereogum
 Published: 2026-12-18 17:39 UTC
 URL: https://stereogum.com/2571531/immersion-calling-time-on-old-religions/music/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Stereogum [music_sound] https://stereogum.com/2571531/immersion-calling-time-on-old-religions/music/
@@ -7654,7 +7739,7 @@ Source: Stereogum
 Published: 2026-12-18 17:21 UTC
 URL: https://stereogum.com/2571387/petra-1750/music/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Stereogum [music_sound] https://stereogum.com/2571387/petra-1750/music/
@@ -7666,7 +7751,7 @@ Source: Stereogum
 Published: 2026-12-18 17:21 UTC
 URL: https://stereogum.com/2571527/moontype-santa-baby-2-lover-like-the-corn/music/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Stereogum [music_sound] https://stereogum.com/2571527/moontype-santa-baby-2-lover-like-the-corn/music/
@@ -7678,7 +7763,7 @@ Source: Stereogum
 Published: 2026-12-18 17:13 UTC
 URL: https://stereogum.com/2571464/ryan-gosling-zach-shields-share-first-dead-mans-bones-live-performance-in-16-years/news/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Stereogum [music_sound] https://stereogum.com/2571464/ryan-gosling-zach-shields-share-first-dead-mans-bones-live-performance-in-16-years/news/
@@ -7691,7 +7776,7 @@ Published: 2026-12-18 14:29 UTC
 URL: https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
 Updated: 2026-12-18 14:29 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bandcamp Daily [music_sound] https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026
@@ -7704,7 +7789,7 @@ Published: 2026-12-18 14:28 UTC
 URL: https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
 Updated: 2026-12-18 14:28 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bandcamp Daily [music_sound] https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5
@@ -7717,7 +7802,7 @@ Published: 2026-12-18 14:28 UTC
 URL: https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
 Updated: 2026-12-18 14:28 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bandcamp Daily [music_sound] https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026
@@ -7729,7 +7814,7 @@ Source: The Quietus
 Published: 2026-12-18 08:00 UTC
 URL: https://thequietus.com/tq-charts/columns-of-the-year/hyperspecific-the-best-electronic-music-of-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Quietus [music_sound] https://thequietus.com/tq-charts/columns-of-the-year/hyperspecific-the-best-electronic-music-of-2026/
@@ -7741,7 +7826,7 @@ Source: The Quietus
 Published: 2026-12-18 06:00 UTC
 URL: https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Quietus [music_sound] https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/
@@ -7754,7 +7839,7 @@ Published: 2026-12-17 14:59 UTC
 URL: https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
 Updated: 2026-12-17 14:59 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bandcamp Daily [music_sound] https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026
@@ -7767,7 +7852,7 @@ Published: 2026-12-17 14:59 UTC
 URL: https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
 Updated: 2026-12-17 14:59 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bandcamp Daily [music_sound] https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026
@@ -7780,7 +7865,7 @@ Published: 2026-12-17 14:58 UTC
 URL: https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
 Updated: 2026-12-17 14:58 UTC
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bandcamp Daily [music_sound] https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026
@@ -7792,7 +7877,7 @@ Source: The Quietus
 Published: 2026-12-17 09:44 UTC
 URL: https://thequietus.com/quietus-reviews/niknak-azul/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Quietus [music_sound] https://thequietus.com/quietus-reviews/niknak-azul/
@@ -7804,7 +7889,7 @@ Source: The Quietus
 Published: 2026-12-17 09:00 UTC
 URL: https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Quietus [music_sound] https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/
@@ -7816,31 +7901,19 @@ Source: The Quietus
 Published: 2026-12-17 08:00 UTC
 URL: https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Quietus [music_sound] https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/
 
 Jakub Knera reflects on his year at the heart of Central and Eastern Europe's tightly interconnected scenes, and selects the region's 20 best records of the year Juli Deák performs at Ment in Ljubljana, photo by Saša Krajnc Although I’ve never been particularly good at attending music showcases, this year has seen a record number of visits. Last November I went to BUSH in Budapest, then to MENT in Ljubljana, Sharpe in Bratislava, and in September to SHIP in Šibenik, Croatia. On top of that, there was Le Guess Who? festival, which I returned to after a three-year absence. Lots has stuck in my memory. The marvellous Juli Deák, playing the flute in The Chapel of St George within Ljubljana Castle, using circular... The post Inner Ear: The Best Central and Eastern European Music of 2026 appeared first on The Quietus.
 
-### Organic Intelligence LXIII: Bone-Chilling Folk Carols for Christmas
-Source: The Quietus
-Published: 2026-12-17 07:00 UTC
-URL: https://thequietus.com/subscriber-area/organic-intelligence/organic-intelligence-lxiii-bone-chilling-folk-carols-for-christmas/
-Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: The Quietus [music_sound] https://thequietus.com/subscriber-area/organic-intelligence/organic-intelligence-lxiii-bone-chilling-folk-carols-for-christmas/
-
-In this month’s antidote to the algorithm, Jude Rogers braces herself for some of the bleakest seasonal songs in the folk canon, featuring Johnny Cash, Shirley Collins’ The New Tradition and more The bleakest season sometimes requires music to match it, away from shopping centre strip lights, artificial snowflakes, fake plastic trees – songs that face winter’s harshness without softening it. Festive traditional songs exist that lurk in stranger, darker parts of the psyche. Some remember lives that endured or ended in cold days and long nights. Many have their roots in the dark-skied, phantasmal weirdness of the nativity story, a narrative also involving unexpected pregnancy, suspicion of adultery, a mass movement of refugees, a king murdering newborns, a mother’s fear, a... The post Organic Intelligence LXIII: Bone-Chilling Folk Carols for Christmas appeared first on The Quietus.
-
 ### Joseph Stannard presents Adventures In Sound And Music
 Source: The Wire Magazine
 Published: 2026-12-17 00:00 UTC
 URL: https://www.thewire.co.uk/audio/on-air/joseph-stannard-presents-adventures-in-sound-and-music-80319
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Wire Magazine [music_sound] https://www.thewire.co.uk/audio/on-air/joseph-stannard-presents-adventures-in-sound-and-music-80319
@@ -7852,7 +7925,7 @@ Source: The Wire Magazine
 Published: 2026-12-11 00:00 UTC
 URL: https://www.thewire.co.uk/in-writing/essays/genre-rebels
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Wire Magazine [music_sound] https://www.thewire.co.uk/in-writing/essays/genre-rebels
@@ -7864,7 +7937,7 @@ Source: The Wire Magazine
 Published: 2026-12-11 00:00 UTC
 URL: https://www.thewire.co.uk/in-writing/essays/new-folkways
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Wire Magazine [music_sound] https://www.thewire.co.uk/in-writing/essays/new-folkways
@@ -7876,7 +7949,7 @@ Source: The Wire Magazine
 Published: 2026-12-11 00:00 UTC
 URL: https://www.thewire.co.uk/in-writing/essays/ebb-and-flow
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Wire Magazine [music_sound] https://www.thewire.co.uk/in-writing/essays/ebb-and-flow
@@ -7888,7 +7961,7 @@ Source: The Wire Magazine
 Published: 2026-12-11 00:00 UTC
 URL: https://www.thewire.co.uk/in-writing/essays/vital-organs
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Wire Magazine [music_sound] https://www.thewire.co.uk/in-writing/essays/vital-organs
@@ -7900,7 +7973,7 @@ Source: The Wire Magazine
 Published: 2026-12-10 00:00 UTC
 URL: https://www.thewire.co.uk/audio/on-air/chris-bohn-presents-adventures-in-sound-and-music-80248
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Wire Magazine [music_sound] https://www.thewire.co.uk/audio/on-air/chris-bohn-presents-adventures-in-sound-and-music-80248
@@ -7913,7 +7986,7 @@ The 10 December edition of The Wire's weekly show on Resonance FM and Resonance 
 Source: URL-only source / 仅网址源
 URL: https://www.lensculture.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -7923,7 +7996,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.magnumphotos.com/
 Source meta: culture_magazine · commentary · R4 · P4 · baseline
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -7934,7 +8007,7 @@ Source: Aperture
 Published: 2026-12-18 19:16 UTC
 URL: https://aperture.org/editorial/the-exuberant-late-style-of-sanle-sory/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aperture [photography] https://aperture.org/editorial/the-exuberant-late-style-of-sanle-sory/
@@ -7946,7 +8019,7 @@ Source: British Journal of Photography
 Published: 2026-12-18 10:00 UTC
 URL: https://www.1854.photography/2026/12/sipf-10-edition/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: British Journal of Photography [photography] https://www.1854.photography/2026/12/sipf-10-edition/
@@ -7958,7 +8031,7 @@ Source: British Journal of Photography
 Published: 2026-12-17 10:00 UTC
 URL: https://www.1854.photography/2026/12/new-new-europe/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: British Journal of Photography [photography] https://www.1854.photography/2026/12/new-new-europe/
@@ -7970,7 +8043,7 @@ Source: Aperture
 Published: 2026-12-15 14:33 UTC
 URL: https://aperture.org/editorial/apertures-must-read-features-of-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aperture [photography] https://aperture.org/editorial/apertures-must-read-features-of-2026/
@@ -7982,7 +8055,7 @@ Source: British Journal of Photography
 Published: 2026-12-15 13:00 UTC
 URL: https://www.1854.photography/2026/12/image-complex/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: British Journal of Photography [photography] https://www.1854.photography/2026/12/image-complex/
@@ -7994,7 +8067,7 @@ Source: British Journal of Photography
 Published: 2026-12-15 11:30 UTC
 URL: https://www.1854.photography/2026/12/li-yong-jimei-arles/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: British Journal of Photography [photography] https://www.1854.photography/2026/12/li-yong-jimei-arles/
@@ -8006,7 +8079,7 @@ Source: British Journal of Photography
 Published: 2026-12-15 08:42 UTC
 URL: https://www.1854.photography/2026/12/long-jiang-mechanical-self/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: British Journal of Photography [photography] https://www.1854.photography/2026/12/long-jiang-mechanical-self/
@@ -8018,7 +8091,7 @@ Source: Aperture
 Published: 2026-12-14 21:20 UTC
 URL: https://aperture.org/editorial/rima-samman-makes-colors-sing/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aperture [photography] https://aperture.org/editorial/rima-samman-makes-colors-sing/
@@ -8030,7 +8103,7 @@ Source: Aperture
 Published: 2026-12-14 21:14 UTC
 URL: https://aperture.org/editorial/tracing-the-interior-worlds-of-mexico-citys-teenagers/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aperture [photography] https://aperture.org/editorial/tracing-the-interior-worlds-of-mexico-citys-teenagers/
@@ -8042,7 +8115,7 @@ Source: Aperture
 Published: 2026-12-14 21:14 UTC
 URL: https://aperture.org/editorial/polly-brown-decodes-secret-handshakes-and-gestures/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aperture [photography] https://aperture.org/editorial/polly-brown-decodes-secret-handshakes-and-gestures/
@@ -8054,7 +8127,7 @@ Source: British Journal of Photography
 Published: 2026-12-12 16:00 UTC
 URL: https://www.1854.photography/2026/12/londons-ours-images-from-the-greater-london-council-1981-1986-revisits-the-radical-visual-politics-of-the-1980s/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: British Journal of Photography [photography] https://www.1854.photography/2026/12/londons-ours-images-from-the-greater-london-council-1981-1986-revisits-the-radical-visual-politics-of-the-1980s/
@@ -8066,7 +8139,7 @@ Source: Aperture
 Published: 2026-12-11 19:46 UTC
 URL: https://aperture.org/editorial/ron-howard-on-making-a-portrait-of-richard-avedon/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Aperture [photography] https://aperture.org/editorial/ron-howard-on-making-a-portrait-of-richard-avedon/
@@ -8079,7 +8152,7 @@ The director discusses his new Avedon documentary, which channels the restless d
 Source: URL-only source / 仅网址源
 URL: https://www.thecollector.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8089,7 +8162,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.designweek.co.uk/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8099,7 +8172,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.frieze.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8109,7 +8182,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://theartistmagazine.co.uk/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8119,7 +8192,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.creativeboom.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8129,7 +8202,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://eyeondesign.aiga.org/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8139,7 +8212,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cabinetmagazine.org/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8149,7 +8222,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hyperallergic.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8159,7 +8232,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.theartnewspaper.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8169,7 +8242,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://artreview.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8179,18 +8252,30 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.e-flux.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
 Source homepage / 来源主页
+
+### Nicole R. Fleetwood Names One Artwork That Still Astonishes Her
+Source: ARTnews
+Published: 2026-12-19 10:00 UTC
+URL: https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/
+Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: ARTnews [arts_design] https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/
+
+A curator, author, and MacArthur “Genius,” whose memoir is out now, singles out a revelatory artist.
 
 ### Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring
 Source: ARTnews
 Published: 2026-12-18 21:36 UTC
 URL: https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARTnews [arts_design] https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/
@@ -8202,7 +8287,7 @@ Source: ARTnews
 Published: 2026-12-18 19:07 UTC
 URL: https://www.artnews.com/art-news/news/ideas-tackle-arts-affordability-crisis-report-new-york-1234811185/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARTnews [arts_design] https://www.artnews.com/art-news/news/ideas-tackle-arts-affordability-crisis-report-new-york-1234811185/
@@ -8214,7 +8299,7 @@ Source: ARTnews
 Published: 2026-12-18 18:19 UTC
 URL: https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARTnews [arts_design] https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/
@@ -8226,7 +8311,7 @@ Source: ARTnews
 Published: 2026-12-18 18:17 UTC
 URL: https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARTnews [arts_design] https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180/
@@ -8238,31 +8323,19 @@ Source: ARTnews
 Published: 2026-12-18 16:55 UTC
 URL: https://www.artnews.com/art-news/news/california-college-of-the-arts-staff-vote-to-authorize-a-strike-over-outrageous-conditions-1234811168/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARTnews [arts_design] https://www.artnews.com/art-news/news/california-college-of-the-arts-staff-vote-to-authorize-a-strike-over-outrageous-conditions-1234811168/
 
 The school is slated to close in 2027, its campus taken over by a school named for Nvidia CEO Jensen Huang.
 
-### Ancient Roman Art and Adolescence Star in One of the Year’s Great Films
-Source: ARTnews
-Published: 2026-12-18 16:50 UTC
-URL: https://www.artnews.com/art-news/news/la-gradiva-ancient-roman-art-pompeii-1234811167/
-Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: ARTnews [arts_design] https://www.artnews.com/art-news/news/la-gradiva-ancient-roman-art-pompeii-1234811167/
-
-La Gradiva features an array of French teens who visit Pompeii and other cultural sites in and near Naples.
-
 ### “Collective effervescence” in line for the Yoshitomo Nara exhibit
 Source: Design Observer
 Published: 2026-12-17 20:55 UTC
 URL: https://designobserver.com/collective-effervescence-in-line-for-the-yoshitomo-nara-exhibit/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Design Observer [arts_design] https://designobserver.com/collective-effervescence-in-line-for-the-yoshitomo-nara-exhibit/
@@ -8274,7 +8347,7 @@ Source: Design Observer
 Published: 2026-12-17 20:32 UTC
 URL: https://designobserver.com/live-bring-your-aesthetic-pet-peeves/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Design Observer [arts_design] https://designobserver.com/live-bring-your-aesthetic-pet-peeves/
@@ -8286,7 +8359,7 @@ Source: Design Observer
 Published: 2026-12-11 22:59 UTC
 URL: https://designobserver.com/crimes-against-victorian/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Design Observer [arts_design] https://designobserver.com/crimes-against-victorian/
@@ -8298,7 +8371,7 @@ Source: Design Observer
 Published: 2026-12-09 19:12 UTC
 URL: https://designobserver.com/live-ai-is-changing-design-jobs/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Design Observer [arts_design] https://designobserver.com/live-ai-is-changing-design-jobs/
@@ -8310,7 +8383,7 @@ Source: Design Observer
 Published: 2026-12-09 19:02 UTC
 URL: https://designobserver.com/our-year-in-books/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Design Observer [arts_design] https://designobserver.com/our-year-in-books/
@@ -8322,7 +8395,7 @@ Source: The Public Domain Review
 Published: 2026-12-09 15:31 UTC
 URL: https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Public Domain Review [arts_design] https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world
@@ -8334,7 +8407,7 @@ Source: The Public Domain Review
 Published: 2026-12-09 15:25 UTC
 URL: https://publicdomainreview.org/collection/alpine-architecture
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Public Domain Review [arts_design] https://publicdomainreview.org/collection/alpine-architecture
@@ -8346,7 +8419,7 @@ Source: The Public Domain Review
 Published: 2026-12-08 17:02 UTC
 URL: https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Public Domain Review [arts_design] https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25
@@ -8358,7 +8431,7 @@ Source: The Public Domain Review
 Published: 2026-12-08 09:18 UTC
 URL: https://publicdomainreview.org/collection/talking-gloves
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Public Domain Review [arts_design] https://publicdomainreview.org/collection/talking-gloves
@@ -8370,7 +8443,7 @@ Source: The Public Domain Review
 Published: 2026-12-07 16:29 UTC
 URL: https://publicdomainreview.org/collection/olafur-brynjulfsson-edda
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Public Domain Review [arts_design] https://publicdomainreview.org/collection/olafur-brynjulfsson-edda
@@ -8382,7 +8455,7 @@ Source: The Public Domain Review
 Published: 2026-12-01 06:07 UTC
 URL: https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Public Domain Review [arts_design] https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026
@@ -8394,7 +8467,7 @@ Source: Design Observer
 Published: 2026-11-23 21:51 UTC
 URL: https://designobserver.com/the-pop-art-nun/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Design Observer [arts_design] https://designobserver.com/the-pop-art-nun/
@@ -8407,7 +8480,7 @@ Sister Mary Corita Kent's work addressed a commercialized, violent world with jo
 Source: URL-only source / 仅网址源
 URL: https://www.planetizen.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8417,7 +8490,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bloomberg.com/citylab
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8427,7 +8500,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.architectural-review.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8437,18 +8510,42 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://placesjournal.org/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:27 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### The top 10 home interiors of 2026
+Source: Dezeen
+Published: 2026-12-19 10:00 UTC
+URL: https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/
+Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/
+
+From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026. The post The top 10 home interiors of 2026 appeared first on Dezeen.
+
+### This week we launched our review of 2026
+Source: Dezeen
+Published: 2026-12-19 06:00 UTC
+URL: https://www.dezeen.com/2026/12/19/this-week-launched-review-2026/
+Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/19/this-week-launched-review-2026/
+
+This week on Dezeen, we started rounding up all the best stories and projects on Dezeen this year for our 2026 review. The post This week we launched our review of 2026 appeared first on Dezeen.
 
 ### Seattle Council Advances 'Housing Accelerator' Temporary Fee Break for Builders
 Source: The Urbanist
 Published: 2026-12-18 23:35 UTC
 URL: https://www.theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Urbanist [architecture_urbanism] https://www.theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders/
@@ -8460,7 +8557,7 @@ Source: Dezeen
 Published: 2026-12-18 21:00 UTC
 URL: https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/
@@ -8472,7 +8569,7 @@ Source: ArchDaily
 Published: 2026-12-18 19:00 UTC
 URL: https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ArchDaily [architecture_urbanism] https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje
@@ -8484,7 +8581,7 @@ Source: Dezeen
 Published: 2026-12-18 18:10 UTC
 URL: https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/
@@ -8496,7 +8593,7 @@ Source: ArchDaily
 Published: 2026-12-18 17:00 UTC
 URL: https://www.archdaily.com/1190468/mirante-annex-siqueira-plus-azul-arquitetura
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ArchDaily [architecture_urbanism] https://www.archdaily.com/1190468/mirante-annex-siqueira-plus-azul-arquitetura
@@ -8508,7 +8605,7 @@ Source: The Urbanist
 Published: 2026-12-18 16:49 UTC
 URL: https://www.theurbanist.org/how-the-yakima-valley-was-won-after-a-long-democratic-drought/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Urbanist [architecture_urbanism] https://www.theurbanist.org/how-the-yakima-valley-was-won-after-a-long-democratic-drought/
@@ -8520,7 +8617,7 @@ Source: ArchDaily
 Published: 2026-12-18 15:00 UTC
 URL: https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ArchDaily [architecture_urbanism] https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura
@@ -8532,7 +8629,7 @@ Source: Dezeen
 Published: 2026-12-18 14:30 UTC
 URL: https://www.dezeen.com/2026/12/18/2026-audience-survey/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/18/2026-audience-survey/
@@ -8544,7 +8641,7 @@ Source: Dezeen
 Published: 2026-12-18 14:00 UTC
 URL: https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/
@@ -8556,7 +8653,7 @@ Source: ArchDaily
 Published: 2026-12-18 13:00 UTC
 URL: https://www.archdaily.com/1190234/sacavem-building-oco
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ArchDaily [architecture_urbanism] https://www.archdaily.com/1190234/sacavem-building-oco
@@ -8568,43 +8665,19 @@ Source: ArchDaily
 Published: 2026-12-18 12:00 UTC
 URL: https://www.archdaily.com/1190571/waterview-house-the-ranch-mine
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ArchDaily [architecture_urbanism] https://www.archdaily.com/1190571/waterview-house-the-ranch-mine
 
 Every lake house has a patio on the water. The chairs face the lake and everyone spends the summer looking at the view. The catch is that every neighbor is doing the same thing, and at 6,750 feet in California's San Bernardino Mountains the wind off Big Bear Lake comes along too. On the lake's south shore, The Ranch Mine pulled that patio into the middle of the house, wrapping Waterview around a courtyard of its own.
 
-### PUP Architects creates self-designed studio in wood-clad shipping container
-Source: Dezeen
-Published: 2026-12-18 11:30 UTC
-URL: https://www.dezeen.com/2026/12/18/pup-architects-hq-london/
-Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/18/pup-architects-hq-london/
-
-London studio PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney, finishing it with a palette of reclaimed materials. The post PUP Architects creates self-designed studio in wood-clad shipping container appeared first on Dezeen.
-
-### The top 10 staircases of 2026
-Source: Dezeen
-Published: 2026-12-18 10:20 UTC
-URL: https://www.dezeen.com/2026/12/18/top-staircases-2026-review/
-Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:27 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Dezeen [architecture_urbanism] https://www.dezeen.com/2026/12/18/top-staircases-2026-review/
-
-A kilometre-long external staircase, a helical staircase and a "caterpillar" staircase are among the 10 staircases of the year in our 2026 review. The post The top 10 staircases of 2026 appeared first on Dezeen.
-
 ### Hortensia Herrero Art Center / ERRE
 Source: ArchDaily
 Published: 2026-12-18 10:00 UTC
 URL: https://www.archdaily.com/1013611/hortensia-herrero-art-center-erre-arquitectura
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ArchDaily [architecture_urbanism] https://www.archdaily.com/1013611/hortensia-herrero-art-center-erre-arquitectura
@@ -8616,7 +8689,7 @@ Source: The Urbanist
 Published: 2026-12-17 15:00 UTC
 URL: https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Urbanist [architecture_urbanism] https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/
@@ -8628,7 +8701,7 @@ Source: The Urbanist
 Published: 2026-12-17 14:00 UTC
 URL: https://www.theurbanist.org/op-ed-seattles-mha-accelerator-offers-two-year-jolt-no-other-housing-reform-can/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Urbanist [architecture_urbanism] https://www.theurbanist.org/op-ed-seattles-mha-accelerator-offers-two-year-jolt-no-other-housing-reform-can/
@@ -8640,7 +8713,7 @@ Source: The Urbanist
 Published: 2026-12-16 14:00 UTC
 URL: https://www.theurbanist.org/bellevue-council-cuts-off-path-for-housing-on-strip-mall-site/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Urbanist [architecture_urbanism] https://www.theurbanist.org/bellevue-council-cuts-off-path-for-housing-on-strip-mall-site/
@@ -8652,7 +8725,7 @@ Source: The Urbanist
 Published: 2026-12-15 14:00 UTC
 URL: https://www.theurbanist.org/seattle-prepares-for-ranked-choice-voting-in-2027-primary/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Urbanist [architecture_urbanism] https://www.theurbanist.org/seattle-prepares-for-ranked-choice-voting-in-2027-primary/
@@ -8665,7 +8738,7 @@ Seattle is rolling out ranked choice voting in 2027’s municipal primary electi
 Source: URL-only source / 仅网址源
 URL: https://www.gamesindustry.biz/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8675,7 +8748,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://critical-distance.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8685,7 +8758,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.noemamag.com/tag/games/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8695,7 +8768,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://gamestudies.org/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8705,7 +8778,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.superjumpmagazine.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8715,7 +8788,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.pcgamer.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8725,7 +8798,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.polygon.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8735,18 +8808,30 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.eurogamer.net/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### What are we all playing this weekend?
+Source: Rock Paper Shotgun
+Published: 2026-12-19 08:00 UTC
+URL: https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413
+Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413
+
+Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend time with their "loved ones". Those of us that are left will keep the fires stoked until Christmas Eve and then we're closing the shutters until January 4th. There will still be scheduled articles going out over the holidays. Everyone's been hard at work putting together their selection boxes, picking their most anticipated games for new year year, and the RPS 100: Reader Edition will start going up on Boxing Day. There may even be a Christmas cracker or two… But, while we may be away, we've also prepared 'What are we all playing this weekend?' posts to go out over the break. (Last year, I only put up the one for the holidays without realising it meant there was nowhere for you all to share what you were up to with each other.) I hope you all have a wonderful Christmas and find ways to relax in what can also be quite a stressful time of year. Read more
 
 ### 007 First Light sequel announced in conjunction with Amazon MGM
 Source: Game Developer
 Published: 2026-12-18 19:30 UTC
 URL: https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Game Developer [games] https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm
@@ -8758,7 +8843,7 @@ Source: Game Developer
 Published: 2026-12-18 18:42 UTC
 URL: https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Game Developer [games] https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation
@@ -8770,7 +8855,7 @@ Source: Rock Paper Shotgun
 Published: 2026-12-18 17:47 UTC
 URL: https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst
@@ -8782,7 +8867,7 @@ Source: Game Developer
 Published: 2026-12-18 16:45 UTC
 URL: https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Game Developer [games] https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance
@@ -8794,7 +8879,7 @@ Source: Rock Paper Shotgun
 Published: 2026-12-18 16:37 UTC
 URL: https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026
@@ -8806,7 +8891,7 @@ Source: Game Developer
 Published: 2026-12-18 16:03 UTC
 URL: https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Game Developer [games] https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report
@@ -8818,7 +8903,7 @@ Source: Rock Paper Shotgun
 Published: 2026-12-18 15:27 UTC
 URL: https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson
@@ -8830,7 +8915,7 @@ Source: Rock Paper Shotgun
 Published: 2026-12-18 14:00 UTC
 URL: https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom
@@ -8842,31 +8927,19 @@ Source: Rock Paper Shotgun
 Published: 2026-12-18 13:28 UTC
 URL: https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft
 
 Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except that the people behind the PC remaster aren't original creators Matrix Corporation, and don't seem to have been in touch with publishers Sony. The project's screens are riddled with graphical errors such as characters appearing on top of fences and walls, together with weirdly upscaled, smoothed-out portraits; predictably, they've attracted accusations of generative AI use. The developers, meanwhile, are on the warpath in the Steam forums, deleting posts accusing them of running a slopcomp port or asking about their links to Alundra's creators. The whole thing feels like an obvious case of pouncing on an old gem and bolting together an unofficial remaster to cash in on the nostalgia. Read more
 
-### Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given
-Source: Rock Paper Shotgun
-Published: 2026-12-18 12:15 UTC
-URL: https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given
-Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Rock Paper Shotgun [games] https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given
-
-Well, that's bound to have done it. The 'Oh for Pete's sake Paradox'ometer, strained at various points over the years by underdelivering expansions and crappy management-level decision making from the company behind Crusader Kings, might finally be broken. I'm planning to verify the damage in a bit, but first I've got to relay to you the contents of this Vertical Slice report, on the strategy game publishers' internal approach to using generative AI, that seems all but certain to have pushed the poor machine over the edge. Read more
-
 ### Head of Halo Studios Pierre Hintze is departing the company
 Source: Game Developer
 Published: 2026-12-17 19:45 UTC
 URL: https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Game Developer [games] https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company
@@ -8878,7 +8951,7 @@ Source: Game Developer
 Published: 2026-12-17 19:01 UTC
 URL: https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Game Developer [games] https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo
@@ -8891,7 +8964,7 @@ Rand co-founded the company in 1987 and has been its CEO ever since.
 Source: URL-only source / 仅网址源
 URL: https://sfra.org/sfra-review
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8901,7 +8974,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.tor.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8913,7 +8986,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.vogue.com/fashion-shows
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -8923,7 +8996,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.highsnobiety.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8933,7 +9006,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hypebeast.com/
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -8943,7 +9016,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.businessoffashion.com/
 Source meta: trade_publication · specialist · R4 · P4 · culture_probe
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 时尚、美容与奢侈品行业报道及分析; identity: 官方定位为面向时尚与美容产业的媒体与行业信息公司。; reliability: R4：公开编辑独立、商业内容标示与利益冲突规则；这支持专业报道用途，但不是事实无误保证。; professional_value: P4：提供时尚产业、品牌与行业背景，补充秀场与风格资料。; evidence: ['https://www.businessoffashion.com/about-us/', 'https://www.businessoffashion.com/our-journalism/']; limitations: 区分新闻、分析与赞助内容；商业预测需交叉核验。; access: 保留已有 RSS；只取其返回的标题和摘要，不绕过订阅限制。
 Fetch status: fetch_failed
 
@@ -8953,7 +9026,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://nowfashion.com/
 Source meta: specialist_media · primary · R4 · P4 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 秀场照片及品牌、季节、场次元数据; identity: 官方介绍其为秀场摄影档案，主页按品牌、系列、日期展示照片。; reliability: R4：可定位到具体场次的摄影记录适合作为视觉一手参考；场次文字信息仍需与品牌日程核对。; professional_value: P4：补足时尚与风格分类中的成套秀场视觉参考。; evidence: ['https://nowfashion.com/', 'https://nowfashion.com/about-photo-collection', 'https://nowfashion.com/licensing-agreement-terms-of-service']; limitations: 不将官网规模宣传作为质量证据；照片不等于可自由转载素材。; access: 仅保留网址；条款限制内容复制，未确认允许本库采集的 RSS/API。
 Fetch status: link_only
 
@@ -8961,65 +9034,65 @@ Fetch status: link_only
 
 ### By Malene Birger Pre-Fall 2027
 Source: Vogue
-Published: 2026-12-19 03:24 UTC
+Published: 2026-12-19 10:21 UTC
 URL: https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vogue [fashion_style] https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger
 
 ### Elisabetta Franchi Pre-Fall 2027
 Source: Vogue
-Published: 2026-12-19 03:24 UTC
+Published: 2026-12-19 10:21 UTC
 URL: https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vogue [fashion_style] https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi
 
 ### Ermanno Scervino Resort 2027
 Source: Vogue
-Published: 2026-12-19 03:24 UTC
+Published: 2026-12-19 10:21 UTC
 URL: https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vogue [fashion_style] https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino
 
 ### Maria McManus Pre-Fall 2027
 Source: Vogue
-Published: 2026-12-19 03:24 UTC
+Published: 2026-12-19 10:21 UTC
 URL: https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vogue [fashion_style] https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus
 
 ### Ferrari Pre-Fall 2027
 Source: Vogue
-Published: 2026-12-19 03:24 UTC
+Published: 2026-12-19 10:21 UTC
 URL: https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vogue [fashion_style] https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari
 
-### 10 Best Powder Foundations for a Smoothing, Blurred Finish on Mature Skin
+### Kylie Jenner Is Getting a Head Start on Her New Year Haircut
 Source: Vogue
-Published: 2026-12-18 23:17 UTC
-URL: https://www.vogue.com/article/powder-foundation-for-mature-skin
+Published: 2026-12-19 10:00 UTC
+URL: https://www.vogue.com/article/kylie-jenner-is-getting-a-head-start-on-her-new-year-haircut-2026-12-19
 Source meta: culture_magazine · commentary · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Vogue [fashion_style] https://www.vogue.com/article/powder-foundation-for-mature-skin
+Attribution: Vogue [fashion_style] https://www.vogue.com/article/kylie-jenner-is-getting-a-head-start-on-her-new-year-haircut-2026-12-19
 
-Experts say the best powder foundations for mature skin are creamy, finely milled, and hydrating, with a balm-like texture that won’t settle into fine lines.
+In town for boyfriend Timothée Chalamet’s “Saturday Night Live” hosting gig, Kylie Jenner made a quick trip to the hair salon.
 
 ## human societies / 人类社会
 
@@ -9027,7 +9100,7 @@ Experts say the best powder foundations for mature skin are creamy, finely mille
 Source: URL-only source / 仅网址源
 URL: https://contexts.org/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9037,7 +9110,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://theconversation.com/global/topics/society-63
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9047,7 +9120,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.annualreviews.org/magazine
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9057,7 +9130,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://allegralaboratory.net/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9067,7 +9140,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://culanth.org/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9078,7 +9151,7 @@ Source: Somatosphere
 Published: 2026-12-17 13:41 UTC
 URL: https://somatosphere.net/cyborg-dogs-and-bourgeois-cats-notes-on-a-barkitecture-workshop/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Somatosphere [human_societies] https://somatosphere.net/cyborg-dogs-and-bourgeois-cats-notes-on-a-barkitecture-workshop/
@@ -9091,7 +9164,7 @@ Published: 2026-12-15 15:48 UTC
 URL: https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70148?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 15:48 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Anthropologist [human_societies] https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70148?af=R
@@ -9104,7 +9177,7 @@ Published: 2026-12-15 14:58 UTC
 URL: https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70145?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 14:58 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Anthropologist [human_societies] https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70145?af=R
@@ -9117,7 +9190,7 @@ Published: 2026-12-15 14:55 UTC
 URL: https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70147?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 14:55 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Anthropologist [human_societies] https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70147?af=R
@@ -9130,7 +9203,7 @@ Published: 2026-12-14 07:37 UTC
 URL: https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70146?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-13 19:37 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Anthropologist [human_societies] https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70146?af=R
@@ -9142,7 +9215,7 @@ Source: Anthropology News
 Published: 2026-12-12 21:26 UTC
 URL: https://www.anthropology-news.org/articles/defending-area-studies/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology News [human_societies] https://www.anthropology-news.org/articles/defending-area-studies/
@@ -9154,7 +9227,7 @@ Source: Anthropology News
 Published: 2026-12-12 21:14 UTC
 URL: https://www.anthropology-news.org/articles/andrew-j-strathern/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology News [human_societies] https://www.anthropology-news.org/articles/andrew-j-strathern/
@@ -9166,7 +9239,7 @@ Source: Somatosphere
 Published: 2026-12-11 14:45 UTC
 URL: https://somatosphere.net/running-alongside-ryusuke-hamaguchis-all-of-a-sudden/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Somatosphere [human_societies] https://somatosphere.net/running-alongside-ryusuke-hamaguchis-all-of-a-sudden/
@@ -9179,7 +9252,7 @@ Published: 2026-12-10 19:55 UTC
 URL: https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70143?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 19:55 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Anthropologist [human_societies] https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70143?af=R
@@ -9192,7 +9265,7 @@ Published: 2026-12-10 18:41 UTC
 URL: https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70130?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 18:41 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology Today [human_societies] https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70130?af=R
@@ -9205,7 +9278,7 @@ Published: 2026-12-10 18:41 UTC
 URL: https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70131?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 18:41 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology Today [human_societies] https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70131?af=R
@@ -9218,7 +9291,7 @@ Published: 2026-12-10 18:41 UTC
 URL: https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70127?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 18:41 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology Today [human_societies] https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70127?af=R
@@ -9231,7 +9304,7 @@ Published: 2026-12-10 18:41 UTC
 URL: https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70128?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 18:41 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology Today [human_societies] https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70128?af=R
@@ -9244,7 +9317,7 @@ Published: 2026-12-10 18:41 UTC
 URL: https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70133?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 18:41 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology Today [human_societies] https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70133?af=R
@@ -9257,7 +9330,7 @@ Published: 2026-12-10 18:41 UTC
 URL: https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70094?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-10 18:41 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology Today [human_societies] https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-8322.70094?af=R
@@ -9269,7 +9342,7 @@ Source: Anthropology News
 Published: 2026-12-08 23:49 UTC
 URL: https://www.anthropology-news.org/articles/portrait-of-the-linguistic-anthropologist-as-a-co-traveler-translating-keith-basso-on-the-tibetan-plateau/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology News [human_societies] https://www.anthropology-news.org/articles/portrait-of-the-linguistic-anthropologist-as-a-co-traveler-translating-keith-basso-on-the-tibetan-plateau/
@@ -9281,7 +9354,7 @@ Source: Anthropology News
 Published: 2026-12-08 20:20 UTC
 URL: https://www.anthropology-news.org/articles/aa-wrapped-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology News [human_societies] https://www.anthropology-news.org/articles/aa-wrapped-2026/
@@ -9294,7 +9367,7 @@ Published: 2026-12-08 19:46 UTC
 URL: https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70144?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-08 19:46 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Anthropologist [human_societies] https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.70144?af=R
@@ -9306,7 +9379,7 @@ Source: Anthropology News
 Published: 2026-12-08 18:45 UTC
 URL: https://www.anthropology-news.org/articles/an-wrapped-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology News [human_societies] https://www.anthropology-news.org/articles/an-wrapped-2026/
@@ -9318,7 +9391,7 @@ Source: Anthropology News
 Published: 2026-12-08 15:37 UTC
 URL: https://www.anthropology-news.org/articles/dr-linda-a-bennett/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Anthropology News [human_societies] https://www.anthropology-news.org/articles/dr-linda-a-bennett/
@@ -9330,7 +9403,7 @@ Source: Somatosphere
 Published: 2026-11-23 12:32 UTC
 URL: https://somatosphere.net/in-the-journals-november-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Somatosphere [human_societies] https://somatosphere.net/in-the-journals-november-2026/
@@ -9342,7 +9415,7 @@ Source: Somatosphere
 Published: 2026-11-02 10:49 UTC
 URL: https://somatosphere.net/when-causality-swirls-toxic-uncertainty-in-industrial-aliaga/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Somatosphere [human_societies] https://somatosphere.net/when-causality-swirls-toxic-uncertainty-in-industrial-aliaga/
@@ -9354,7 +9427,7 @@ Source: Somatosphere
 Published: 2026-10-26 10:09 UTC
 URL: https://somatosphere.net/in-the-journals-october-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Somatosphere [human_societies] https://somatosphere.net/in-the-journals-october-2026/
@@ -9366,7 +9439,7 @@ Source: Somatosphere
 Published: 2026-10-20 09:05 UTC
 URL: https://somatosphere.net/the-frontline-middlemen-how-pharmaceutical-technicians-navigate-fake-biomedicine-anxieties-in-morogoro-tanzania/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Somatosphere [human_societies] https://somatosphere.net/the-frontline-middlemen-how-pharmaceutical-technicians-navigate-fake-biomedicine-anxieties-in-morogoro-tanzania/
@@ -9378,7 +9451,7 @@ Source: SAPIENS
 Published: 2025-12-16 21:01 UTC
 URL: https://www.sapiens.org/culture/best-of-sapiens-2025/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SAPIENS [human_societies] https://www.sapiens.org/culture/best-of-sapiens-2025/
@@ -9390,7 +9463,7 @@ Source: SAPIENS
 Published: 2025-12-16 11:00 UTC
 URL: https://www.sapiens.org/archaeology/dogs-humans-graves-archaeology-coburial/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SAPIENS [human_societies] https://www.sapiens.org/archaeology/dogs-humans-graves-archaeology-coburial/
@@ -9402,7 +9475,7 @@ Source: SAPIENS
 Published: 2025-12-15 11:00 UTC
 URL: https://www.sapiens.org/culture/listening-against-the-threshold-of-pain-poem-uzma-falak/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SAPIENS [human_societies] https://www.sapiens.org/culture/listening-against-the-threshold-of-pain-poem-uzma-falak/
@@ -9414,7 +9487,7 @@ Source: SAPIENS
 Published: 2025-12-11 11:00 UTC
 URL: https://www.sapiens.org/archaeology/ancient-female-leader-tibet-tomb-gurugyam-cemetery/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SAPIENS [human_societies] https://www.sapiens.org/archaeology/ancient-female-leader-tibet-tomb-gurugyam-cemetery/
@@ -9426,7 +9499,7 @@ Source: SAPIENS
 Published: 2025-12-09 11:00 UTC
 URL: https://www.sapiens.org/culture/trans-women-malaysia-conversion-therapy-islam/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SAPIENS [human_societies] https://www.sapiens.org/culture/trans-women-malaysia-conversion-therapy-islam/
@@ -9438,7 +9511,7 @@ Source: SAPIENS
 Published: 2025-12-02 11:00 UTC
 URL: https://www.sapiens.org/culture/japan-reproduction-death-anti-natalism-movement/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SAPIENS [human_societies] https://www.sapiens.org/culture/japan-reproduction-death-anti-natalism-movement/
@@ -9450,7 +9523,7 @@ Source: The Society Pages
 Published: 2025-04-01 12:35 UTC
 URL: https://thesocietypages.org/blog/2025/04/01/the-american-journal-of-unfinished-sociology/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Society Pages [human_societies] https://thesocietypages.org/blog/2025/04/01/the-american-journal-of-unfinished-sociology/
@@ -9462,7 +9535,7 @@ Source: The Society Pages
 Published: 2025-03-31 12:54 UTC
 URL: https://thesocietypages.org/blog/2025/03/31/the-american-journal-of-unfinished-sociology-2/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Society Pages [human_societies] https://thesocietypages.org/blog/2025/03/31/the-american-journal-of-unfinished-sociology-2/
@@ -9472,7 +9545,7 @@ Source: The Society Pages
 Published: 2020-11-12 21:37 UTC
 URL: https://thesocietypages.org/blog/2020/11/12/social-inequities-in-healthcare/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Society Pages [human_societies] https://thesocietypages.org/blog/2020/11/12/social-inequities-in-healthcare/
@@ -9484,7 +9557,7 @@ Source: The Society Pages
 Published: 2020-04-08 18:30 UTC
 URL: https://thesocietypages.org/blog/2020/04/08/what-are-covid-19-models-modeling/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Society Pages [human_societies] https://thesocietypages.org/blog/2020/04/08/what-are-covid-19-models-modeling/
@@ -9496,7 +9569,7 @@ Source: Nature Human Behaviour
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41562-026-02658-3
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Human Behaviour [human_societies] https://www.nature.com/articles/s41562-026-02658-3
@@ -9508,7 +9581,7 @@ Source: Nature Human Behaviour
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41562-026-02634-x
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Human Behaviour [human_societies] https://www.nature.com/articles/s41562-026-02634-x
@@ -9520,7 +9593,7 @@ Source: Nature Human Behaviour
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41562-026-02642-x
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Human Behaviour [human_societies] https://www.nature.com/articles/s41562-026-02642-x
@@ -9532,7 +9605,7 @@ Source: Nature Human Behaviour
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41562-026-02633-y
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Human Behaviour [human_societies] https://www.nature.com/articles/s41562-026-02633-y
@@ -9544,7 +9617,7 @@ Source: Nature Human Behaviour
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41562-026-02644-9
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Human Behaviour [human_societies] https://www.nature.com/articles/s41562-026-02644-9
@@ -9556,7 +9629,7 @@ Source: Nature Human Behaviour
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41562-026-02647-6
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Human Behaviour [human_societies] https://www.nature.com/articles/s41562-026-02647-6
@@ -9569,7 +9642,7 @@ Nature Human Behaviour, Published online: 26 November 2026; doi:10.1038/s41562-0
 Source: URL-only source / 仅网址源
 URL: https://www.bps.org.uk/news-and-policy
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -9579,7 +9652,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.mindandlife.org/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9589,7 +9662,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.apa.org/news
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -9599,7 +9672,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bps.org.uk/research-digest
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -9610,7 +9683,7 @@ Source: Psyche
 Published: 2026-12-18 11:01 UTC
 URL: https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psyche [mind] https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask
@@ -9622,7 +9695,7 @@ Source: Psyche
 Published: 2026-12-18 11:00 UTC
 URL: https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psyche [mind] https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap
@@ -9634,7 +9707,7 @@ Source: Psyche
 Published: 2026-12-17 11:00 UTC
 URL: https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psyche [mind] https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up
@@ -9646,7 +9719,7 @@ Source: Psyche
 Published: 2026-12-16 11:00 UTC
 URL: https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psyche [mind] https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger
@@ -9658,7 +9731,7 @@ Source: Psyche
 Published: 2026-12-16 11:00 UTC
 URL: https://psyche.co/guides/how-to-become-dirtbag-rich
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psyche [mind] https://psyche.co/guides/how-to-become-dirtbag-rich
@@ -9671,7 +9744,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://journals.sagepub.com/doi/abs/10.1177/09567976261460451?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-16 06:07 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psychological Science [mind] https://journals.sagepub.com/doi/abs/10.1177/09567976261460451?af=R
@@ -9683,7 +9756,7 @@ Source: Psyche
 Published: 2026-12-15 11:01 UTC
 URL: https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psyche [mind] https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love
@@ -9696,7 +9769,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://journals.sagepub.com/doi/abs/10.1177/09567976261498041?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-09 04:22 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psychological Science [mind] https://journals.sagepub.com/doi/abs/10.1177/09567976261498041?af=R
@@ -9709,7 +9782,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://journals.sagepub.com/doi/abs/10.1177/09567976261505374?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-11-24 06:40 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psychological Science [mind] https://journals.sagepub.com/doi/abs/10.1177/09567976261505374?af=R
@@ -9722,7 +9795,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://journals.sagepub.com/doi/abs/10.1177/09567976261498023?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-11-24 06:11 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psychological Science [mind] https://journals.sagepub.com/doi/abs/10.1177/09567976261498023?af=R
@@ -9735,7 +9808,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://journals.sagepub.com/doi/abs/10.1177/09567976261496284?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-11-24 05:53 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psychological Science [mind] https://journals.sagepub.com/doi/abs/10.1177/09567976261496284?af=R
@@ -9748,7 +9821,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://journals.sagepub.com/doi/abs/10.1177/09567976261495567?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-11-20 05:08 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Psychological Science [mind] https://journals.sagepub.com/doi/abs/10.1177/09567976261495567?af=R
@@ -9761,7 +9834,7 @@ Psychological Science, Volume 37, Issue 12, Page 860-870, December 2026. Human c
 Source: URL-only source / 仅网址源
 URL: https://sciencex.com/news/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9771,7 +9844,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://sciurls.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9781,7 +9854,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://theconversation.com/global/topics/science-59
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9791,7 +9864,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://undark.org/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -9801,7 +9874,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.mit.edu/topic/science-technology
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -9811,7 +9884,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.the-scientist.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -9821,30 +9894,66 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://phys.org/biology-news/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### Are some trees immortal?
+Source: Live Science
+Published: 2026-12-19 10:00 UTC
+URL: https://www.livescience.com/planet-earth/plants/are-some-trees-immortal
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Live Science [general_science_news] https://www.livescience.com/planet-earth/plants/are-some-trees-immortal
+
+Ancient trees can grow for hundreds or thousands of years. But could some actually be immortal?
+
+### Honeybee semen contains a secret weapon against a deadly parasite
+Source: ScienceDaily
+Published: 2026-12-19 04:11 UTC
+URL: https://www.sciencedaily.com/releases/2026/12/261217005639.htm
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261217005639.htm
+
+Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.
 
 ### Most small near-Earth asteroids are spinning wildly fast
 Source: Phys.org
 Published: 2026-12-19 03:00 UTC
 URL: https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org [general_science_news] https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
 
 Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They're often depicted that way in videos, and for the bigger examples in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority of small asteroids near Earth are rotating extremely quickly.
 
+### How powerful forces near Japan helped rip Baja California away from Mexico
+Source: ScienceDaily
+Published: 2026-12-19 02:35 UTC
+URL: https://www.sciencedaily.com/releases/2026/12/261214215233.htm
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261214215233.htm
+
+Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.
+
 ### IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities
 Source: Phys.org
 Published: 2026-12-19 02:00 UTC
 URL: https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org [general_science_news] https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html
@@ -9856,7 +9965,7 @@ Source: Phys.org
 Published: 2026-12-19 01:20 UTC
 URL: https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org [general_science_news] https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html
@@ -9868,7 +9977,7 @@ Source: Phys.org
 Published: 2026-12-19 00:20 UTC
 URL: https://phys.org/news/2026-12-east-asia-heavy-rainfall.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org [general_science_news] https://phys.org/news/2026-12-east-asia-heavy-rainfall.html
@@ -9880,7 +9989,7 @@ Source: Phys.org
 Published: 2026-12-18 23:20 UTC
 URL: https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org [general_science_news] https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html
@@ -9892,7 +10001,7 @@ Source: Phys.org
 Published: 2026-12-18 23:00 UTC
 URL: https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org [general_science_news] https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html
@@ -9904,7 +10013,7 @@ Source: Neuroscience News
 Published: 2026-12-18 22:42 UTC
 URL: https://neurosciencenews.com/orb2-memory-aging-genetics-32507/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Neuroscience News [general_science_news] https://neurosciencenews.com/orb2-memory-aging-genetics-32507/
@@ -9916,7 +10025,7 @@ Source: Nautilus
 Published: 2026-12-18 22:30 UTC
 URL: https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nautilus [general_science_news] https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/
@@ -9928,7 +10037,7 @@ Source: Neuroscience News
 Published: 2026-12-18 22:14 UTC
 URL: https://neurosciencenews.com/virtual-body-motor-control-neurotech-32506/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Neuroscience News [general_science_news] https://neurosciencenews.com/virtual-body-motor-control-neurotech-32506/
@@ -9940,7 +10049,7 @@ Source: Nautilus
 Published: 2026-12-18 21:30 UTC
 URL: https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nautilus [general_science_news] https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743/
@@ -9952,7 +10061,7 @@ Source: Neuroscience News
 Published: 2026-12-18 21:07 UTC
 URL: https://neurosciencenews.com/brain-synch-musician-audience-32505/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Neuroscience News [general_science_news] https://neurosciencenews.com/brain-synch-musician-audience-32505/
@@ -9964,7 +10073,7 @@ Source: Neuroscience News
 Published: 2026-12-18 20:48 UTC
 URL: https://neurosciencenews.com/working-memory-digital-twin-brain-32504/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Neuroscience News [general_science_news] https://neurosciencenews.com/working-memory-digital-twin-brain-32504/
@@ -9976,7 +10085,7 @@ Source: Nautilus
 Published: 2026-12-18 19:00 UTC
 URL: https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nautilus [general_science_news] https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734/
@@ -9988,7 +10097,7 @@ Source: Live Science
 Published: 2026-12-18 19:00 UTC
 URL: https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Live Science [general_science_news] https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing
@@ -10000,7 +10109,7 @@ Source: Live Science
 Published: 2026-12-18 18:22 UTC
 URL: https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Live Science [general_science_news] https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app
@@ -10012,7 +10121,7 @@ Source: Neuroscience News
 Published: 2026-12-18 17:53 UTC
 URL: https://neurosciencenews.com/chemigenetics-sensor-glutamate-neurotransmission-32503/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Neuroscience News [general_science_news] https://neurosciencenews.com/chemigenetics-sensor-glutamate-neurotransmission-32503/
@@ -10024,7 +10133,7 @@ Source: Neuroscience News
 Published: 2026-12-18 17:34 UTC
 URL: https://neurosciencenews.com/dog-genetics-personality-psychology-32502/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Neuroscience News [general_science_news] https://neurosciencenews.com/dog-genetics-personality-psychology-32502/
@@ -10036,7 +10145,7 @@ Source: Science News
 Published: 2026-12-18 17:15 UTC
 URL: https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science News [general_science_news] https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv
@@ -10048,7 +10157,7 @@ Source: Live Science
 Published: 2026-12-18 17:07 UTC
 URL: https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Live Science [general_science_news] https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced
@@ -10060,7 +10169,7 @@ Source: Nautilus
 Published: 2026-12-18 17:00 UTC
 URL: https://nautil.us/costa-rica-is-buzzing-with-79-new-fly-species-1287726/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nautilus [general_science_news] https://nautil.us/costa-rica-is-buzzing-with-79-new-fly-species-1287726/
@@ -10072,7 +10181,7 @@ Source: Science News
 Published: 2026-12-18 16:00 UTC
 URL: https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science News [general_science_news] https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science
@@ -10084,7 +10193,7 @@ Source: Nautilus
 Published: 2026-12-18 15:00 UTC
 URL: https://nautil.us/whats-the-importance-of-panda-pee-1287731/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nautilus [general_science_news] https://nautil.us/whats-the-importance-of-panda-pee-1287731/
@@ -10096,7 +10205,7 @@ Source: Quanta Magazine
 Published: 2026-12-18 14:37 UTC
 URL: https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Quanta Magazine [general_science_news] https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
@@ -10108,7 +10217,7 @@ Source: Science News
 Published: 2026-12-18 14:00 UTC
 URL: https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science News [general_science_news] https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine
@@ -10120,7 +10229,7 @@ Source: ScienceDaily
 Published: 2026-12-18 13:09 UTC
 URL: https://www.sciencedaily.com/releases/2026/12/261216074037.htm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261216074037.htm
@@ -10132,7 +10241,7 @@ Source: Nautilus
 Published: 2026-12-18 13:00 UTC
 URL: https://nautil.us/why-baseball-umpires-blow-calls-1287721/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nautilus [general_science_news] https://nautil.us/why-baseball-umpires-blow-calls-1287721/
@@ -10144,7 +10253,7 @@ Source: ScienceDaily
 Published: 2026-12-18 12:53 UTC
 URL: https://www.sciencedaily.com/releases/2026/12/261215225746.htm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261215225746.htm
@@ -10156,7 +10265,7 @@ Source: ScienceDaily
 Published: 2026-12-18 12:40 UTC
 URL: https://www.sciencedaily.com/releases/2026/12/261215010450.htm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261215010450.htm
@@ -10168,43 +10277,19 @@ Source: ScienceDaily
 Published: 2026-12-18 12:08 UTC
 URL: https://www.sciencedaily.com/releases/2026/12/261213004709.htm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261213004709.htm
 
 Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes, and overgrazing. A giant fennel found in modern-day Turkey bears a remarkable resemblance to the lost plant. Could one of antiquity’s most valuable commodities have survived unnoticed for nearly 2,000 years?
 
-### Engineers create revolutionary new sound technology that could transform music
-Source: ScienceDaily
-Published: 2026-12-18 11:53 UTC
-URL: https://www.sciencedaily.com/releases/2026/12/261217005658.htm
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261217005658.htm
-
-Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.
-
-### How prehistoric poop may have changed life on Earth forever
-Source: ScienceDaily
-Published: 2026-12-18 11:32 UTC
-URL: https://www.sciencedaily.com/releases/2026/12/261214013835.htm
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: ScienceDaily [general_science_news] https://www.sciencedaily.com/releases/2026/12/261214013835.htm
-
-One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.
-
 ### Watch out, this bird can spit acid up to 10 feet!
 Source: Live Science
 Published: 2026-12-18 11:00 UTC
 URL: https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Live Science [general_science_news] https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet
@@ -10216,31 +10301,19 @@ Source: Live Science
 Published: 2026-12-17 21:11 UTC
 URL: https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Live Science [general_science_news] https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced
 
 Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.
 
-### 7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany
-Source: Live Science
-Published: 2026-12-17 20:40 UTC
-URL: https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Live Science [general_science_news] https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany
-
-A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.
-
 ### Excitement and career anxiety were mixed at a major AI conference
 Source: Science News
 Published: 2026-12-17 16:00 UTC
 URL: https://www.sciencenews.org/article/ai-conference-report-neurips-anxious
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science News [general_science_news] https://www.sciencenews.org/article/ai-conference-report-neurips-anxious
@@ -10252,7 +10325,7 @@ Source: Science News
 Published: 2026-12-17 14:00 UTC
 URL: https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science News [general_science_news] https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space
@@ -10264,7 +10337,7 @@ Source: Science News
 Published: 2026-12-16 16:00 UTC
 URL: https://www.sciencenews.org/article/superconductor-zero-degrees-celsius
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science News [general_science_news] https://www.sciencenews.org/article/superconductor-zero-degrees-celsius
@@ -10276,7 +10349,7 @@ Source: Quanta Magazine
 Published: 2026-12-16 14:55 UTC
 URL: https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Quanta Magazine [general_science_news] https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/
@@ -10288,7 +10361,7 @@ Source: Quanta Magazine
 Published: 2026-12-14 14:50 UTC
 URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Quanta Magazine [general_science_news] https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
@@ -10300,7 +10373,7 @@ Source: Quanta Magazine
 Published: 2026-12-11 16:15 UTC
 URL: https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Quanta Magazine [general_science_news] https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
@@ -10312,7 +10385,7 @@ Source: Quanta Magazine
 Published: 2026-12-09 17:05 UTC
 URL: https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Quanta Magazine [general_science_news] https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
@@ -10325,7 +10398,7 @@ A pair of dramatic breakthroughs have revived a dormant area of mathematical phy
 Source: URL-only source / 仅网址源
 URL: https://aeon.co/science
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10335,7 +10408,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.newscientist.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10345,7 +10418,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.scientificamerican.com
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -10356,7 +10429,7 @@ Source: Discover Magazine
 Published: 2026-12-18 23:45 UTC
 URL: https://www.discovermagazine.com/this-horseshoe-crab-was-both-male-and-female-and-it-likely-fertilized-its-own-eggs-50154
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Discover Magazine [popular_science] https://www.discovermagazine.com/this-horseshoe-crab-was-both-male-and-female-and-it-likely-fertilized-its-own-eggs-50154
@@ -10368,7 +10441,7 @@ Source: Discover Magazine
 Published: 2026-12-18 23:30 UTC
 URL: https://www.discovermagazine.com/too-little-fruit-and-too-much-salt-may-be-leading-risks-in-poor-diets-linked-to-7-3-million-deaths-50152
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Discover Magazine [popular_science] https://www.discovermagazine.com/too-little-fruit-and-too-much-salt-may-be-leading-risks-in-poor-diets-linked-to-7-3-million-deaths-50152
@@ -10380,7 +10453,7 @@ Source: Popular Science
 Published: 2026-12-18 23:20 UTC
 URL: https://www.popsci.com/gear/how-to-spend-unused-fsa-funds-before-they-expire/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Science [popular_science] https://www.popsci.com/gear/how-to-spend-unused-fsa-funds-before-they-expire/
@@ -10392,7 +10465,7 @@ Source: Discover Magazine
 Published: 2026-12-18 23:15 UTC
 URL: https://www.discovermagazine.com/periods-likely-don-t-sync-up-busting-one-of-menstruation-s-most-believed-myths-50159
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Discover Magazine [popular_science] https://www.discovermagazine.com/periods-likely-don-t-sync-up-busting-one-of-menstruation-s-most-believed-myths-50159
@@ -10404,7 +10477,7 @@ Source: Discover Magazine
 Published: 2026-12-18 23:00 UTC
 URL: https://www.discovermagazine.com/57-000-year-old-neanderthal-bone-cutmarks-may-show-care-for-the-dead-rather-than-cannibalism-50151
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Discover Magazine [popular_science] https://www.discovermagazine.com/57-000-year-old-neanderthal-bone-cutmarks-may-show-care-for-the-dead-rather-than-cannibalism-50151
@@ -10416,7 +10489,7 @@ Source: Discover Magazine
 Published: 2026-12-18 21:15 UTC
 URL: https://www.discovermagazine.com/ancient-galaxy-collision-may-have-sparked-massive-star-formation-in-the-early-milky-way-50155
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Discover Magazine [popular_science] https://www.discovermagazine.com/ancient-galaxy-collision-may-have-sparked-massive-star-formation-in-the-early-milky-way-50155
@@ -10428,7 +10501,7 @@ Source: Discover Magazine
 Published: 2026-12-18 20:54 UTC
 URL: https://www.discovermagazine.com/rare-social-spiders-have-surprisingly-fewer-genetic-mutations-challenging-a-leading-theory-of-evolution-50153
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Discover Magazine [popular_science] https://www.discovermagazine.com/rare-social-spiders-have-surprisingly-fewer-genetic-mutations-challenging-a-leading-theory-of-evolution-50153
@@ -10440,7 +10513,7 @@ Source: Popular Science
 Published: 2026-12-18 20:00 UTC
 URL: https://www.popsci.com/environment/army-ants-perform-first-aid/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Science [popular_science] https://www.popsci.com/environment/army-ants-perform-first-aid/
@@ -10452,7 +10525,7 @@ Source: Popular Science
 Published: 2026-12-18 19:00 UTC
 URL: https://www.popsci.com/science/mathematician-solves-lego-problem/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Science [popular_science] https://www.popsci.com/science/mathematician-solves-lego-problem/
@@ -10464,7 +10537,7 @@ Source: Popular Science
 Published: 2026-12-18 18:04 UTC
 URL: https://www.popsci.com/technology/drone-delivery-air-traffic-control-safety/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Science [popular_science] https://www.popsci.com/technology/drone-delivery-air-traffic-control-safety/
@@ -10476,7 +10549,7 @@ Source: Popular Science
 Published: 2026-12-18 17:51 UTC
 URL: https://www.popsci.com/gear/rei-winter-sale-sock-deals-merino-wool/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Science [popular_science] https://www.popsci.com/gear/rei-winter-sale-sock-deals-merino-wool/
@@ -10488,7 +10561,7 @@ Source: Popular Science
 Published: 2026-12-18 17:35 UTC
 URL: https://www.popsci.com/gear/best-last-minute-digital-gifts/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Science [popular_science] https://www.popsci.com/gear/best-last-minute-digital-gifts/
@@ -10501,7 +10574,7 @@ We've got dozens of options. Some gifts reach an inbox within minutes, while oth
 Source: URL-only source / 仅网址源
 URL: https://osf.io/preprints/socarxiv
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10511,7 +10584,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://osf.io/preprints/psyarxiv
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10521,7 +10594,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://journals.plos.org/plosbiology/
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10531,7 +10604,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://elifesciences.org/
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10541,7 +10614,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.semanticscholar.org/
 Source meta: reference_tool · aggregator · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10551,7 +10624,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://pubmed.ncbi.nlm.nih.gov/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10561,7 +10634,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.medrxiv.org/
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -10571,7 +10644,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.biorxiv.org/collection/zoology
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10581,7 +10654,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.biorxiv.org/collection/evolutionary-biology
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10591,7 +10664,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.biorxiv.org/collection/ecology
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -10601,7 +10674,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.biorxiv.org/
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -10611,9 +10684,19 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://arxiv.org/list/q-bio.PE/recent
 Source meta: preprint · primary · R4 · P5 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
+
+Source homepage / 来源主页
+
+### arXiv
+Source: URL-only source / 仅网址源
+URL: https://arxiv.org/
+Source meta: preprint · primary · R4 · P5 · signal
+Observed: 2026-12-19 10:26 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: empty_feed
 
 Source homepage / 来源主页
 
@@ -10621,7 +10704,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.nature.com/ncomms/
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10631,7 +10714,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.science.org/journal/sciadv
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10641,7 +10724,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cell.com/neuron
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10651,7 +10734,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.nature.com/neuro/
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10661,7 +10744,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.nature.com/nm/
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10671,7 +10754,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://link.springer.com/journal/13130
 Source meta: journal · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -10683,7 +10766,7 @@ Published: 2026-12-18 14:00 UTC
 URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364797
 Source meta: journal · primary · R4 · P4 · signal
 Updated: 2026-12-18 14:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PLOS ONE Biology [academic_research] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364797
@@ -10696,7 +10779,7 @@ Published: 2026-12-18 14:00 UTC
 URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364758
 Source meta: journal · primary · R4 · P4 · signal
 Updated: 2026-12-18 14:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PLOS ONE Biology [academic_research] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364758
@@ -10709,7 +10792,7 @@ Published: 2026-12-18 14:00 UTC
 URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364748
 Source meta: journal · primary · R4 · P4 · signal
 Updated: 2026-12-18 14:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PLOS ONE Biology [academic_research] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364748
@@ -10722,7 +10805,7 @@ Published: 2026-12-18 14:00 UTC
 URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364745
 Source meta: journal · primary · R4 · P4 · signal
 Updated: 2026-12-18 14:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PLOS ONE Biology [academic_research] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364745
@@ -10735,7 +10818,7 @@ Published: 2026-12-18 14:00 UTC
 URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364736
 Source meta: journal · primary · R4 · P4 · signal
 Updated: 2026-12-18 14:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PLOS ONE Biology [academic_research] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364736
@@ -10748,7 +10831,7 @@ Published: 2026-12-18 14:00 UTC
 URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364728
 Source meta: journal · primary · R4 · P4 · signal
 Updated: 2026-12-18 14:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PLOS ONE Biology [academic_research] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364728
@@ -10761,7 +10844,7 @@ Published: Publication date unknown / 发布日期未知
 URL: http://link.aps.org/doi/10.1103/s5z8-5v7x
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-18 10:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Physical Review Letters [academic_research] http://link.aps.org/doi/10.1103/s5z8-5v7x
@@ -10774,7 +10857,7 @@ Published: Publication date unknown / 发布日期未知
 URL: http://link.aps.org/doi/10.1103/cwjg-wvd6
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-18 10:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Physical Review Letters [academic_research] http://link.aps.org/doi/10.1103/cwjg-wvd6
@@ -10787,7 +10870,7 @@ Published: Publication date unknown / 发布日期未知
 URL: http://link.aps.org/doi/10.1103/lhpb-v7q7
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-18 10:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Physical Review Letters [academic_research] http://link.aps.org/doi/10.1103/lhpb-v7q7
@@ -10800,7 +10883,7 @@ Published: Publication date unknown / 发布日期未知
 URL: http://link.aps.org/doi/10.1103/l26q-678g
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-18 10:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Physical Review Letters [academic_research] http://link.aps.org/doi/10.1103/l26q-678g
@@ -10813,7 +10896,7 @@ Published: Publication date unknown / 发布日期未知
 URL: http://link.aps.org/doi/10.1103/rffp-b82t
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-18 10:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Physical Review Letters [academic_research] http://link.aps.org/doi/10.1103/rffp-b82t
@@ -10826,7 +10909,7 @@ Published: Publication date unknown / 发布日期未知
 URL: http://link.aps.org/doi/10.1103/dnh8-s7zk
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-18 10:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Physical Review Letters [academic_research] http://link.aps.org/doi/10.1103/dnh8-s7zk
@@ -10839,84 +10922,12 @@ Published: 2026-12-18 05:00 UTC
 URL: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70452?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-17 17:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Methods in Ecology and Evolution [academic_research] https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70452?af=R
 
 Methods in Ecology and Evolution, Volume 18, Issue 1, January 2027.
-
-### On the near-wake structure and instability of flow past a wall-mounted hemisphere
-Source: arXiv
-Published: 2026-12-18 05:00 UTC
-URL: https://arxiv.org/abs/2612.27235
-Source meta: preprint · primary · R4 · P5 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: arXiv [academic_research] https://arxiv.org/abs/2612.27235
-
-arXiv:2612.27235v1 Announce Type: new Abstract: Flow past a hemisphere mounted in a Blasius boundary layer is studied at $\ReR=650$ and $1370$ by direct numerical simulation. As $\ReR$ increases, the mean recirculation region lengthens, the downstream central upwash doubles, and the regular, symmetric train of primary hairpins becomes more closely spaced, flanked by secondary side hairpins and modulated quasi-periodically at $\StR\approx0.04$. Global stability analysis of the steady base flow yields one weakly unstable varicose mode at $\ReR=650$, replaced at $\ReR=1370$ by a broad band of unstable varicose modes spanning the shedding frequencies, alongside weaker, predominantly antisymmetric modes. In the saturated wake, time-domain spectral proper orthogonal decomposition separates harmonic shedding at $\ReR=650$ from the broadened shedding band and elongated low-frequency structures at $\ReR=1370$, while triadic dynamics shows that shedding draws energy from the mean shear and its second harmonic is fed by two routes.
-
-### Interfacial detachment of adherent cancer cell layers by elongated bubbles in confined channels
-Source: arXiv
-Published: 2026-12-18 05:00 UTC
-URL: https://arxiv.org/abs/2612.27244
-Source meta: preprint · primary · R4 · P5 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: arXiv [academic_research] https://arxiv.org/abs/2612.27244
-
-arXiv:2612.27244v1 Announce Type: new Abstract: Hypothesis: Repeated passage of elongated bubbles over a mechanically coupled cell layer may produce a nonlinear detachment response as the spatial distribution of attached and detached regions evolves. Local detachment efficiency and the length of the main detached region may be described using a common index of bubble conditions and passage number but distinct response laws. Experiments: Initially confluent A549 cell layers in square channels were subjected to repeated bubble passages. High-speed imaging and before-after image analysis characterized sheet detachment and rear-interface shape. Local and wide-field measurements quantified responses across bubble-speed, bubble-length, and channel-size series. Findings: Cell layers detached as multicellular sheets and were trapped and transported near the rear interface. Reference-state comparisons and within-bubble spatial correlations showed an association between rear-interface contour changes and detachment.
-
-### A Reflection-Aware Cram\'er-Rao Bound for Phase-Shifted Sinusoidal Structured Light
-Source: arXiv
-Published: 2026-12-18 05:00 UTC
-URL: https://arxiv.org/abs/2612.27246
-Source meta: preprint · primary · R4 · P5 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: arXiv [academic_research] https://arxiv.org/abs/2612.27246
-
-arXiv:2612.27246v1 Announce Type: new Abstract: Phase-shifted sinusoidal structured light is widely used for three-dimensional shape measurement, but phase estimation accuracy is limited by camera noise, digital quantization, sensor saturation, and surface reflections. We develop a theoretical framework based on Fisher information and the Cram\'er-Rao bound to analyze these effects under Poisson-Gaussian noise and the dichromatic reflection model. The analysis distinguishes body reflection, which carries the projected fringe modulation under the assumed imaging model, from fringe-free interface reflection, which contributes only background brightness. We show that quantization imposes a finite phase-error floor and that fringe-free interface reflection does not increase this floor unless saturation occurs. Simulations under the assumed observation model agree with the predicted quantization-limited error to within one percent. These results characterize key limits on phase estimation and provide guidance for structured-light system design.
-
-### High-Resolution Mapping of Connectivity Coldspots Reveals Barriers to Global Early Warning Systems
-Source: arXiv
-Published: 2026-12-18 05:00 UTC
-URL: https://arxiv.org/abs/2612.27254
-Source meta: preprint · primary · R4 · P5 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: arXiv [academic_research] https://arxiv.org/abs/2612.27254
-
-arXiv:2612.27254v1 Announce Type: new Abstract: Early warning systems can save lives and reduce disaster damage, but their reach is often restricted by a lack of network coverage, particularly for the most vulnerable. Existing coverage assessments rely on national statistics that cannot convey critical subnational variations, making targeted infrastructure investment difficult. We develop the first high-resolution (100m) maps of connectivity coldspots --- areas with people living beyond the reach of all fixed broadband and cellular (2G/3G/4G/5G) network coverage --- for 50 economies prioritized by the UN's Early Warnings for All initiative. At four times the resolution of existing gridded population datasets, our approach combines AI-based population estimation from satellite imagery with spatially explicit fixed and mobile coverage data to identify populations that cannot connect to digital networks regardless of device ownership or subscription. Across these 50 economies, we find at least 12.
-
-### Solution Schemes for Coupled Reactive Transport and Phase-Field Fracture in Geomaterials
-Source: arXiv
-Published: 2026-12-18 05:00 UTC
-URL: https://arxiv.org/abs/2612.27263
-Source meta: preprint · primary · R4 · P5 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: arXiv [academic_research] https://arxiv.org/abs/2612.27263
-
-arXiv:2612.27263v1 Announce Type: new Abstract: Injected fluids can dissolve, weaken, and fracture reactive rock, potentially compromising the integrity of CO$_2$ storage, geothermal reservoirs, and waste repositories. Modeling this process requires strongly coupled mechanical, hydraulic, chemical, and phase-field equations, and the solution scheme controls accuracy, cost, and convergence. This study investigates seven solution schemes for chemo-hydro-mechanical phase-field fracture, implemented in the open-source C++ library deal.II. Three are staggered: (1) single-pass, (2) multi-pass, and (3) mixed; two are partially staggered: (4) displacement--pressure and (5) displacement--phase-field; and two are monolithic: (6) quasi-Newton (L-BFGS) and (7) Newton. Performance is quantified by \textit{accuracy} (deviation from the multi-pass solution (2)), \textit{cost} (wall-clock time and iteration counts), and \textit{robustness} (completion and iteration-burst factors).
-
-### A normal-vector formulation of the invariant-imbedding T-matrix method
-Source: arXiv
-Published: 2026-12-18 05:00 UTC
-URL: https://arxiv.org/abs/2612.27435
-Source meta: preprint · primary · R4 · P5 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: arXiv [academic_research] https://arxiv.org/abs/2612.27435
-
-arXiv:2612.27435v1 Announce Type: new Abstract: Strongly refracting, highly elongated or structurally complex particles large compared with the wavelength set the hardest cases for the invariant-imbedding T-matrix method. Its recursion is written for a radial effective field, which jumps across an inclined interface and cannot be resolved by a truncated spherical-harmonic expansion, whose convergence is then only algebraic; raising the truncation order to compensate eventually makes the recursion numerically unstable. We derive a normal-vector version of the recursion in the shell-adapted basis. The reformulated equation is equivalent to the radial one, but its unknown field is continuous across every smooth interface on which the normal vector is single-valued, so it is more accurate at a given truncation order and stays clear of the high-order instability.
 
 ### Distributed acoustic sensing for marine mammal monitoring
 Source: Methods in Ecology and Evolution
@@ -10924,7 +10935,7 @@ Published: 2026-12-18 04:56 UTC
 URL: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70437?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-17 16:56 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Methods in Ecology and Evolution [academic_research] https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70437?af=R
@@ -10937,7 +10948,7 @@ Published: 2026-12-17 12:55 UTC
 URL: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70473?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-17 12:55 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Methods in Ecology and Evolution [academic_research] https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70473?af=R
@@ -10950,7 +10961,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-17 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science [academic_research] https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R
@@ -10963,7 +10974,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.science.org/doi/abs/10.1126/science.aec8672?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-17 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science [academic_research] https://www.science.org/doi/abs/10.1126/science.aec8672?af=R
@@ -10976,7 +10987,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.science.org/doi/abs/10.1126/science.aee0783?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-17 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science [academic_research] https://www.science.org/doi/abs/10.1126/science.aee0783?af=R
@@ -10989,7 +11000,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.science.org/doi/abs/10.1126/science.aee6948?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-17 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science [academic_research] https://www.science.org/doi/abs/10.1126/science.aee6948?af=R
@@ -11002,7 +11013,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.science.org/doi/abs/10.1126/science.aef0738?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-17 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science [academic_research] https://www.science.org/doi/abs/10.1126/science.aef0738?af=R
@@ -11015,7 +11026,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.science.org/doi/abs/10.1126/science.aef6278?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-17 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Science [academic_research] https://www.science.org/doi/abs/10.1126/science.aef6278?af=R
@@ -11028,7 +11039,7 @@ Published: 2026-12-16 09:28 UTC
 URL: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70449?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-16 09:28 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Methods in Ecology and Evolution [academic_research] https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70449?af=R
@@ -11041,7 +11052,7 @@ Published: 2026-12-16 09:18 UTC
 URL: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70453?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-16 09:18 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Methods in Ecology and Evolution [academic_research] https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70453?af=R
@@ -11054,7 +11065,7 @@ Published: 2026-12-16 09:11 UTC
 URL: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70454?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-16 09:11 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Methods in Ecology and Evolution [academic_research] https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70454?af=R
@@ -11067,7 +11078,7 @@ Published: 2026-12-15 10:50 UTC
 URL: https://onlinelibrary.wiley.com/doi/10.1111/ele.70503?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-15 10:50 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ecology Letters [academic_research] https://onlinelibrary.wiley.com/doi/10.1111/ele.70503?af=R
@@ -11080,7 +11091,7 @@ Published: 2026-12-15 10:32 UTC
 URL: https://onlinelibrary.wiley.com/doi/10.1111/ele.70501?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-15 10:32 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ecology Letters [academic_research] https://onlinelibrary.wiley.com/doi/10.1111/ele.70501?af=R
@@ -11093,7 +11104,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-15 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PNAS [academic_research] https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R
@@ -11106,7 +11117,7 @@ Published: 2026-12-11 11:52 UTC
 URL: https://onlinelibrary.wiley.com/doi/10.1111/ele.70504?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-11 11:52 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ecology Letters [academic_research] https://onlinelibrary.wiley.com/doi/10.1111/ele.70504?af=R
@@ -11119,7 +11130,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-11 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PNAS [academic_research] https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R
@@ -11132,7 +11143,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.pnas.org/doi/abs/10.1073/pnas.2632969123?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-11 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PNAS [academic_research] https://www.pnas.org/doi/abs/10.1073/pnas.2632969123?af=R
@@ -11145,7 +11156,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.pnas.org/doi/abs/10.1073/pnas.2631923123?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-11 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PNAS [academic_research] https://www.pnas.org/doi/abs/10.1073/pnas.2631923123?af=R
@@ -11158,7 +11169,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.pnas.org/doi/abs/10.1073/pnas.2627298123?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-11 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PNAS [academic_research] https://www.pnas.org/doi/abs/10.1073/pnas.2627298123?af=R
@@ -11171,7 +11182,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.pnas.org/doi/abs/10.1073/pnas.2619494123?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-11 08:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: PNAS [academic_research] https://www.pnas.org/doi/abs/10.1073/pnas.2619494123?af=R
@@ -11184,7 +11195,7 @@ Published: 2026-12-10 07:45 UTC
 URL: https://onlinelibrary.wiley.com/doi/10.1111/ele.70499?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-09 19:45 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ecology Letters [academic_research] https://onlinelibrary.wiley.com/doi/10.1111/ele.70499?af=R
@@ -11197,7 +11208,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02405-0/fulltext?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-09 23:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Lancet [academic_research] https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02405-0/fulltext?rss=yes
@@ -11210,7 +11221,7 @@ Published: 2026-12-09 04:46 UTC
 URL: https://onlinelibrary.wiley.com/doi/10.1111/ele.70492?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-08 16:46 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ecology Letters [academic_research] https://onlinelibrary.wiley.com/doi/10.1111/ele.70492?af=R
@@ -11223,7 +11234,7 @@ Published: 2026-12-09 04:17 UTC
 URL: https://onlinelibrary.wiley.com/doi/10.1111/ele.70491?af=R
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-12-08 16:17 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ecology Letters [academic_research] https://onlinelibrary.wiley.com/doi/10.1111/ele.70491?af=R
@@ -11236,7 +11247,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-11-30 23:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Lancet [academic_research] https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes
@@ -11249,7 +11260,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01499-6/fulltext?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-11-30 23:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Lancet [academic_research] https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01499-6/fulltext?rss=yes
@@ -11262,7 +11273,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02157-4/fulltext?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-11-17 23:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Lancet [academic_research] https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02157-4/fulltext?rss=yes
@@ -11275,7 +11286,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01806-4/fulltext?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-11-17 23:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Lancet [academic_research] https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01806-4/fulltext?rss=yes
@@ -11288,7 +11299,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01953-7/fulltext?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
 Updated: 2026-11-11 23:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Lancet [academic_research] https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01953-7/fulltext?rss=yes
@@ -11300,7 +11311,7 @@ Source: Nature
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41586-026-11216-w
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature [academic_research] https://www.nature.com/articles/s41586-026-11216-w
@@ -11312,7 +11323,7 @@ Source: Nature
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/d41586-026-04046-3
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature [academic_research] https://www.nature.com/articles/d41586-026-04046-3
@@ -11324,7 +11335,7 @@ Source: Nature
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41586-026-11410-w
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature [academic_research] https://www.nature.com/articles/s41586-026-11410-w
@@ -11336,7 +11347,7 @@ Source: Nature
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/d41586-026-04172-y
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature [academic_research] https://www.nature.com/articles/d41586-026-04172-y
@@ -11348,7 +11359,7 @@ Source: Nature
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/d41586-026-04162-0
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature [academic_research] https://www.nature.com/articles/d41586-026-04162-0
@@ -11360,7 +11371,7 @@ Source: Nature
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/d41586-026-04091-y
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature [academic_research] https://www.nature.com/articles/d41586-026-04091-y
@@ -11372,7 +11383,7 @@ Source: Cell
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/cell/fulltext/S0092-8674(26)01448-0?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cell [academic_research] https://www.cell.com/cell/fulltext/S0092-8674(26)01448-0?rss=yes
@@ -11384,7 +11395,7 @@ Source: Cell
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cell [academic_research] https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7?rss=yes
@@ -11396,7 +11407,7 @@ Source: Cell
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/cell/fulltext/S0092-8674(26)01444-3?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cell [academic_research] https://www.cell.com/cell/fulltext/S0092-8674(26)01444-3?rss=yes
@@ -11408,7 +11419,7 @@ Source: Cell
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/cell/fulltext/S0092-8674(26)01445-5?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cell [academic_research] https://www.cell.com/cell/fulltext/S0092-8674(26)01445-5?rss=yes
@@ -11420,7 +11431,7 @@ Source: Cell
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/cell/fulltext/S0092-8674(26)01408-X?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cell [academic_research] https://www.cell.com/cell/fulltext/S0092-8674(26)01408-X?rss=yes
@@ -11432,7 +11443,7 @@ Source: Cell
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/cell/fulltext/S0092-8674(26)01406-6?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cell [academic_research] https://www.cell.com/cell/fulltext/S0092-8674(26)01406-6?rss=yes
@@ -11444,7 +11455,7 @@ Source: Nature Ecology & Evolution
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41559-026-03213-z
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Ecology & Evolution [academic_research] https://www.nature.com/articles/s41559-026-03213-z
@@ -11456,7 +11467,7 @@ Source: Nature Ecology & Evolution
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41559-026-03242-8
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Ecology & Evolution [academic_research] https://www.nature.com/articles/s41559-026-03242-8
@@ -11468,7 +11479,7 @@ Source: Nature Ecology & Evolution
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41559-026-03250-8
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Ecology & Evolution [academic_research] https://www.nature.com/articles/s41559-026-03250-8
@@ -11480,7 +11491,7 @@ Source: Nature Ecology & Evolution
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41559-026-03256-2
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Ecology & Evolution [academic_research] https://www.nature.com/articles/s41559-026-03256-2
@@ -11492,7 +11503,7 @@ Source: Nature Ecology & Evolution
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41559-026-03255-3
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Ecology & Evolution [academic_research] https://www.nature.com/articles/s41559-026-03255-3
@@ -11504,7 +11515,7 @@ Source: Nature Ecology & Evolution
 Published: Publication date unknown / 发布日期未知
 URL: https://www.nature.com/articles/s41559-026-03253-5
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Nature Ecology & Evolution [academic_research] https://www.nature.com/articles/s41559-026-03253-5
@@ -11516,7 +11527,7 @@ Source: Current Biology
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01627-1?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Current Biology [academic_research] https://www.cell.com/current-biology/fulltext/S0960-9822(26)01627-1?rss=yes
@@ -11528,7 +11539,7 @@ Source: Current Biology
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01624-6?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Current Biology [academic_research] https://www.cell.com/current-biology/fulltext/S0960-9822(26)01624-6?rss=yes
@@ -11540,7 +11551,7 @@ Source: Current Biology
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01623-4?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Current Biology [academic_research] https://www.cell.com/current-biology/fulltext/S0960-9822(26)01623-4?rss=yes
@@ -11552,7 +11563,7 @@ Source: Current Biology
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01616-7?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Current Biology [academic_research] https://www.cell.com/current-biology/fulltext/S0960-9822(26)01616-7?rss=yes
@@ -11564,7 +11575,7 @@ Source: Current Biology
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01617-9?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Current Biology [academic_research] https://www.cell.com/current-biology/fulltext/S0960-9822(26)01617-9?rss=yes
@@ -11576,7 +11587,7 @@ Source: Current Biology
 Published: Publication date unknown / 发布日期未知
 URL: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01618-0?rss=yes
 Source meta: journal · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:26 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Current Biology [academic_research] https://www.cell.com/current-biology/fulltext/S0960-9822(26)01618-0?rss=yes
@@ -11589,7 +11600,7 @@ Scharmann et al. reveal a bi-allelic supergene underlying heterostyly in Amsinck
 Source: URL-only source / 仅网址源
 URL: https://earthobservatory.nasa.gov/images
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -11599,7 +11610,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://nextrocket.space
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11609,7 +11620,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://satellitemap.space/index.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11619,7 +11630,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://science.nasa.gov/earth/earth-observatory/
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11629,18 +11640,30 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.esa.int/Newsroom
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
 Source homepage / 来源主页
+
+### APOD: 2026 December 19 – Pinhole Panorama Solargraph
+Source: NASA News
+Published: 2026-12-19 05:05 UTC
+URL: https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
+Source meta: institutional · primary · R5 · P5 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: NASA News [space_astronomy] https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
+
+APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]
 
 ### Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data
 Source: NASA News
 Published: 2026-12-19 03:21 UTC
 URL: https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NASA News [space_astronomy] https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/
@@ -11652,7 +11675,7 @@ Source: Universe Today
 Published: 2026-12-19 01:21 UTC
 URL: https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Universe Today [space_astronomy] https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way
@@ -11664,7 +11687,7 @@ Source: NASA News
 Published: 2026-12-18 23:22 UTC
 URL: https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NASA News [space_astronomy] https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/
@@ -11676,7 +11699,7 @@ Source: Space.com
 Published: 2026-12-18 22:00 UTC
 URL: https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Space.com [space_astronomy] https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book
@@ -11688,7 +11711,7 @@ Source: Space.com
 Published: 2026-12-18 21:02 UTC
 URL: https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Space.com [space_astronomy] https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026
@@ -11700,7 +11723,7 @@ Source: Space.com
 Published: 2026-12-18 21:00 UTC
 URL: https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Space.com [space_astronomy] https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video
@@ -11713,7 +11736,7 @@ Published: 2026-12-18 20:51 UTC
 URL: https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 21:32 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Space.com [space_astronomy] https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline
@@ -11725,7 +11748,7 @@ Source: NASA News
 Published: 2026-12-18 20:21 UTC
 URL: https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NASA News [space_astronomy] https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
@@ -11737,7 +11760,7 @@ Source: NASA News
 Published: 2026-12-18 19:22 UTC
 URL: https://www.nasa.gov/aeronautics/quantum-communications-first/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NASA News [space_astronomy] https://www.nasa.gov/aeronautics/quantum-communications-first/
@@ -11749,7 +11772,7 @@ Source: Space.com
 Published: 2026-12-18 19:00 UTC
 URL: https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Space.com [space_astronomy] https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object
@@ -11761,7 +11784,7 @@ Source: Space.com
 Published: 2026-12-18 19:00 UTC
 URL: https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Space.com [space_astronomy] https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars
@@ -11773,7 +11796,7 @@ Source: Universe Today
 Published: 2026-12-18 17:28 UTC
 URL: https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Universe Today [space_astronomy] https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation
@@ -11785,31 +11808,19 @@ Source: NASA News
 Published: 2026-12-18 17:10 UTC
 URL: https://www.nasa.gov/image-article/space-station-festivities/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NASA News [space_astronomy] https://www.nasa.gov/image-article/space-station-festivities/
 
 NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA
 
-### NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
-Source: NASA News
-Published: 2026-12-18 16:56 UTC
-URL: https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
-Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: NASA News [space_astronomy] https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
-
-Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]
-
 ### Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers
 Source: Universe Today
 Published: 2026-12-18 14:38 UTC
 URL: https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Universe Today [space_astronomy] https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers
@@ -11821,7 +11832,7 @@ Source: Universe Today
 Published: 2026-12-17 22:45 UTC
 URL: https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Universe Today [space_astronomy] https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan
@@ -11833,7 +11844,7 @@ Source: Universe Today
 Published: 2026-12-17 22:08 UTC
 URL: https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Universe Today [space_astronomy] https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search
@@ -11845,7 +11856,7 @@ Source: Universe Today
 Published: 2026-12-17 20:39 UTC
 URL: https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Universe Today [space_astronomy] https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast
@@ -11858,7 +11869,7 @@ Traditionally, people think of asteroids as stoic pieces of rock slowly moving t
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@bbcearth
 Source meta: public_broadcaster · generalist · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11868,7 +11879,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@marylandnature
 Source meta: video_channel · community · R3 · P3 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11878,7 +11889,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://sorairo-net.com/index.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11888,7 +11899,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://integbio.jp/dbcatalog/?lang=ja
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11898,7 +11909,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://earthsciweb.org/js/bio/dna-writer/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11908,7 +11919,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://blog.everythingdinosaur.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11918,7 +11929,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.nhm.ac.uk/discover.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -11928,7 +11939,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.smithsonianmag.com/smart-news/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -11939,7 +11950,7 @@ Source: Smithsonian Science
 Published: 2026-12-18 15:00 UTC
 URL: https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Smithsonian Science [natural_history] https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/
@@ -11951,7 +11962,7 @@ Source: Smithsonian Science
 Published: 2026-12-18 13:00 UTC
 URL: https://www.smithsonianmag.com/science-nature/join-in-all-the-reindeer-games-with-these-15-glorious-photographs-of-the-antlered-mammals-just-in-time-for-christmas-180990080/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Smithsonian Science [natural_history] https://www.smithsonianmag.com/science-nature/join-in-all-the-reindeer-games-with-these-15-glorious-photographs-of-the-antlered-mammals-just-in-time-for-christmas-180990080/
@@ -11963,7 +11974,7 @@ Source: Smithsonian Science
 Published: 2026-12-15 13:00 UTC
 URL: https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Smithsonian Science [natural_history] https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/
@@ -11975,7 +11986,7 @@ Source: Smithsonian Science
 Published: 2026-12-10 16:00 UTC
 URL: https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Smithsonian Science [natural_history] https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/
@@ -11987,7 +11998,7 @@ Source: Smithsonian Science
 Published: 2026-11-30 17:00 UTC
 URL: https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Smithsonian Science [natural_history] https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/
@@ -11999,7 +12010,7 @@ Source: Smithsonian Science
 Published: 2026-11-24 17:35 UTC
 URL: https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Smithsonian Science [natural_history] https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/
@@ -12012,7 +12023,7 @@ Countries at this month’s United Nations Climate Change Conference could not r
 Source: URL-only source / 仅网址源
 URL: https://www.climate.gov/news-features
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12022,7 +12033,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://e360.yale.edu/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12032,7 +12043,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.biographic.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12042,7 +12053,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.mongabay.com/list/biodiversity/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12052,18 +12063,30 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.mongabay.com/list/conservation/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years.
+Source: Inside Climate News
+Published: 2026-12-19 10:00 UTC
+URL: https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/
+
+Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Earlier this year, the Alabama attorney general’s office spent $44,231 to hire an expert witness to examine the books of the state’s largest gas utility and testify before the Alabama Public Service […]
 
 ### Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service
 Source: Inside Climate News
 Published: 2026-12-18 22:11 UTC
 URL: https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/
@@ -12075,7 +12098,7 @@ Source: Inside Climate News
 Published: 2026-12-18 20:11 UTC
 URL: https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/
@@ -12087,7 +12110,7 @@ Source: Inside Climate News
 Published: 2026-12-18 18:11 UTC
 URL: https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/
@@ -12099,7 +12122,7 @@ Source: Inside Climate News
 Published: 2026-12-18 10:00 UTC
 URL: https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/
@@ -12111,31 +12134,19 @@ Source: Inside Climate News
 Published: 2026-12-17 23:36 UTC
 URL: https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/
 
 Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth. The Public Service Commission recently voted to make data centers pay […]
 
-### Closing the Book on a Tough Year for Rooftop Solar
-Source: Inside Climate News
-Published: 2026-12-17 14:00 UTC
-URL: https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Inside Climate News [ecology_conservation] https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/
-
-For many rooftop solar companies, the best thing about 2026 is that it’s almost over. Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this decade for new generating capacity. The companies that remain are looking forward to better business conditions in 2027, fueled in […]
-
 ### This Year in Conservation Science: Colonized Salmon, Little Paws, and Polluted Rivers
 Source: The Revelator
 Published: 2026-12-14 15:00 UTC
 URL: https://therevelator.org/conservation-science-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Revelator [ecology_conservation] https://therevelator.org/conservation-science-2026/
@@ -12147,7 +12158,7 @@ Source: The Revelator
 Published: 2026-12-11 15:00 UTC
 URL: https://therevelator.org/gallery-dec-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Revelator [ecology_conservation] https://therevelator.org/gallery-dec-2026/
@@ -12159,7 +12170,7 @@ Source: The Revelator
 Published: 2026-12-09 15:00 UTC
 URL: https://therevelator.org/forest-project-planning/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Revelator [ecology_conservation] https://therevelator.org/forest-project-planning/
@@ -12171,7 +12182,7 @@ Source: The Revelator
 Published: 2026-12-07 15:00 UTC
 URL: https://therevelator.org/conservation-horizon-scan-2027/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Revelator [ecology_conservation] https://therevelator.org/conservation-horizon-scan-2027/
@@ -12183,7 +12194,7 @@ Source: The Revelator
 Published: 2026-12-04 15:00 UTC
 URL: https://therevelator.org/environmental-books-dec-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Revelator [ecology_conservation] https://therevelator.org/environmental-books-dec-2026/
@@ -12195,7 +12206,7 @@ Source: The Revelator
 Published: 2026-12-02 15:00 UTC
 URL: https://therevelator.org/protect-river-gambia/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Revelator [ecology_conservation] https://therevelator.org/protect-river-gambia/
@@ -12208,7 +12219,7 @@ Attribution: The Revelator [ecology_conservation] https://therevelator.org/prote
 Source: URL-only source / 仅网址源
 URL: https://journals.biologists.com/jeb
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12218,7 +12229,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academic.oup.com/beheco
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12228,7 +12239,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.sciencedirect.com/journal/animal-behaviour
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12238,7 +12249,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.springer.com/journal/10071
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12248,7 +12259,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.mongabay.com/list/animal-behavior/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12260,7 +12271,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.int-res.com/journals/meps/
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12270,7 +12281,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academic.oup.com/icesjms
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12280,7 +12291,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://news.mongabay.com/list/oceans/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12290,7 +12301,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://therevelator.org/category/oceans/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12300,7 +12311,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://oceanographicmagazine.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -12310,7 +12321,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.marinebio.org/news/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12320,7 +12331,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://oceanexplorer.noaa.gov/news/
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12330,7 +12341,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.pmel.noaa.gov/
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12340,7 +12351,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.sciencedaily.com/news/plants_animals/marine_biology/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12351,7 +12362,7 @@ Source: Hakai Magazine
 Published: 2024-12-27 08:05 UTC
 URL: https://hakaimagazine.com/article-short/so-long-and-thanks-for-all-the-fish/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hakai Magazine [marine_life] https://hakaimagazine.com/article-short/so-long-and-thanks-for-all-the-fish/
@@ -12363,7 +12374,7 @@ Source: Hakai Magazine
 Published: 2024-12-24 08:05 UTC
 URL: https://hakaimagazine.com/features/the-first-first-responders/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hakai Magazine [marine_life] https://hakaimagazine.com/features/the-first-first-responders/
@@ -12375,7 +12386,7 @@ Source: Hakai Magazine
 Published: 2024-12-20 08:01 UTC
 URL: https://hakaimagazine.com/news/how-exactly-could-deep-sea-mining-benefit-all-of-humanity/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hakai Magazine [marine_life] https://hakaimagazine.com/news/how-exactly-could-deep-sea-mining-benefit-all-of-humanity/
@@ -12387,7 +12398,7 @@ Source: Hakai Magazine
 Published: 2024-12-19 08:05 UTC
 URL: https://hakaimagazine.com/features/the-canoe-in-the-forest/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hakai Magazine [marine_life] https://hakaimagazine.com/features/the-canoe-in-the-forest/
@@ -12399,7 +12410,7 @@ Source: Hakai Magazine
 Published: 2024-12-18 08:01 UTC
 URL: https://hakaimagazine.com/news/whats-next-for-deep-sea-mining/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hakai Magazine [marine_life] https://hakaimagazine.com/news/whats-next-for-deep-sea-mining/
@@ -12411,7 +12422,7 @@ Source: Hakai Magazine
 Published: 2024-12-17 08:05 UTC
 URL: https://hakaimagazine.com/features/the-personal-toll-of-canadas-broken-fishing-promises/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hakai Magazine [marine_life] https://hakaimagazine.com/features/the-personal-toll-of-canadas-broken-fishing-promises/
@@ -12424,7 +12435,7 @@ August 29, 2020, dawned clear over southwest Nova Scotia. In the cabin of his lo
 Source: URL-only source / 仅网址源
 URL: https://digitalcollections.lib.washington.edu/digital/collection/fishimages
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12434,7 +12445,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.fishbase.se/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12444,7 +12455,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.zukan-bouz.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12454,7 +12465,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://okinawa-fishes.sakura.ne.jp/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12464,7 +12475,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.asahi-net.or.jp/~rq5y-igc/index.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12476,7 +12487,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academic.oup.com/mollus
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12486,7 +12497,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@shellingadventures
 Source meta: video_channel · community · R3 · P3 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12496,7 +12507,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@swfbeachlife
 Source meta: video_channel · community · R3 · P3 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12506,7 +12517,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.shellbrothers.be/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12516,7 +12527,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.seahorseandco.com/identificationguides
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12526,7 +12537,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://conchology.be/?t=1
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12536,7 +12547,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://shells.tw
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12546,7 +12557,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://shellbox.blog106.fc2.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12556,7 +12567,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cypraea.jp/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12566,7 +12577,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://bishogai-sagashi.jp
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12576,7 +12587,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://bishogai.com/index.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12586,7 +12597,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://kai-zukan.info
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12596,7 +12607,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://malacsoc.org.uk/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12606,7 +12617,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.thecephalopodpage.org/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12616,7 +12627,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.sciencedaily.com/news/plants_animals/mollusks/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12627,7 +12638,7 @@ Source: Phys.org Mollusks
 Published: 2026-12-15 19:40 UTC
 URL: https://phys.org/news/2026-12-squid-cuttlefish-hidden-family-venom.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org Mollusks [mollusks] https://phys.org/news/2026-12-squid-cuttlefish-hidden-family-venom.html
@@ -12639,7 +12650,7 @@ Source: Phys.org Mollusks
 Published: 2026-12-09 23:20 UTC
 URL: https://phys.org/news/2026-12-antarctica-highest-mountains-texas.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org Mollusks [mollusks] https://phys.org/news/2026-12-antarctica-highest-mountains-texas.html
@@ -12651,7 +12662,7 @@ Source: Phys.org Mollusks
 Published: 2026-12-09 00:00 UTC
 URL: https://phys.org/news/2026-12-deep-sea-carrier-snails-shell.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org Mollusks [mollusks] https://phys.org/news/2026-12-deep-sea-carrier-snails-shell.html
@@ -12663,7 +12674,7 @@ Source: Phys.org Mollusks
 Published: 2026-12-08 19:30 UTC
 URL: https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org Mollusks [mollusks] https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html
@@ -12675,7 +12686,7 @@ Source: Phys.org Mollusks
 Published: 2026-12-08 13:40 UTC
 URL: https://phys.org/news/2026-12-mother-pearl-clues.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org Mollusks [mollusks] https://phys.org/news/2026-12-mother-pearl-clues.html
@@ -12687,7 +12698,7 @@ Source: Phys.org Mollusks
 Published: 2026-11-30 22:00 UTC
 URL: https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Phys.org Mollusks [mollusks] https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html
@@ -12700,7 +12711,7 @@ In a recent study published in the Proceedings of the National Academy of Scienc
 Source: URL-only source / 仅网址源
 URL: https://peerj.com/subjects/arthropod-biology/
 Source meta: journal · primary · R4 · P4 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12710,7 +12721,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academic.oup.com/jinsectscience
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12720,7 +12731,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://academic.oup.com/isd
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12730,7 +12741,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://zookeys.pensoft.net/
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -12740,7 +12751,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@ohchan_ch
 Source meta: video_channel · community · R3 · P3 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12750,7 +12761,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@insecthaustv
 Source meta: video_channel · community · R3 · P3 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12760,7 +12771,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.kuwakabuplanet.com
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12770,7 +12781,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://thetarantulalab.com
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12780,7 +12791,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://icontent.nkps.tp.edu.tw/insectinfo/OrderShow.aspx?orderID=13
 Source meta: specialist_media · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12790,7 +12801,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://gaga.biodiv.tw/9701bx/in94.htm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12800,7 +12811,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://konchu-zukan.info
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12810,7 +12821,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://www.ha.shotoku.ac.jp/~kawa/KYO/SEIBUTSU/DOUBUTSU/500KonchuTop/index.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12820,7 +12831,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://mapress.com/zt/index
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12830,7 +12841,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.antwiki.org/wiki/Main_Page
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12840,7 +12851,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://bugguide.net/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12850,7 +12861,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://xerces.org/blog
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -12860,7 +12871,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.sciencedaily.com/news/plants_animals/insects_and_butterflies/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12871,7 +12882,7 @@ Source: Entomology Today
 Published: 2026-12-17 15:00 UTC
 URL: https://entomologytoday.org/2026/12/17/entomologist-start-grandfathers-farm-marcelo-dimase-standout-early-career-professional/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Entomology Today [arthropods] https://entomologytoday.org/2026/12/17/entomologist-start-grandfathers-farm-marcelo-dimase-standout-early-career-professional/
@@ -12883,7 +12894,7 @@ Source: Entomology Today
 Published: 2026-12-16 15:00 UTC
 URL: https://entomologytoday.org/2026/12/16/advanced-genetic-tools-response-new-world-screwworm/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Entomology Today [arthropods] https://entomologytoday.org/2026/12/16/advanced-genetic-tools-response-new-world-screwworm/
@@ -12895,7 +12906,7 @@ Source: Entomology Today
 Published: 2026-12-15 15:00 UTC
 URL: https://entomologytoday.org/2026/12/15/increasing-temperatures-affect-dung-beetle-behavior-reproduction-climate-change-ecosystem-services/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Entomology Today [arthropods] https://entomologytoday.org/2026/12/15/increasing-temperatures-affect-dung-beetle-behavior-reproduction-climate-change-ecosystem-services/
@@ -12907,7 +12918,7 @@ Source: Entomology Today
 Published: 2026-12-10 15:00 UTC
 URL: https://entomologytoday.org/2026/12/10/insect-science-global-challenges-entomology-societies/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Entomology Today [arthropods] https://entomologytoday.org/2026/12/10/insect-science-global-challenges-entomology-societies/
@@ -12919,7 +12930,7 @@ Source: Entomology Today
 Published: 2026-12-09 15:00 UTC
 URL: https://entomologytoday.org/2026/12/09/crispr-gene-editing-sterile-insect-technique-management-spotted-wing-drosophila/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Entomology Today [arthropods] https://entomologytoday.org/2026/12/09/crispr-gene-editing-sterile-insect-technique-management-spotted-wing-drosophila/
@@ -12931,7 +12942,7 @@ Source: Entomology Today
 Published: 2026-12-03 15:00 UTC
 URL: https://entomologytoday.org/2026/12/03/galapagos-hidden-wasps-hymenoptera-biodiversity/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Entomology Today [arthropods] https://entomologytoday.org/2026/12/03/galapagos-hidden-wasps-hymenoptera-biodiversity/
@@ -12944,7 +12955,7 @@ This post Across Lava Fields, in Search of Galápagos’ Hidden Wasps appeared f
 Source: URL-only source / 仅网址源
 URL: https://mycokeys.pensoft.net/
 Source meta: journal · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -12954,7 +12965,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.iplant.cn/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -12964,18 +12975,30 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.kew.org/science
 Source meta: institutional · primary · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: status: partial; checked: 2026-10-30; scope: Kew 自身植物与真菌研究、馆藏和数字资源; identity: 官网提供研究部门、科学家、馆藏、数据库及报告入口。; reliability: 保留历史 R4；身份核实不等于对全部数据库和研究结论重新评级。; professional_value: 保留历史 P4；对植物与真菌分类具有直接专业价值。; evidence: ['https://www.kew.org/science']; limitations: 新闻介绍与研究论文、数据库记录应分别核对。; access: 保留官网入口，未增加未核实的采集方式。
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### Sudoku Garden
+Source: Botany One
+Published: 2026-12-19 09:00 UTC
+URL: https://www.botany.one/sudoku-garden-41/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Botany One [plants_fungi] https://www.botany.one/sudoku-garden-41/
+
+Anyone for humbug?
 
 ### Connecting Agriculture Around the World: A Career Between Science and Industry
 Source: Botany One
 Published: 2026-12-18 18:21 UTC
 URL: https://www.botany.one/connecting-agriculture-around-the-world-a-career-between-science-and-industry/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Botany One [plants_fungi] https://www.botany.one/connecting-agriculture-around-the-world-a-career-between-science-and-industry/
@@ -12987,7 +13010,7 @@ Source: Botany One
 Published: 2026-12-18 15:00 UTC
 URL: https://www.botany.one/scientists-hit-a-hole-in-one-for-plant-conservation/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Botany One [plants_fungi] https://www.botany.one/scientists-hit-a-hole-in-one-for-plant-conservation/
@@ -13000,7 +13023,7 @@ Published: 2026-12-18 07:34 UTC
 URL: https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71678?af=R
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-17 19:34 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: New Phytologist [plants_fungi] https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71678?af=R
@@ -13013,7 +13036,7 @@ Published: 2026-12-18 07:34 UTC
 URL: https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71752?af=R
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-17 19:34 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: New Phytologist [plants_fungi] https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71752?af=R
@@ -13026,7 +13049,7 @@ Published: 2026-12-18 07:34 UTC
 URL: https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71690?af=R
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-17 19:34 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: New Phytologist [plants_fungi] https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71690?af=R
@@ -13039,7 +13062,7 @@ Published: 2026-12-18 07:34 UTC
 URL: https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71726?af=R
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-17 19:34 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: New Phytologist [plants_fungi] https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71726?af=R
@@ -13052,7 +13075,7 @@ Published: 2026-12-18 07:34 UTC
 URL: https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71850?af=R
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-17 19:34 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: New Phytologist [plants_fungi] https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71850?af=R
@@ -13065,7 +13088,7 @@ Published: 2026-12-18 07:34 UTC
 URL: https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71739?af=R
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-17 19:34 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: New Phytologist [plants_fungi] https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71739?af=R
@@ -13077,7 +13100,7 @@ Source: Botany One
 Published: 2026-12-17 15:00 UTC
 URL: https://www.botany.one/its-never-too-late-to-add-dna-to-a-management-strategy/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Botany One [plants_fungi] https://www.botany.one/its-never-too-late-to-add-dna-to-a-management-strategy/
@@ -13089,7 +13112,7 @@ Source: Botany One
 Published: 2026-12-16 15:00 UTC
 URL: https://www.botany.one/invasive-rabbits-nibble-their-way-to-an-altered-landscape/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Botany One [plants_fungi] https://www.botany.one/invasive-rabbits-nibble-their-way-to-an-altered-landscape/
@@ -13102,7 +13125,7 @@ Published: 2026-12-16 06:25 UTC
 URL: https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70302?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 18:25 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Journal of Botany [plants_fungi] https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70302?af=R
@@ -13115,7 +13138,7 @@ Published: 2026-12-16 06:24 UTC
 URL: https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70301?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 18:24 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Journal of Botany [plants_fungi] https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70301?af=R
@@ -13128,7 +13151,7 @@ Published: 2026-12-16 05:30 UTC
 URL: https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70300?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 17:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Journal of Botany [plants_fungi] https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70300?af=R
@@ -13141,7 +13164,7 @@ Published: 2026-12-16 05:27 UTC
 URL: https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70303?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-15 17:27 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Journal of Botany [plants_fungi] https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70303?af=R
@@ -13153,24 +13176,12 @@ Source: Botany One
 Published: 2026-12-15 15:00 UTC
 URL: https://www.botany.one/how-the-history-of-wild-olive-brings-hope-for-the-future/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Botany One [plants_fungi] https://www.botany.one/how-the-history-of-wild-olive-brings-hope-for-the-future/
 
 Scientists in Morocco have discovered that local wild and feral olive populations harbour abundant, and unique, genetic diversity that should be conserved and incorporated into olive breeding programs.
-
-### Urban Forests Can Play an Important Role in Preventing Mass Plant Extinction
-Source: Botany One
-Published: 2026-12-14 15:00 UTC
-URL: https://www.botany.one/urban-forests-can-play-an-important-role-in-preventing-mass-plant-extinction/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Botany One [plants_fungi] https://www.botany.one/urban-forests-can-play-an-important-role-in-preventing-mass-plant-extinction/
-
-Cities are unexpectedly good sources of plant species diversity, despite covering only 3% of the Earth's land surface.
 
 ### Importance of native, specialist squash bees over non‐native, super‐generalist honey bees as pollinators of cultivated squash and wild gourd
 Source: American Journal of Botany
@@ -13178,7 +13189,7 @@ Published: 2026-12-14 09:45 UTC
 URL: https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70299?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-14 09:45 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Journal of Botany [plants_fungi] https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70299?af=R
@@ -13191,7 +13202,7 @@ Published: 2026-12-10 05:47 UTC
 URL: https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70297?af=R
 Source meta: journal · primary · R5 · P5 · reference
 Updated: 2026-12-09 17:47 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: American Journal of Botany [plants_fungi] https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.70297?af=R
@@ -13204,7 +13215,7 @@ American Journal of Botany, EarlyView.
 Source: URL-only source / 仅网址源
 URL: https://www.usgs.gov/news
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -13214,7 +13225,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.mindat.org/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -13224,83 +13235,83 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://lapisps.sakura.ne.jp/index.html
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### Szaibélyite
+Source: Geology Page
+Published: 2026-12-19 09:09 UTC
+URL: https://www.geologypage.com/2026/12/szaibelyite.html
+Source meta: specialist_media · specialist · R3 · P3 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/szaibelyite.html
+
+Szaibélyite is a magnesium borate. Explore its formula, fibrous habit, Romanian type locality, and occurrences in skarns and evaporites. The post Szaibélyite appeared first on Geology Page.
+
+### Semseyite
+Source: Geology Page
+Published: 2026-12-19 09:09 UTC
+URL: https://www.geologypage.com/2026/12/semseyite.html
+Source meta: specialist_media · specialist · R3 · P3 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/semseyite.html
+
+Semseyite is a dense lead-antimony sulfosalt. Learn its formula, metallic crystal habit, Romanian type locality, and how mineralogists identify it. The post Semseyite appeared first on Geology Page.
+
+### Dendritic Drainage Pattern: Where Rock Joints May Redirect Driftless Area Streams
+Source: Geology Page
+Published: 2026-12-19 09:09 UTC
+URL: https://www.geologypage.com/2026/12/dendritic-drainage-pattern-driftless-area.html
+Source meta: specialist_media · specialist · R3 · P3 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/dendritic-drainage-pattern-driftless-area.html
+
+Driftless Area tributaries branch like a tree, but the USGS found clues that rock joints may guide some reaches. Learn how to tell the difference. The post Dendritic Drainage Pattern: Where Rock Joints May Redirect Driftless Area Streams appeared first on Geology Page.
+
+### Devils Tower Columns: What Their Flared Bases Reveal About Cooling Rock
+Source: Geology Page
+Published: 2026-12-19 09:08 UTC
+URL: https://www.geologypage.com/2026/12/devils-tower-columns-flared-base.html
+Source meta: specialist_media · specialist · R3 · P3 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/devils-tower-columns-flared-base.html
+
+Devils Tower’s rock columns are nearly vertical high on the cliff but flare near its base. Find out what their geometry reveals—and what it cannot tell us. The post Devils Tower Columns: What Their Flared Bases Reveal About Cooling Rock appeared first on Geology Page.
+
+### Sheep Mountain Anticline: How Fractures Record the Stages of Fold Growth
+Source: Geology Page
+Published: 2026-12-19 09:08 UTC
+URL: https://www.geologypage.com/2026/12/sheep-mountain-anticline-fractures-fold-growth.html
+Source meta: specialist_media · specialist · R3 · P3 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/sheep-mountain-anticline-fractures-fold-growth.html
+
+Wyoming’s Sheep Mountain anticline preserves cracks that opened before, during and late in folding. Learn how geologists reconstructed their sequence. The post Sheep Mountain Anticline: How Fractures Record the Stages of Fold Growth appeared first on Geology Page.
 
 ### Magnitude 7.1 earthquake strikes east of Hokkaido
 Source: Geology Page
 Published: 2026-12-18 14:03 UTC
 URL: https://www.geologypage.com/2026/12/hokkaido-kuril-islands-earthquake-december-18-2026.html
 Source meta: specialist_media · specialist · R3 · P3 · signal
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/hokkaido-kuril-islands-earthquake-december-18-2026.html
 
 A magnitude 7.1 earthquake struck offshore east of Hokkaido on December 18, 2026, at a depth of about 80 km, according to the USGS. The post Magnitude 7.1 earthquake strikes east of Hokkaido appeared first on Geology Page.
-
-### Limestone Records an Ordovician Sea Deepening at Chuzhou
-Source: Geology Page
-Published: 2026-12-18 08:39 UTC
-URL: https://www.geologypage.com/2026/12/chuzhou-ordovician-carbonate-ramp.html
-Source meta: specialist_media · specialist · R3 · P3 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/chuzhou-ordovician-carbonate-ramp.html
-
-Carbonate textures and conodont fossils trace the shift from a shallow inner ramp to a deeper outer ramp at Ordovician Chuzhou, China. The post Limestone Records an Ordovician Sea Deepening at Chuzhou appeared first on Geology Page.
-
-### Why Do Bedrock Rivers Flatten Faster Downstream in Wetter Regions?
-Source: Geology Page
-Published: 2026-12-18 08:39 UTC
-URL: https://www.geologypage.com/2026/12/climate-bedrock-river-concavity.html
-Source meta: specialist_media · specialist · R3 · P3 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/climate-bedrock-river-concavity.html
-
-A global study links wetter climates to stronger downstream flattening in bedrock rivers, while rock permeability also matters. The post Why Do Bedrock Rivers Flatten Faster Downstream in Wetter Regions? appeared first on Geology Page.
-
-### A 294-Million-Year-Old Skeleton Was Found in a Burrow. But Who Dug It?
-Source: Geology Page
-Published: 2026-12-18 08:38 UTC
-URL: https://www.geologypage.com/2026/12/bromacker-permian-diadectes-burrow.html
-Source meta: specialist_media · specialist · R3 · P3 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/bromacker-permian-diadectes-burrow.html
-
-A nearly complete Diadectes skeleton in a German fossil burrow documents early underground shelter use but does not identify the animal that dug it. The post A 294-Million-Year-Old Skeleton Was Found in a Burrow. But Who Dug It? appeared first on Geology Page.
-
-### Why a Major Earthquake Slipped Sideways at the Western End of the Aleutians
-Source: Geology Page
-Published: 2026-12-18 08:38 UTC
-URL: https://www.geologypage.com/2026/12/western-aleutians-komandorsky-strike-slip-earthquake.html
-Source meta: specialist_media · specialist · R3 · P3 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/western-aleutians-komandorsky-strike-slip-earthquake.html
-
-How the changing angle of plate motion along the curved Aleutian boundary explains a large sideways-slipping earthquake near its western end. The post Why a Major Earthquake Slipped Sideways at the Western End of the Aleutians appeared first on Geology Page.
-
-### Why Dartmoor’s Granite Stands in Stacks at Haytor
-Source: Geology Page
-Published: 2026-12-18 08:38 UTC
-URL: https://www.geologypage.com/2026/12/haytor-dartmoor-granite-tor-joints.html
-Source meta: specialist_media · specialist · R3 · P3 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Geology Page [minerals_geology] https://www.geologypage.com/2026/12/haytor-dartmoor-granite-tor-joints.html
-
-See why granite joints and selective weathering left Haytor standing above Dartmoor, and why the granite is much older than the landform. The post Why Dartmoor’s Granite Stands in Stacks at Haytor appeared first on Geology Page.
 
 ## ai systems / AI 系统
 
@@ -13308,7 +13319,7 @@ See why granite joints and selective weathering left Haytor standing above Dartm
 Source: URL-only source / 仅网址源
 URL: https://ai.meta.com/blog/
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -13318,7 +13329,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.anthropic.com/news
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -13328,7 +13339,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hai.stanford.edu/ai-index
 Source meta: institutional · primary · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13338,7 +13349,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hai.stanford.edu/
 Source meta: institutional · primary · R5 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -13348,7 +13359,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://thegradient.pub/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13358,7 +13369,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.theverge.com/ai-artificial-intelligence
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13368,7 +13379,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://blog.google/technology/ai/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13378,7 +13389,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.technologyreview.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13389,7 +13400,7 @@ Source: OpenAI News
 Published: 2026-12-18 11:30 UTC
 URL: https://openai.com/index/human-oversight-of-ai-research
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: OpenAI News [ai_systems] https://openai.com/index/human-oversight-of-ai-research
@@ -13401,7 +13412,7 @@ Source: OpenAI News
 Published: 2026-12-18 08:00 UTC
 URL: https://openai.com/index/how-we-built-intelligent-ui
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: OpenAI News [ai_systems] https://openai.com/index/how-we-built-intelligent-ui
@@ -13413,7 +13424,7 @@ Source: OpenAI News
 Published: 2026-12-18 08:00 UTC
 URL: https://openai.com/index/introducing-gpt-live-1-2
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: OpenAI News [ai_systems] https://openai.com/index/introducing-gpt-live-1-2
@@ -13425,7 +13436,7 @@ Source: Hugging Face Blog
 Published: 2026-12-18 05:00 UTC
 URL: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hugging Face Blog [ai_systems] https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
@@ -13435,7 +13446,7 @@ Source: Hugging Face Blog
 Published: 2026-12-18 00:00 UTC
 URL: https://huggingface.co/blog/qwen4-harness-adapters
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hugging Face Blog [ai_systems] https://huggingface.co/blog/qwen4-harness-adapters
@@ -13445,7 +13456,7 @@ Source: OpenAI News
 Published: 2026-12-18 00:00 UTC
 URL: https://openai.com/business/customer-stories/abundance-wealth-counselors
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: OpenAI News [ai_systems] https://openai.com/business/customer-stories/abundance-wealth-counselors
@@ -13457,7 +13468,7 @@ Source: OpenAI News
 Published: 2026-12-18 00:00 UTC
 URL: https://openai.com/business/customer-stories/qodo
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: OpenAI News [ai_systems] https://openai.com/business/customer-stories/qodo
@@ -13469,7 +13480,7 @@ Source: OpenAI News
 Published: 2026-12-18 00:00 UTC
 URL: https://openai.com/index/market-beyond-your-means
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: OpenAI News [ai_systems] https://openai.com/index/market-beyond-your-means
@@ -13481,7 +13492,7 @@ Source: Hugging Face Blog
 Published: 2026-12-17 19:24 UTC
 URL: https://huggingface.co/blog/allenai/molmo3-vllm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hugging Face Blog [ai_systems] https://huggingface.co/blog/allenai/molmo3-vllm
@@ -13491,7 +13502,7 @@ Source: Hugging Face Blog
 Published: 2026-12-17 17:52 UTC
 URL: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hugging Face Blog [ai_systems] https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
@@ -13501,7 +13512,7 @@ Source: Hugging Face Blog
 Published: 2026-12-17 00:00 UTC
 URL: https://huggingface.co/blog/mapping-evaluation-ecosystem
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hugging Face Blog [ai_systems] https://huggingface.co/blog/mapping-evaluation-ecosystem
@@ -13511,7 +13522,7 @@ Source: Hugging Face Blog
 Published: 2026-12-17 00:00 UTC
 URL: https://huggingface.co/blog/smolswarm
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hugging Face Blog [ai_systems] https://huggingface.co/blog/smolswarm
@@ -13521,7 +13532,7 @@ Source: Google DeepMind
 Published: 2026-12-16 20:03 UTC
 URL: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google DeepMind [ai_systems] https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
@@ -13531,7 +13542,7 @@ Source: Google DeepMind
 Published: 2026-12-16 16:00 UTC
 URL: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google DeepMind [ai_systems] https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
@@ -13541,7 +13552,7 @@ Source: Google DeepMind
 Published: 2026-12-15 18:01 UTC
 URL: https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google DeepMind [ai_systems] https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
@@ -13551,7 +13562,7 @@ Source: Google DeepMind
 Published: 2026-12-15 17:53 UTC
 URL: https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google DeepMind [ai_systems] https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
@@ -13561,7 +13572,7 @@ Source: Google DeepMind
 Published: 2026-12-15 09:55 UTC
 URL: https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google DeepMind [ai_systems] https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
@@ -13571,7 +13582,7 @@ Source: Microsoft Research Blog
 Published: 2026-12-14 17:01 UTC
 URL: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Microsoft Research Blog [ai_systems] https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
@@ -13583,7 +13594,7 @@ Source: Google DeepMind
 Published: 2026-12-11 14:59 UTC
 URL: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google DeepMind [ai_systems] https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
@@ -13595,7 +13606,7 @@ Source: Microsoft Research Blog
 Published: 2026-12-11 02:00 UTC
 URL: https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Microsoft Research Blog [ai_systems] https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
@@ -13607,7 +13618,7 @@ Source: Microsoft Research Blog
 Published: 2026-11-30 17:00 UTC
 URL: https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Microsoft Research Blog [ai_systems] https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/
@@ -13619,7 +13630,7 @@ Source: Microsoft Research Blog
 Published: 2026-11-17 16:52 UTC
 URL: https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Microsoft Research Blog [ai_systems] https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/
@@ -13631,7 +13642,7 @@ Source: Microsoft Research Blog
 Published: 2026-11-16 17:01 UTC
 URL: https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Microsoft Research Blog [ai_systems] https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
@@ -13643,7 +13654,7 @@ Source: Microsoft Research Blog
 Published: 2026-11-12 21:31 UTC
 URL: https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Microsoft Research Blog [ai_systems] https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/
@@ -13655,7 +13666,7 @@ Source: Distill
 Published: 2021-09-02 20:00 UTC
 URL: https://distill.pub/2021/understanding-gnns
 Source meta: specialist_media · specialist · R5 · P5 · reference
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Distill [ai_systems] https://distill.pub/2021/understanding-gnns
@@ -13667,7 +13678,7 @@ Source: Distill
 Published: 2021-09-02 20:00 UTC
 URL: https://distill.pub/2021/gnn-intro
 Source meta: specialist_media · specialist · R5 · P5 · reference
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Distill [ai_systems] https://distill.pub/2021/gnn-intro
@@ -13679,7 +13690,7 @@ Source: Distill
 Published: 2021-07-02 20:00 UTC
 URL: https://distill.pub/2021/distill-hiatus
 Source meta: specialist_media · specialist · R5 · P5 · reference
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Distill [ai_systems] https://distill.pub/2021/distill-hiatus
@@ -13691,7 +13702,7 @@ Source: Distill
 Published: 2021-05-06 20:00 UTC
 URL: https://distill.pub/selforg/2021/adversarial
 Source meta: specialist_media · specialist · R5 · P5 · reference
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Distill [ai_systems] https://distill.pub/selforg/2021/adversarial
@@ -13703,7 +13714,7 @@ Source: Distill
 Published: 2021-04-08 20:00 UTC
 URL: https://distill.pub/2020/circuits/weight-banding
 Source meta: specialist_media · specialist · R5 · P5 · reference
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Distill [ai_systems] https://distill.pub/2020/circuits/weight-banding
@@ -13715,7 +13726,7 @@ Source: Distill
 Published: 2021-04-05 20:00 UTC
 URL: https://distill.pub/2020/circuits/branch-specialization
 Source meta: specialist_media · specialist · R5 · P5 · reference
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Distill [ai_systems] https://distill.pub/2020/circuits/branch-specialization
@@ -13728,7 +13739,7 @@ When a neural network layer is divided into multiple branches, neurons self-orga
 Source: URL-only source / 仅网址源
 URL: https://www.computer.org/
 Source meta: specialist_media · specialist · R5 · P4 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -13738,7 +13749,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://queue.acm.org/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -13748,7 +13759,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://t.me/math_and_physics_and_misc
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13758,7 +13769,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.producthunt.com
 Source meta: reference_tool · aggregator · R3 · P4 · signal
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13768,7 +13779,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hellogithub.com
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13778,7 +13789,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://now.hackertab.dev
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13788,7 +13799,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hckrnews.com
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -13798,81 +13809,166 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://cacm.acm.org/feed/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
 Source homepage / 来源主页
 
-### OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)
-Source: Techmeme
-Published: 2026-12-19 03:05 UTC
-URL: https://www.techmeme.com/261218/p47#a261218p47
-Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261218/p47#a261218p47
-
-OpenAI: OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time — the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks.
-
-### Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be "unpopular" but "the right thing to do for safety" (Sam McCandlish/Anthropic)
-Source: Techmeme
-Published: 2026-12-19 02:41 UTC
-URL: https://www.techmeme.com/261218/p46#a261218p46
-Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261218/p46#a261218p46
-
-Sam McCandlish / Anthropic: Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety” — We're expanding safeguards on the use of Claude for AI research. Starting with our next Opus model …
-
-### A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud (Kate Knibbs/Wired)
-Source: Techmeme
-Published: 2026-12-19 02:15 UTC
-URL: https://www.techmeme.com/261218/p45#a261218p45
-Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261218/p45#a261218p45
-
-Kate Knibbs / Wired: A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud — The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro's capture is a setback …
-
-### OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)
-Source: Techmeme
-Published: 2026-12-19 01:35 UTC
-URL: https://www.techmeme.com/261218/p44#a261218p44
-Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261218/p44#a261218p44
-
-OpenAI: OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling — Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering.
-
-### Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
+### Wix refunded my com domain transfer, locked my account, and now claims ownership
 Source: Hacker News
-Published: 2026-12-19 01:31 UTC
-URL: https://weirdware.io/aurora/cyberpunk-performance.html
+Published: 2026-12-19 08:04 UTC
+URL: https://news.ycombinator.com/item?id=50962809
 Source meta: reference_tool · community · R3 · P4 · signal
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Hacker News [computing_cultures] https://weirdware.io/aurora/cyberpunk-performance.html
+Attribution: Hacker News [computing_cultures] https://news.ycombinator.com/item?id=50962809
 
 Comments
 
-### Muse Video 2
-Source: Hacker News
-Published: 2026-12-19 01:23 UTC
-URL: https://dev.meta.ai/models/muse-video
-Source meta: reference_tool · community · R3 · P4 · signal
-Fetched: 2026-12-19 03:28 UTC
+### A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)
+Source: Techmeme
+Published: 2026-12-19 07:35 UTC
+URL: https://www.techmeme.com/261219/p8#a261219p8
+Source meta: reference_tool · aggregator · R3 · P4 · reference
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
-Attribution: Hacker News [computing_cultures] https://dev.meta.ai/models/muse-video
+Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261219/p8#a261219p8
+
+Rob Copeland / New York Times: A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, rose to address a packed crowd in the penthouse lounge atop Manhattan's Standard Hotel.
+
+### Show HN: ML News – Hacker News for machine learning related content
+Source: Hacker News
+Published: 2026-12-19 07:25 UTC
+URL: https://mlnews.fyi/
+Source meta: reference_tool · community · R3 · P4 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hacker News [computing_cultures] https://mlnews.fyi/
+
+Comments
+
+### Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)
+Source: Techmeme
+Published: 2026-12-19 07:20 UTC
+URL: https://www.techmeme.com/261219/p7#a261219p7
+Source meta: reference_tool · aggregator · R3 · P4 · reference
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261219/p7#a261219p7
+
+Clara Murray / Financial Times: Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries — Coders capable of using AI agents can command much higher salaries, according to recruitment data
+
+### PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit)
+Source: Techmeme
+Published: 2026-12-19 07:05 UTC
+URL: https://www.techmeme.com/261219/p6#a261219p6
+Source meta: reference_tool · aggregator · R3 · P4 · reference
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261219/p6#a261219p6
+
+Josh Scott / BetaKit: PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M — After nearly 30 years as a public company, Montréal technology business Tecsys has struck an $897-million CAD deal …
+
+### Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)
+Source: Techmeme
+Published: 2026-12-19 06:50 UTC
+URL: https://www.techmeme.com/261219/p5#a261219p5
+Source meta: reference_tool · aggregator · R3 · P4 · reference
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261219/p5#a261219p5
+
+Cristina Criddle / Financial Times: Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature — Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations.
+
+### Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)
+Source: Techmeme
+Published: 2026-12-19 06:35 UTC
+URL: https://www.techmeme.com/261219/p4#a261219p4
+Source meta: reference_tool · aggregator · R3 · P4 · reference
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261219/p4#a261219p4
+
+Ann Cao / South China Morning Post: Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model — Alibaba Group Holding's annualised recurring revenue (ARR) from artificial intelligence models and application services …
+
+### Discord: Enabling Project Phoenix
+Source: Hacker News
+Published: 2026-12-19 06:16 UTC
+URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/
+Source meta: reference_tool · community · R3 · P4 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hacker News [computing_cultures] http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/
+
+Comments
+
+### Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)
+Source: Techmeme
+Published: 2026-12-19 06:05 UTC
+URL: https://www.techmeme.com/261219/p3#a261219p3
+Source meta: reference_tool · aggregator · R3 · P4 · reference
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261219/p3#a261219p3
+
+Harriet Clarfelt / Financial Times: Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy — Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy
+
+### Bot Traffic Grew 94% in 2026, Says Cloudflare – but the Internet Isn't Dead Yet
+Source: SoylentNews
+Published: Publication date unknown / 发布日期未知
+URL: https://soylentnews.org/article.pl?sid=26/12/18/0016208&from=rss
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Updated: 2026-12-19 06:04 UTC
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/18/0016208&from=rss
+
+"Arthur T Knackerbracket" writes: AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests: Data from Cloudflare’s 2026 end-of-year report showed that bots were behind roughly 60% of web page requests when filtered by HTML. But human traffic grew as well. “On sites with steady traffic, human requests for all content types grew 27%, while automated requests grew 94%,” the report said. “In other words, bots became the majority because they grew faster, but not because people went away.” Bot traffic first overtook human traffic in June 2026. At the time, Cloudflare CEO Matthew Prince said he hadn’t thought that would happen until 2027. Cloudflare reiterated that its findings refer to verified bots, meaning bots that correctly identify themselves. Unidentified bots made up anywhere from 15% to 22% of the maximum amount of traffic in any given month. [...
+
+### “Reject all” didn’t stop tracking on popular websites where the click worked
+Source: Hacker News
+Published: 2026-12-19 05:17 UTC
+URL: https://opendingo.com/research/2026-11-popular-websites
+Source meta: reference_tool · community · R3 · P4 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hacker News [computing_cultures] https://opendingo.com/research/2026-11-popular-websites
+
+Comments
+
+### Gitlab.com now supports post-quantum SSH keys
+Source: Hacker News
+Published: 2026-12-19 03:32 UTC
+URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
+Source meta: reference_tool · community · R3 · P4 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hacker News [computing_cultures] https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
+
+Comments
+
+### Ask HN: How can one help improve open models?
+Source: Hacker News
+Published: 2026-12-19 03:07 UTC
+URL: https://news.ycombinator.com/item?id=50960937
+Source meta: reference_tool · community · R3 · P4 · signal
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hacker News [computing_cultures] https://news.ycombinator.com/item?id=50960937
 
 Comments
 
@@ -13882,120 +13978,48 @@ Published: Publication date unknown / 发布日期未知
 URL: https://soylentnews.org/article.pl?sid=26/12/18/003210&from=rss
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-19 01:21 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/18/003210&from=rss
 
 "Arthur T Knackerbracket" writes: ICANN officer points out that European courts are weakening DNS resilience: Cisco has followed Cloudflare and decided to stop offering DNS services in Belgium. A brief knowledge base article dated December 10 delivered the news. "Effective December 17, 2026: Due to a court order in Belgium requiring the implementation of blocking measures to prevent access within Belgium to certain domains, the OpenDNS service will not be available to users in Belgium," the document reads. "Cisco has appealed this decision, and the legal proceedings remain ongoing." As The Register reported last week, the proceedings involve DAZN and The 12th Player, which have secured a court order that allows them to request DNS-level blocks on entities that facilitate access to online content that infringes copyright. DAZN is a streaming platform that pays billions for the rights to show football and other sports. The 12th Player is its Belgian partner.
 
-### Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)
-Source: Techmeme
-Published: 2026-12-19 00:15 UTC
-URL: https://www.techmeme.com/261218/p43#a261218p43
-Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261218/p43#a261218p43
-
-Ina Fried / Axios: Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users — Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for its advertising business, with a move being announced late Friday.
-
-### Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)
-Source: Techmeme
-Published: 2026-12-19 00:06 UTC
-URL: https://www.techmeme.com/261218/p42#a261218p42
-Source meta: reference_tool · aggregator · R3 · P4 · reference
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Techmeme [computing_cultures] https://www.techmeme.com/261218/p42#a261218p42
-
-New York Times: Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice — New accounts of the Nvidia chief's campaign against export controls during the Biden administration show how aggressive …
-
 ### Chemists turn carbon dioxide from the air into recyclable plastic
 Source: Ars Technica
 Published: 2026-12-18 23:23 UTC
 URL: https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ars Technica [computing_cultures] https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
 
 During recycling, the carbon dioxide gets captured into a mineral.
 
-### Three bugs in Anthropic's verified Rattle parser
-Source: Hacker News
-Published: 2026-12-18 23:17 UTC
-URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
-Source meta: reference_tool · community · R3 · P4 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Hacker News [computing_cultures] https://modulovalue.com/blog/bugs-in-a-verified-parser/
-
-Comments
-
-### LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels
-Source: Hacker News
-Published: 2026-12-18 23:14 UTC
-URL: https://arxiv.org/abs/2612.14168
-Source meta: reference_tool · community · R3 · P4 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Hacker News [computing_cultures] https://arxiv.org/abs/2612.14168
-
-Comments
-
 ### PBS station learned “important lessons” after losing access to 50TB of data
 Source: Ars Technica
 Published: 2026-12-18 22:55 UTC
 URL: https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ars Technica [computing_cultures] https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
 
 Nine PBS couldn't access the data after its cloud service provider ghosted it.
 
-### Next-token prediction in 0.76 milliseconds on a single CPU core
-Source: Hacker News
-Published: 2026-12-18 22:32 UTC
-URL: https://arxiv.org/abs/2612.28930
-Source meta: reference_tool · community · R3 · P4 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Hacker News [computing_cultures] https://arxiv.org/abs/2612.28930
-
-Comments
-
 ### Mom sues Google, says Gemini urged teen daughter to run away
 Source: Ars Technica
 Published: 2026-12-18 21:59 UTC
 URL: https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ars Technica [computing_cultures] https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
 
 Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
-
-### Immich v4.0
-Source: Hacker News
-Published: 2026-12-18 21:51 UTC
-URL: https://immich.app/blog/v4.0.0-release
-Source meta: reference_tool · community · R3 · P4 · signal
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Hacker News [computing_cultures] https://immich.app/blog/v4.0.0-release
-
-Comments
 
 ### Search open data portals and import data into Datasette (Datasette Advent Day 18)
 Source: Simon Willison's Weblog
@@ -14003,7 +14027,7 @@ Published: 2026-12-18 21:31 UTC
 URL: https://simonwillison.net/2026/Dec/18/search-open-data-portals/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 21:31 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Simon Willison's Weblog [computing_cultures] https://simonwillison.net/2026/Dec/18/search-open-data-portals/
@@ -14015,7 +14039,7 @@ Source: Ars Technica
 Published: 2026-12-18 21:06 UTC
 URL: https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ars Technica [computing_cultures] https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
@@ -14027,7 +14051,7 @@ Source: Ars Technica
 Published: 2026-12-18 20:48 UTC
 URL: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ars Technica [computing_cultures] https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
@@ -14040,7 +14064,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://soylentnews.org/article.pl?sid=26/12/17/2352220&from=rss
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 20:37 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/17/2352220&from=rss
@@ -14053,7 +14077,7 @@ Published: 2026-12-18 19:58 UTC
 URL: https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 19:58 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Simon Willison's Weblog [computing_cultures] https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
@@ -14066,7 +14090,7 @@ Published: 2026-12-18 19:54 UTC
 URL: https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 19:54 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Simon Willison's Weblog [computing_cultures] https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
@@ -14078,7 +14102,7 @@ Source: Ars Technica
 Published: 2026-12-18 19:40 UTC
 URL: https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Ars Technica [computing_cultures] https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/
@@ -14090,7 +14114,7 @@ Source: LWN.net
 Published: 2026-12-18 19:36 UTC
 URL: https://lwn.net/Articles/1115151/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LWN.net [computing_cultures] https://lwn.net/Articles/1115151/
@@ -14103,7 +14127,7 @@ Published: 2026-12-18 17:30 UTC
 URL: https://simonwillison.net/2026/Dec/18/ijson-pyodide/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 17:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Simon Willison's Weblog [computing_cultures] https://simonwillison.net/2026/Dec/18/ijson-pyodide/
@@ -14116,7 +14140,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://soylentnews.org/article.pl?sid=26/12/17/2341201&from=rss
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 15:49 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/17/2341201&from=rss
@@ -14129,7 +14153,7 @@ Published: 2026-12-18 15:33 UTC
 URL: https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 15:33 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Simon Willison's Weblog [computing_cultures] https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
@@ -14141,7 +14165,7 @@ Source: LWN.net
 Published: 2026-12-18 14:53 UTC
 URL: https://lwn.net/Articles/1113183/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LWN.net [computing_cultures] https://lwn.net/Articles/1113183/
@@ -14153,7 +14177,7 @@ Source: LWN.net
 Published: 2026-12-18 14:35 UTC
 URL: https://lwn.net/Articles/1115134/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LWN.net [computing_cultures] https://lwn.net/Articles/1115134/
@@ -14165,7 +14189,7 @@ Source: LWN.net
 Published: 2026-12-18 14:20 UTC
 URL: https://lwn.net/Articles/1115133/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LWN.net [computing_cultures] https://lwn.net/Articles/1115133/
@@ -14178,7 +14202,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://soylentnews.org/article.pl?sid=26/12/17/1750233&from=rss
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 11:01 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/17/1750233&from=rss
@@ -14191,7 +14215,7 @@ Published: 2026-12-18 08:03 UTC
 URL: https://simonwillison.net/2026/Dec/18/hang-xu/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 08:03 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Simon Willison's Weblog [computing_cultures] https://simonwillison.net/2026/Dec/18/hang-xu/
@@ -14204,32 +14228,19 @@ Published: Publication date unknown / 发布日期未知
 URL: https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 05:16 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/17/1748211&from=rss
 
 "Arthur T Knackerbracket" writes: Until we adopt radical transparency, the security beatings will continue: People don't like change, which means organisations – made up of people – don't like change squared. We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited. Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether?
 
-### Congress Passes Law To Bring Back Supersonic Jets Over US Lands
-Source: SoylentNews
-Published: Publication date unknown / 发布日期未知
-URL: https://soylentnews.org/article.pl?sid=26/12/17/1744256&from=rss
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Updated: 2026-12-18 00:33 UTC
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: SoylentNews [computing_cultures] https://soylentnews.org/article.pl?sid=26/12/17/1744256&from=rss
-
-"Arthur T Knackerbracket" writes: https://www.cnet.com/tech/congress-passes-supersonic-jet-law/ The United Boom Supersonic is one of several supersonic aircraft currently in development. The return of commercial supersonic air travel may be just a few booms away: Congress has passed a law lifting a 53-year ban on civilian flights over US lands traveling faster than Mach 1. Mach 1 is the speed of sound, and when an aircraft breaks that speed barrier, it is typically accompanied by a loud sonic boom. The sonic booms were why supersonic flights over US lands were banned, and one of the factors why supersonic aircraft like the Concorde were phased out in the early 2000s. Many aviation enthusiasts have held out hope that supersonic air travel might make a return, despite the problems of the previous era: high flight costs, limited routes and lower passenger capacity. But the advantages are much faster travel; a flight from Los Angeles to New York could take about 3 hours via supersonic travel versus more than 5 hours using current commercial jets, or “subsonic” aircraft.
-
 ### Systemd v263 released
 Source: LWN.net
 Published: 2026-12-17 15:53 UTC
 URL: https://lwn.net/Articles/1114741/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LWN.net [computing_cultures] https://lwn.net/Articles/1114741/
@@ -14241,7 +14252,7 @@ Source: LWN.net
 Published: 2026-12-17 15:27 UTC
 URL: https://lwn.net/Articles/1112005/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: LWN.net [computing_cultures] https://lwn.net/Articles/1112005/
@@ -14254,7 +14265,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://martinfowler.com/articles/never-send-slides/owning-the-story.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 14:36 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Martin Fowler [computing_cultures] https://martinfowler.com/articles/never-send-slides/owning-the-story.html
@@ -14267,7 +14278,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://martinfowler.com/fragments/2026-12-15.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-15 14:29 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Martin Fowler [computing_cultures] https://martinfowler.com/fragments/2026-12-15.html
@@ -14279,7 +14290,7 @@ Source: Sentiers
 Published: 2026-12-13 11:00 UTC
 URL: https://sentiers.media/the-paperclip-maximizer-is-already-here-on-being-inside-gaia-no-429/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sentiers [computing_cultures] https://sentiers.media/the-paperclip-maximizer-is-already-here-on-being-inside-gaia-no-429/
@@ -14291,7 +14302,7 @@ Source: Sentiers
 Published: 2026-12-06 11:00 UTC
 URL: https://sentiers.media/connection-without-presence-writing-leads-to-thinking-no-428/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sentiers [computing_cultures] https://sentiers.media/connection-without-presence-writing-leads-to-thinking-no-428/
@@ -14304,7 +14315,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://martinfowler.com/fragments/2026-12-05.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-06 01:10 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Martin Fowler [computing_cultures] https://martinfowler.com/fragments/2026-12-05.html
@@ -14316,7 +14327,7 @@ Source: Sentiers
 Published: 2026-11-29 11:00 UTC
 URL: https://sentiers.media/on-future-blindness-we-are-sabotaging-ourselves-no-427/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sentiers [computing_cultures] https://sentiers.media/on-future-blindness-we-are-sabotaging-ourselves-no-427/
@@ -14328,7 +14339,7 @@ Source: Sentiers
 Published: 2026-11-22 11:00 UTC
 URL: https://sentiers.media/the-end-of-extraction-capturing-the-future-no-426/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sentiers [computing_cultures] https://sentiers.media/the-end-of-extraction-capturing-the-future-no-426/
@@ -14341,7 +14352,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://martinfowler.com/fragments/2026-11-20.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-11-20 18:38 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Martin Fowler [computing_cultures] https://martinfowler.com/fragments/2026-11-20.html
@@ -14353,7 +14364,7 @@ Source: Sentiers
 Published: 2026-11-20 11:00 UTC
 URL: https://sentiers.media/dispatch-ai-as-material/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sentiers [computing_cultures] https://sentiers.media/dispatch-ai-as-material/
@@ -14366,7 +14377,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://martinfowler.com/articles/data-contracts.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-11-18 14:02 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Martin Fowler [computing_cultures] https://martinfowler.com/articles/data-contracts.html
@@ -14379,7 +14390,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://martinfowler.com/articles/deterministic-simulation-testing.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-11-17 14:33 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Martin Fowler [computing_cultures] https://martinfowler.com/articles/deterministic-simulation-testing.html
@@ -14391,7 +14402,7 @@ Source: Sentiers
 Published: 2026-11-15 11:00 UTC
 URL: https://sentiers.media/building-the-new-equilibrium-economy-let-the-internet-die-no-425/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Sentiers [computing_cultures] https://sentiers.media/building-the-new-equilibrium-economy-let-the-internet-die-no-425/
@@ -14404,7 +14415,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-09-27 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Julia Evans [computing_cultures] https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/
@@ -14417,7 +14428,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://jvns.ca/blog/2026/07/21/more-nice-django-things/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-07-21 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Julia Evans [computing_cultures] https://jvns.ca/blog/2026/07/21/more-nice-django-things/
@@ -14430,7 +14441,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-07-17 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Julia Evans [computing_cultures] https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/
@@ -14443,7 +14454,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-05-15 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Julia Evans [computing_cultures] https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/
@@ -14456,7 +14467,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://jvns.ca/blog/2026/05/04/css-colour-palettes/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-05-04 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Julia Evans [computing_cultures] https://jvns.ca/blog/2026/05/04/css-colour-palettes/
@@ -14469,7 +14480,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://jvns.ca/blog/2026/05/02/testing-vue-components-in-the-browser/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-05-02 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Julia Evans [computing_cultures] https://jvns.ca/blog/2026/05/02/testing-vue-components-in-the-browser/
@@ -14482,7 +14493,7 @@ Hello! One of my long term projects on here is figuring out how to write fronten
 Source: URL-only source / 仅网址源
 URL: https://searchengineland.com/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -14492,7 +14503,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://github.blog/changelog/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -14504,7 +14515,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 21:35 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass
@@ -14517,7 +14528,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 21:30 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens
@@ -14529,7 +14540,7 @@ Source: Google Cloud Blog
 Published: 2026-12-18 21:30 UTC
 URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google Cloud Blog [platforms_infrastructure] https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/
@@ -14541,7 +14552,7 @@ Source: Google Cloud Blog
 Published: 2026-12-18 20:30 UTC
 URL: https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google Cloud Blog [platforms_infrastructure] https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/
@@ -14553,7 +14564,7 @@ Source: Google Cloud Blog
 Published: 2026-12-18 20:00 UTC
 URL: https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google Cloud Blog [platforms_infrastructure] https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/
@@ -14565,7 +14576,7 @@ Source: Kubernetes Blog
 Published: 2026-12-18 18:30 UTC
 URL: https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Kubernetes Blog [platforms_infrastructure] https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/
@@ -14577,7 +14588,7 @@ Source: Azure Blog
 Published: 2026-12-18 17:00 UTC
 URL: https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Azure Blog [platforms_infrastructure] https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/
@@ -14589,7 +14600,7 @@ Source: Google Cloud Blog
 Published: 2026-12-18 17:00 UTC
 URL: https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google Cloud Blog [platforms_infrastructure] https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/
@@ -14601,7 +14612,7 @@ Source: Google Cloud Blog
 Published: 2026-12-18 17:00 UTC
 URL: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google Cloud Blog [platforms_infrastructure] https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/
@@ -14613,7 +14624,7 @@ Source: Google Cloud Blog
 Published: 2026-12-18 17:00 UTC
 URL: https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Google Cloud Blog [platforms_infrastructure] https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/
@@ -14625,7 +14636,7 @@ Source: Cloudflare Blog
 Published: 2026-12-18 16:45 UTC
 URL: https://blog.cloudflare.com/bgp-during-rpki-outage/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cloudflare Blog [platforms_infrastructure] https://blog.cloudflare.com/bgp-during-rpki-outage/
@@ -14637,7 +14648,7 @@ Source: GitHub Blog
 Published: 2026-12-18 16:00 UTC
 URL: https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: GitHub Blog [platforms_infrastructure] https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
@@ -14649,7 +14660,7 @@ Source: APNIC Blog
 Published: 2026-12-18 04:41 UTC
 URL: https://blog.apnic.net/2026/12/18/when-does-a-small-gpu-cluster-need-rdma-roce-on-a-single-switch/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: APNIC Blog [platforms_infrastructure] https://blog.apnic.net/2026/12/18/when-does-a-small-gpu-cluster-need-rdma-roce-on-a-single-switch/
@@ -14661,12 +14672,25 @@ Source: APNIC Blog
 Published: 2026-12-18 00:30 UTC
 URL: https://blog.apnic.net/2026/12/18/icann-seeks-candidates-for-nine-leadership-positions-in-2027/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: APNIC Blog [platforms_infrastructure] https://blog.apnic.net/2026/12/18/icann-seeks-candidates-for-nine-leadership-positions-in-2027/
 
 ICANN's Nominating Committee has opened applications for nine leadership positions in 2027.
+
+### Run Android in Vercel Sandbox
+Source: Vercel Blog
+Published: Publication date unknown / 发布日期未知
+URL: https://vercel.com/changelog/run-android-in-vercel-sandbox
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Updated: 2026-12-18 00:00 UTC
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/run-android-in-vercel-sandbox
+
+You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1, so you don’t need an emulator. The image uses screen-relay to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard. It also includes Android Debug Bridge (adb), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal. Each example runs android-up to boot Android and start screen-relay. When the phone is ready, the command prints a viewer link (LIVE_URL) that you can open in Chrome, Edge, or Safari. Keep the link private. It contains an access token that lets anyone with the link view and control the phone. Your apps and files stay on the phone when you restart Android or stop and resume the sandbox. To erase them and start fresh, run android-up --wait --reset inside the sandbox. Learn more about running Android in Vercel Sandbox. Read more
 
 ### Seedance 2.6 now available on AI Gateway
 Source: Vercel Blog
@@ -14674,7 +14698,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway
@@ -14687,7 +14711,7 @@ Published: Publication date unknown / 发布日期未知
 URL: https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests
@@ -14700,32 +14724,19 @@ Published: Publication date unknown / 发布日期未知
 URL: https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts
 
 You can now follow an issue from start to resolution in Vercel Alerts. Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished. Expand Alert Published or Critical Alert Published to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the alert. For example, if you’ve changed Slack channels since an incident, the timeline shows the channel you use today, while the audit log shows the one we targeted at the time. Neither confirms delivery. Instead of filtering your team’s entire audit log, you can now export a CSV for a single alert group. The CSV includes events from the past 90 days, such as when an investigation finished or an alert was resolved. Enterprise team members with access to the alert and audit log permissions can export the CSV using the download icon in the timeline or the Vercel CLI. Learn more about Audit Logs. Read more
 
-### Gemini Helium now available on AI Gateway
-Source: Vercel Blog
-Published: Publication date unknown / 发布日期未知
-URL: https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Updated: 2026-12-18 00:00 UTC
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Vercel Blog [platforms_infrastructure] https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway
-
-Gemini Helium from Google (google/gemini-helium) is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation. Coding and subagents: Suited for targeted edits, bug fixes, UI iteration, and parallel tool calls when a larger reasoning model is more than the task needs. 1M-token multimodal context: Handles text, images, video, and PDFs with tool calling, structured outputs, and Google Search grounding. Five thinking levels: Supports minimal, low, medium, high (default), and xhigh, so you can trade off latency and reasoning depth per request. Use google/gemini-helium as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select google/gemini-helium in the agent. See the coding agents guide for details. Try Gemini Helium in the model playground.
-
 ### How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day
 Source: GitHub Blog
 Published: 2026-12-17 23:34 UTC
 URL: https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: GitHub Blog [platforms_infrastructure] https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
@@ -14737,7 +14748,7 @@ Source: Kubernetes Blog
 Published: 2026-12-17 18:30 UTC
 URL: https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Kubernetes Blog [platforms_infrastructure] https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/
@@ -14749,7 +14760,7 @@ Source: Azure Blog
 Published: 2026-12-17 17:00 UTC
 URL: https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Azure Blog [platforms_infrastructure] https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/
@@ -14761,7 +14772,7 @@ Source: APNIC Blog
 Published: 2026-12-17 04:03 UTC
 URL: https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: APNIC Blog [platforms_infrastructure] https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/
@@ -14773,7 +14784,7 @@ Source: Azure Blog
 Published: 2026-12-16 21:00 UTC
 URL: https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Azure Blog [platforms_infrastructure] https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/
@@ -14785,7 +14796,7 @@ Source: GitHub Blog
 Published: 2026-12-16 17:31 UTC
 URL: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: GitHub Blog [platforms_infrastructure] https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
@@ -14797,7 +14808,7 @@ Source: Cloudflare Blog
 Published: 2026-12-16 14:01 UTC
 URL: https://blog.cloudflare.com/radar-2026-year-in-review/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cloudflare Blog [platforms_infrastructure] https://blog.cloudflare.com/radar-2026-year-in-review/
@@ -14809,7 +14820,7 @@ Source: Cloudflare Blog
 Published: 2026-12-16 14:00 UTC
 URL: https://blog.cloudflare.com/oidc-workers-bindings/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cloudflare Blog [platforms_infrastructure] https://blog.cloudflare.com/oidc-workers-bindings/
@@ -14821,7 +14832,7 @@ Source: Cloudflare Blog
 Published: 2026-12-16 14:00 UTC
 URL: https://blog.cloudflare.com/crawler-waste-freshness/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cloudflare Blog [platforms_infrastructure] https://blog.cloudflare.com/crawler-waste-freshness/
@@ -14833,7 +14844,7 @@ Source: Kubernetes Blog
 Published: 2026-12-16 00:00 UTC
 URL: https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Kubernetes Blog [platforms_infrastructure] https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
@@ -14845,7 +14856,7 @@ Source: APNIC Blog
 Published: 2026-12-15 22:41 UTC
 URL: https://blog.apnic.net/2026/12/16/seventy-as-0-aspa-objects-and-the-networks-behind-them/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: APNIC Blog [platforms_infrastructure] https://blog.apnic.net/2026/12/16/seventy-as-0-aspa-objects-and-the-networks-behind-them/
@@ -14858,7 +14869,7 @@ Published: 2026-12-15 18:05 UTC
 URL: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-15 18:05 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Netflix TechBlog [platforms_infrastructure] https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4
@@ -14871,7 +14882,7 @@ Published: 2026-12-15 18:05 UTC
 URL: https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-15 18:05 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Netflix TechBlog [platforms_infrastructure] https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4
@@ -14883,7 +14894,7 @@ Source: GitHub Blog
 Published: 2026-12-15 16:00 UTC
 URL: https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: GitHub Blog [platforms_infrastructure] https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
@@ -14895,7 +14906,7 @@ Source: APNIC Blog
 Published: 2026-12-15 03:31 UTC
 URL: https://blog.apnic.net/2026/12/15/rootviz-source-code-and-daily-datasets-now-available/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: APNIC Blog [platforms_infrastructure] https://blog.apnic.net/2026/12/15/rootviz-source-code-and-daily-datasets-now-available/
@@ -14907,7 +14918,7 @@ Source: Kubernetes Blog
 Published: 2026-12-15 00:00 UTC
 URL: https://kubernetes.io/blog/2026/12/15/sorona-statement/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Kubernetes Blog [platforms_infrastructure] https://kubernetes.io/blog/2026/12/15/sorona-statement/
@@ -14919,7 +14930,7 @@ Source: Cloudflare Blog
 Published: 2026-12-14 17:16 UTC
 URL: https://blog.cloudflare.com/terms-and-privacy-policy-update/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cloudflare Blog [platforms_infrastructure] https://blog.cloudflare.com/terms-and-privacy-policy-update/
@@ -14931,7 +14942,7 @@ Source: Azure Blog
 Published: 2026-12-14 17:00 UTC
 URL: https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Azure Blog [platforms_infrastructure] https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/
@@ -14943,7 +14954,7 @@ Source: AWS News Blog
 Published: 2026-12-14 16:30 UTC
 URL: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AWS News Blog [platforms_infrastructure] https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
@@ -14955,7 +14966,7 @@ Source: Cloudflare Blog
 Published: 2026-12-14 14:00 UTC
 URL: https://blog.cloudflare.com/programmable-flow-protection-ga/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cloudflare Blog [platforms_infrastructure] https://blog.cloudflare.com/programmable-flow-protection-ga/
@@ -14967,7 +14978,7 @@ Source: APNIC Blog
 Published: 2026-12-14 04:27 UTC
 URL: https://blog.apnic.net/2026/12/14/big-dumb-networking/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: APNIC Blog [platforms_infrastructure] https://blog.apnic.net/2026/12/14/big-dumb-networking/
@@ -14980,7 +14991,7 @@ Published: 2026-12-11 17:01 UTC
 URL: https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-11 17:01 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Netflix TechBlog [platforms_infrastructure] https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4
@@ -14992,7 +15003,7 @@ Source: GitHub Blog
 Published: 2026-12-10 22:01 UTC
 URL: https://blog.github.com/security/update-on-the-may-2026-github-security-incident/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: GitHub Blog [platforms_infrastructure] https://blog.github.com/security/update-on-the-may-2026-github-security-incident/
@@ -15004,7 +15015,7 @@ Source: GitHub Blog
 Published: 2026-12-10 01:36 UTC
 URL: https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: GitHub Blog [platforms_infrastructure] https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/
@@ -15016,7 +15027,7 @@ Source: Azure Blog
 Published: 2026-12-09 18:00 UTC
 URL: https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Azure Blog [platforms_infrastructure] https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/
@@ -15028,7 +15039,7 @@ Source: Kubernetes Blog
 Published: 2026-12-08 18:00 UTC
 URL: https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Kubernetes Blog [platforms_infrastructure] https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
@@ -15041,7 +15052,7 @@ Published: 2026-12-07 17:01 UTC
 URL: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-08 18:21 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Netflix TechBlog [platforms_infrastructure] https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
@@ -15053,7 +15064,7 @@ Source: Azure Blog
 Published: 2026-12-02 17:00 UTC
 URL: https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Azure Blog [platforms_infrastructure] https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
@@ -15065,7 +15076,7 @@ Source: AWS News Blog
 Published: 2026-12-02 16:31 UTC
 URL: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AWS News Blog [platforms_infrastructure] https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
@@ -15077,7 +15088,7 @@ Source: Kubernetes Blog
 Published: 2026-12-01 18:00 UTC
 URL: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Kubernetes Blog [platforms_infrastructure] https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
@@ -15089,7 +15100,7 @@ Source: AWS News Blog
 Published: 2026-12-01 17:52 UTC
 URL: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AWS News Blog [platforms_infrastructure] https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
@@ -15101,7 +15112,7 @@ Source: AWS News Blog
 Published: 2026-12-01 16:32 UTC
 URL: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AWS News Blog [platforms_infrastructure] https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
@@ -15113,7 +15124,7 @@ Source: AWS News Blog
 Published: 2026-12-01 03:30 UTC
 URL: https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AWS News Blog [platforms_infrastructure] https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
@@ -15126,7 +15137,7 @@ Published: 2026-11-30 17:01 UTC
 URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-11-30 18:29 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Netflix TechBlog [platforms_infrastructure] https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4
@@ -15138,7 +15149,7 @@ Source: AWS News Blog
 Published: 2026-11-24 15:39 UTC
 URL: https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/
 Source meta: institutional · primary · R5 · P5 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: AWS News Blog [platforms_infrastructure] https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/
@@ -15151,7 +15162,7 @@ Published: 2026-11-17 17:01 UTC
 URL: https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-11-17 17:01 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Netflix TechBlog [platforms_infrastructure] https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4
@@ -15163,7 +15174,7 @@ Source: Mozilla Hacks
 Published: 2026-08-24 15:32 UTC
 URL: https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mozilla Hacks [platforms_infrastructure] https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl/
@@ -15175,7 +15186,7 @@ Source: Mozilla Hacks
 Published: 2026-06-23 15:29 UTC
 URL: https://hacks.mozilla.org/2026/06/pact-anonymous-credentials-for-the-web/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mozilla Hacks [platforms_infrastructure] https://hacks.mozilla.org/2026/06/pact-anonymous-credentials-for-the-web/
@@ -15187,7 +15198,7 @@ Source: Mozilla Hacks
 Published: 2026-05-21 18:00 UTC
 URL: https://hacks.mozilla.org/2026/05/web-serial-support-in-firefox/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mozilla Hacks [platforms_infrastructure] https://hacks.mozilla.org/2026/05/web-serial-support-in-firefox/
@@ -15199,7 +15210,7 @@ Source: Mozilla Hacks
 Published: 2026-05-07 16:01 UTC
 URL: https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mozilla Hacks [platforms_infrastructure] https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/
@@ -15211,7 +15222,7 @@ Source: Mozilla Hacks
 Published: 2026-05-05 15:49 UTC
 URL: https://hacks.mozilla.org/2026/05/trustworthy-javascript-for-the-open-web/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mozilla Hacks [platforms_infrastructure] https://hacks.mozilla.org/2026/05/trustworthy-javascript-for-the-open-web/
@@ -15223,7 +15234,7 @@ Source: Mozilla Hacks
 Published: 2026-03-25 16:17 UTC
 URL: https://hacks.mozilla.org/2026/03/firefox-developer-edition-and-beta-try-out-mozillas-rpm-package/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Mozilla Hacks [platforms_infrastructure] https://hacks.mozilla.org/2026/03/firefox-developer-edition-and-beta-try-out-mozillas-rpm-package/
@@ -15236,11 +15247,59 @@ In January, we introduced our Nightly package for RPM-based Linux distributions.
 Source: URL-only source / 仅网址源
 URL: https://www.wired.com/category/science/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
 Source homepage / 来源主页
+
+### The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing
+Source: Wired
+Published: 2026-12-19 10:00 UTC
+URL: https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Wired [platform_media] https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/
+
+The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.
+
+### I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like
+Source: Wired
+Published: 2026-12-19 10:00 UTC
+URL: https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Wired [platform_media] https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/
+
+I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.
+
+### Vevor Coupon Codes & Discounts for January 2027
+Source: Wired
+Published: 2026-12-19 06:00 UTC
+URL: https://www.wired.com/story/vevor-promo-code/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Wired [platform_media] https://www.wired.com/story/vevor-promo-code/
+
+Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.
+
+### DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027
+Source: Wired
+Published: 2026-12-19 06:00 UTC
+URL: https://www.wired.com/story/dazn-promo-code/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Wired [platform_media] https://www.wired.com/story/dazn-promo-code/
+
+Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.
 
 ### Linux app support fixes one of the Googlebooks’ biggest problems
 Source: The Verge
@@ -15248,7 +15307,7 @@ Published: 2026-12-18 23:47 UTC
 URL: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 23:47 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Verge [platform_media] https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
@@ -15260,7 +15319,7 @@ Source: Wired
 Published: 2026-12-18 23:41 UTC
 URL: https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Wired [platform_media] https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/
@@ -15273,7 +15332,7 @@ Published: 2026-12-18 23:04 UTC
 URL: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 23:04 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Verge [platform_media] https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
@@ -15286,7 +15345,7 @@ Published: 2026-12-18 22:37 UTC
 URL: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 22:37 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Verge [platform_media] https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
@@ -15298,7 +15357,7 @@ Source: Wired
 Published: 2026-12-18 22:30 UTC
 URL: https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Wired [platform_media] https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/
@@ -15310,7 +15369,7 @@ Source: Garbage Day
 Published: 2026-12-18 19:17 UTC
 URL: https://www.garbageday.email/p/the-internet-isn-t-free-anymore
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Garbage Day [platform_media] https://www.garbageday.email/p/the-internet-isn-t-free-anymore
@@ -15323,24 +15382,12 @@ Published: 2026-12-18 19:01 UTC
 URL: https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 20:18 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Verge [platform_media] https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
 
 Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]
-
-### A Kill Switch for AI Chips Is a Security Nightmare
-Source: Wired
-Published: 2026-12-18 16:00 UTC
-URL: https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Wired [platform_media] https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
-
-The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
 
 ### Amazon’s latest streaming sticks are over 50 percent off right now
 Source: The Verge
@@ -15348,7 +15395,7 @@ Published: 2026-12-18 15:21 UTC
 URL: https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 15:42 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Verge [platform_media] https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
@@ -15361,55 +15408,19 @@ Published: 2026-12-18 15:18 UTC
 URL: https://www.theverge.com/entertainment/1059072/007-first-light-sequel
 Source meta: specialist_media · specialist · R4 · P4 · baseline
 Updated: 2026-12-18 15:22 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Verge [platform_media] https://www.theverge.com/entertainment/1059072/007-first-light-sequel
 
 Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]
 
-### My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off
-Source: Wired
-Published: 2026-12-18 14:34 UTC
-URL: https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Wired [platform_media] https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/
-
-My least favorite chore is no longer a dreaded albatross thanks to this little machine.
-
-### Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting
-Source: Wired
-Published: 2026-12-18 12:00 UTC
-URL: https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Wired [platform_media] https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/
-
-The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.
-
-### The Best Internet and Cell Phone Bundles (2026)
-Source: Wired
-Published: 2026-12-18 11:30 UTC
-URL: https://www.wired.com/story/best-internet-and-cell-phone-bundles/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Wired [platform_media] https://www.wired.com/story/best-internet-and-cell-phone-bundles/
-
-I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.
-
 ### 7 predictions for 2027
 Source: Platformer
 Published: 2026-12-18 01:22 UTC
 URL: https://www.platformer.news/7-predictions-for-2027/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Platformer [platform_media] https://www.platformer.news/7-predictions-for-2027/
@@ -15421,7 +15432,7 @@ Source: Garbage Day
 Published: 2026-12-16 20:18 UTC
 URL: https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Garbage Day [platform_media] https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you
@@ -15433,7 +15444,7 @@ Source: Platformer
 Published: 2026-12-16 01:45 UTC
 URL: https://www.platformer.news/openais-skydive-feels-like-the-future/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Platformer [platform_media] https://www.platformer.news/openais-skydive-feels-like-the-future/
@@ -15445,7 +15456,7 @@ Source: Garbage Day
 Published: 2026-12-14 20:38 UTC
 URL: https://www.garbageday.email/p/the-milwaukee-shooter-got-sent-to-meme-hell
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Garbage Day [platform_media] https://www.garbageday.email/p/the-milwaukee-shooter-got-sent-to-meme-hell
@@ -15457,7 +15468,7 @@ Source: Garbage Day
 Published: 2026-12-11 20:08 UTC
 URL: https://www.garbageday.email/p/making-sense-of-kai-cenat-s-new-amazon-deal
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Garbage Day [platform_media] https://www.garbageday.email/p/making-sense-of-kai-cenat-s-new-amazon-deal
@@ -15469,7 +15480,7 @@ Source: Platformer
 Published: 2026-12-11 01:43 UTC
 URL: https://www.platformer.news/australia-teen-social-media-ban-report/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Platformer [platform_media] https://www.platformer.news/australia-teen-social-media-ban-report/
@@ -15481,7 +15492,7 @@ Source: Garbage Day
 Published: 2026-12-09 20:57 UTC
 URL: https://www.garbageday.email/p/the-stinky-guys-just-lost-their-biggest-sponsor
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Garbage Day [platform_media] https://www.garbageday.email/p/the-stinky-guys-just-lost-their-biggest-sponsor
@@ -15493,7 +15504,7 @@ Source: Garbage Day
 Published: 2026-12-07 20:20 UTC
 URL: https://www.garbageday.email/p/the-chud-backlash-is-coming
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Garbage Day [platform_media] https://www.garbageday.email/p/the-chud-backlash-is-coming
@@ -15505,7 +15516,7 @@ Source: Platformer
 Published: 2026-12-01 01:40 UTC
 URL: https://www.platformer.news/peak-newsletter-substack-beehiiv/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Platformer [platform_media] https://www.platformer.news/peak-newsletter-substack-beehiiv/
@@ -15517,7 +15528,7 @@ Source: Platformer
 Published: 2026-11-24 01:37 UTC
 URL: https://www.platformer.news/jensen-huang-returns-nvidia/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Platformer [platform_media] https://www.platformer.news/jensen-huang-returns-nvidia/
@@ -15529,7 +15540,7 @@ Source: Platformer
 Published: 2026-11-20 01:37 UTC
 URL: https://www.platformer.news/anthropic-goes-public/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Platformer [platform_media] https://www.platformer.news/anthropic-goes-public/
@@ -15542,7 +15553,7 @@ What a protest at the company's headquarters today says about its future — and
 Source: URL-only source / 仅网址源
 URL: https://www.nngroup.com/articles/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -15555,7 +15566,7 @@ Source: Robotics Business Review
 Published: 2026-12-18 20:44 UTC
 URL: https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Robotics Business Review [cybernetics_automation] https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/
@@ -15567,7 +15578,7 @@ Source: IEEE Spectrum Aerospace
 Published: 2026-12-18 15:00 UTC
 URL: https://spectrum.ieee.org/top-military-tech-news-2026
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Aerospace [cybernetics_automation] https://spectrum.ieee.org/top-military-tech-news-2026
@@ -15579,7 +15590,7 @@ Source: Robotics Business Review
 Published: 2026-12-17 19:18 UTC
 URL: https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Robotics Business Review [cybernetics_automation] https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/
@@ -15591,7 +15602,7 @@ Source: Robotics Business Review
 Published: 2026-12-17 16:27 UTC
 URL: https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Robotics Business Review [cybernetics_automation] https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/
@@ -15603,7 +15614,7 @@ Source: Robotics Business Review
 Published: 2026-12-17 15:55 UTC
 URL: https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Robotics Business Review [cybernetics_automation] https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/
@@ -15615,7 +15626,7 @@ Source: Robotics Business Review
 Published: 2026-12-16 23:35 UTC
 URL: https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Robotics Business Review [cybernetics_automation] https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/
@@ -15627,7 +15638,7 @@ Source: Robotics Business Review
 Published: 2026-12-16 20:37 UTC
 URL: https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Robotics Business Review [cybernetics_automation] https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/
@@ -15639,7 +15650,7 @@ Source: IEEE Spectrum Robotics
 Published: 2026-12-16 15:00 UTC
 URL: https://spectrum.ieee.org/ping-pong-humanoid-robot
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/ping-pong-humanoid-robot
@@ -15651,7 +15662,7 @@ Source: IEEE Spectrum Robotics / IEEE Spectrum
 Published: 2026-12-15 09:00 UTC
 URL: https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
 Source meta: IEEE Spectrum Robotics [cybernetics_automation]: specialist_media · specialist · R4 · P4 · baseline | IEEE Spectrum [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
@@ -15664,7 +15675,7 @@ Source: IEEE Spectrum Aerospace
 Published: 2026-12-14 14:00 UTC
 URL: https://spectrum.ieee.org/voyager
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Aerospace [cybernetics_automation] https://spectrum.ieee.org/voyager
@@ -15676,7 +15687,7 @@ Source: IEEE Spectrum Robotics
 Published: 2026-12-11 17:30 UTC
 URL: https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo
@@ -15688,7 +15699,7 @@ Source: IEEE Spectrum Robotics
 Published: 2026-12-08 13:00 UTC
 URL: https://spectrum.ieee.org/russian-data-centers-drone-attacks
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/russian-data-centers-drone-attacks
@@ -15700,7 +15711,7 @@ Source: IEEE Spectrum Aerospace
 Published: 2026-12-07 13:00 UTC
 URL: https://spectrum.ieee.org/iodine-hall-effect-thruster
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Aerospace [cybernetics_automation] https://spectrum.ieee.org/iodine-hall-effect-thruster
@@ -15712,7 +15723,7 @@ Source: IEEE Spectrum Robotics
 Published: 2026-12-05 14:00 UTC
 URL: https://spectrum.ieee.org/robot-sounds
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/robot-sounds
@@ -15724,7 +15735,7 @@ Source: IEEE Spectrum Robotics
 Published: 2026-12-04 17:00 UTC
 URL: https://spectrum.ieee.org/video-friday-general-purpose-robot
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/video-friday-general-purpose-robot
@@ -15736,7 +15747,7 @@ Source: IEEE Spectrum Aerospace
 Published: 2026-12-03 16:00 UTC
 URL: https://spectrum.ieee.org/ai-safety-aviation-lessons
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Aerospace [cybernetics_automation] https://spectrum.ieee.org/ai-safety-aviation-lessons
@@ -15748,7 +15759,7 @@ Source: IEEE Spectrum Aerospace
 Published: 2026-12-03 15:00 UTC
 URL: https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Aerospace [cybernetics_automation] https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding
@@ -15760,7 +15771,7 @@ Source: IEEE Spectrum Aerospace
 Published: 2026-11-26 14:00 UTC
 URL: https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Aerospace [cybernetics_automation] https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl
@@ -15773,7 +15784,7 @@ On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, pic
 Source: URL-only source / 仅网址源
 URL: https://www.sparkfun.com/news
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -15783,18 +15794,54 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://rsgb.org/main/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:28 UTC
+Observed: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
 Source homepage / 来源主页
+
+### A Festive Ring Accelerator for the Holidays
+Source: Hackaday
+Published: 2026-12-19 09:00 UTC
+URL: https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/
+
+The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic …read more
+
+### Trilithon Magi Cluster Is The Adoration of the Raspberry
+Source: Hackaday
+Published: 2026-12-19 06:00 UTC
+URL: https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/
+
+A trilithon is a megalithic structure of three stones– two posts and a lintel, like at Stonehenge. We’re not sure what, exactly that has to do with compute clusters, but …read more
+
+### LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs
+Source: CNX Software
+Published: 2026-12-19 03:53 UTC
+URL: https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/
+Source meta: specialist_media · specialist · R4 · P4 · baseline
+Fetched: 2026-12-19 10:27 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/
+
+LILYGO T-CAN485 C5 is an ESP32-C5 dual-band WiFi 6, BLE, and 802.15.4 board offering CAN Bus and RS485 interfaces, as well as 10/100 Mbps Ethernet through a W5500 SPI chip. The board is specifically based on an ESP32-C5-WROOM-1U module with 16MB flash, 8MB flash, and an IPEX antenna connector, and also comes with a microSD card slot for storage, analog and digital inputs, a QWIIC I2C connector, two buttons, and an RGB LED. It takes 7-24V DC voltage input from a 2-pin terminal block. LILYGO T-CAN485 C5 (Q331-A) specifications: Wireless module – Espressif Systems ESP32-C5-WROOM-1U-N16R8 SoC – ESP32-C5HR8 CPU Single-core 32-bit RISC-V processor @ up to 240 MHz Low-power RISC-V core @ 40 MHz acting as the main processor for power-sensitive applications Memory – 384 KB SRAM on-chip, 8MB PSRAM Storage – 320 KB ROM Wireless Connectivity Dual-band (2.4GHz/5 GHz) 802.11ax WiFi 6, with 802.11b/g/n WiFi 4 standard fallback Bluetooth [...
 
 ### Using Crystallography to See How Light-Sensitive Proteins Work
 Source: Hackaday
 Published: 2026-12-19 03:00 UTC
 URL: https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/
@@ -15806,7 +15853,7 @@ Source: EE Times
 Published: 2026-12-19 01:00 UTC
 URL: https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EE Times [hardware_radio_embedded] https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/
@@ -15818,7 +15865,7 @@ Source: Hackaday
 Published: 2026-12-19 00:00 UTC
 URL: https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/
@@ -15830,7 +15877,7 @@ Source: Adafruit Blog
 Published: 2026-12-18 22:30 UTC
 URL: https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adafruit Blog [hardware_radio_embedded] https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/
@@ -15842,7 +15889,7 @@ Source: Adafruit Blog
 Published: 2026-12-18 22:24 UTC
 URL: https://blog.adafruit.com/2026/12/18/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adafruit Blog [hardware_radio_embedded] https://blog.adafruit.com/2026/12/18/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
@@ -15854,7 +15901,7 @@ Source: Adafruit Blog
 Published: 2026-12-18 22:13 UTC
 URL: https://blog.adafruit.com/2026/12/18/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-18-2/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adafruit Blog [hardware_radio_embedded] https://blog.adafruit.com/2026/12/18/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-18-2/
@@ -15866,7 +15913,7 @@ Source: Adafruit Blog
 Published: 2026-12-18 21:55 UTC
 URL: https://blog.adafruit.com/2026/12/18/8bitdo-made-a-gamecube-style-keyboard-with-magnetic-switches-for-competitive-gamers/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adafruit Blog [hardware_radio_embedded] https://blog.adafruit.com/2026/12/18/8bitdo-made-a-gamecube-style-keyboard-with-magnetic-switches-for-competitive-gamers/
@@ -15878,7 +15925,7 @@ Source: Adafruit Blog
 Published: 2026-12-18 21:50 UTC
 URL: https://blog.adafruit.com/2026/12/18/project-pigeon-a-smart-network-video-recorder/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adafruit Blog [hardware_radio_embedded] https://blog.adafruit.com/2026/12/18/project-pigeon-a-smart-network-video-recorder/
@@ -15890,7 +15937,7 @@ Source: Adafruit Blog
 Published: 2026-12-18 21:43 UTC
 URL: https://blog.adafruit.com/2026/12/18/magic-ornaments-unplugged/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adafruit Blog [hardware_radio_embedded] https://blog.adafruit.com/2026/12/18/magic-ornaments-unplugged/
@@ -15902,7 +15949,7 @@ Source: ServeTheHome
 Published: 2026-12-18 21:00 UTC
 URL: https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ServeTheHome [hardware_radio_embedded] https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/
@@ -15914,7 +15961,7 @@ Source: Hackaday
 Published: 2026-12-18 21:00 UTC
 URL: https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/
@@ -15926,7 +15973,7 @@ Source: EE Times
 Published: 2026-12-18 21:00 UTC
 URL: https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EE Times [hardware_radio_embedded] https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/
@@ -15938,7 +15985,7 @@ Source: Hackaday
 Published: 2026-12-18 19:30 UTC
 URL: https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/
@@ -15950,24 +15997,12 @@ Source: IEEE Spectrum
 Published: 2026-12-18 19:00 UTC
 URL: https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum [hardware_radio_embedded] https://spectrum.ieee.org/wei-jen-lee-renewable-energy
 
 We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma maters National Taiwan University in Taipei; University of Texas, Arlington “You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow. He is an electrical engineering professor at the University of Texas at Arlington, where he chairs the EE department. For almost 30 years, he has been integrating renewable energy into power grids across the United States while modernizing them. Although he didn’t initially pursue the power and energy field because of renewable energy, it became the focus of his research. “Renewable energy gives me an opportunity to make a positive impact on society and the environment,” he says.
-
-### Hackaday Podcast Episode 399: SDRs Aplenty, ESPNow Everywhere, and Random Rants
-Source: Hackaday
-Published: 2026-12-18 18:00 UTC
-URL: https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/
-
-Another all-European episode today, as Elliot is joined by Jenny List for a look at the week in Hackaday. We start off with the story of the week, in which …read more
 
 ### Run Any Inference Engine in Its Own Container with a More Modular Dynamo
 Source: NVIDIA Technical Blog
@@ -15975,7 +16010,7 @@ Published: 2026-12-18 17:00 UTC
 URL: https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 18:54 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NVIDIA Technical Blog [hardware_radio_embedded] https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/
@@ -15987,31 +16022,19 @@ Source: EE Times
 Published: 2026-12-18 16:44 UTC
 URL: https://www.eetimes.com/the-hidden-cost-of-idle-qubits/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EE Times [hardware_radio_embedded] https://www.eetimes.com/the-hidden-cost-of-idle-qubits/
 
 Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times.
 
-### This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud
-Source: Hackaday
-Published: 2026-12-18 15:00 UTC
-URL: https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: Hackaday [hardware_radio_embedded] https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/
-
-If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] …read more
-
 ### Why Tonga Is Betting on Underwater Volcano Power
 Source: IEEE Spectrum
 Published: 2026-12-18 14:00 UTC
 URL: https://spectrum.ieee.org/tonga-offshore-geothermal
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum [hardware_radio_embedded] https://spectrum.ieee.org/tonga-offshore-geothermal
@@ -16023,7 +16046,7 @@ Source: CNX Software
 Published: 2026-12-18 13:00 UTC
 URL: https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/
@@ -16035,7 +16058,7 @@ Source: CNX Software
 Published: 2026-12-18 09:53 UTC
 URL: https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/
@@ -16047,7 +16070,7 @@ Source: Raspberry Pi Blog
 Published: 2026-12-18 09:52 UTC
 URL: https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Raspberry Pi Blog [hardware_radio_embedded] https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/
@@ -16059,7 +16082,7 @@ Source: EE Times
 Published: 2026-12-18 08:45 UTC
 URL: https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EE Times [hardware_radio_embedded] https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/
@@ -16071,7 +16094,7 @@ Source: CNX Software
 Published: 2026-12-18 07:49 UTC
 URL: https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/
@@ -16083,7 +16106,7 @@ Source: ServeTheHome
 Published: 2026-12-18 04:35 UTC
 URL: https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ServeTheHome [hardware_radio_embedded] https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/
@@ -16095,7 +16118,7 @@ Source: CNX Software
 Published: 2026-12-18 04:22 UTC
 URL: https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/
@@ -16107,7 +16130,7 @@ Source: iFixit News
 Published: 2026-12-18 01:40 UTC
 URL: https://www.youtube.com/watch?v=MDp3X5CyMkM
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.youtube.com/watch?v=MDp3X5CyMkM
@@ -16118,7 +16141,7 @@ Source: ARRL News
 Published: 2026-12-17 20:29 UTC
 URL: http://www.arrl.org/news/view/all-states-on-board-for-arrl-america250-grand-finale-december-23-31
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARRL News [hardware_radio_embedded] http://www.arrl.org/news/view/all-states-on-board-for-arrl-america250-grand-finale-december-23-31
@@ -16128,7 +16151,7 @@ Source: EE Times
 Published: 2026-12-17 19:10 UTC
 URL: https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EE Times [hardware_radio_embedded] https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/
@@ -16141,7 +16164,7 @@ Published: 2026-12-17 18:00 UTC
 URL: https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 17:15 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NVIDIA Technical Blog [hardware_radio_embedded] https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/
@@ -16154,7 +16177,7 @@ Published: 2026-12-17 17:39 UTC
 URL: https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 17:39 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NVIDIA Technical Blog [hardware_radio_embedded] https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/
@@ -16167,7 +16190,7 @@ Published: 2026-12-17 17:00 UTC
 URL: https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-16 22:54 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NVIDIA Technical Blog [hardware_radio_embedded] https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/
@@ -16180,7 +16203,7 @@ Published: 2026-12-17 16:00 UTC
 URL: https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 21:44 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NVIDIA Technical Blog [hardware_radio_embedded] https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/
@@ -16193,7 +16216,7 @@ Published: 2026-12-17 16:00 UTC
 URL: https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 00:01 UTC
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: NVIDIA Technical Blog [hardware_radio_embedded] https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/
@@ -16205,7 +16228,7 @@ Source: EE Times
 Published: 2026-12-17 15:30 UTC
 URL: https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/
 Source meta: trade_publication · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: EE Times [hardware_radio_embedded] https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/
@@ -16217,7 +16240,7 @@ Source: Raspberry Pi Blog
 Published: 2026-12-17 13:48 UTC
 URL: https://www.raspberrypi.com/news/powered-by-raspberry-pi-a-distinctive-badge-of-quality/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Raspberry Pi Blog [hardware_radio_embedded] https://www.raspberrypi.com/news/powered-by-raspberry-pi-a-distinctive-badge-of-quality/
@@ -16229,7 +16252,7 @@ Source: SWLing Post
 Published: 2026-12-17 13:30 UTC
 URL: https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SWLing Post [hardware_radio_embedded] https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/
@@ -16241,31 +16264,19 @@ Source: CNX Software
 Published: 2026-12-17 10:20 UTC
 URL: https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/
 
 Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with 2GB or 4GB of LPDDR5 memory, features an 8MB SPI flash for the bootloader, supports eMMC or M.2 NVMe storage, and offers HDMI 2.0 video output, 2.5GbE networking, four USB 3.2/2.0 ports, and two GPIO headers for expansion. ODROID-R1 specifications: SoC – Realtek RTD1501 CPU Quad-core Arm Cortex-A78 (ARMv8.2-A) clocked up to 2.0GHz (or up to 2.3GHz with user overclock setting) GPU – Arm Mali-G310 V5 with support for OpenGLES 3.2, Vulkan 1.1, OpenCL 2.0 VPU Decoder – 4K AV1, H.264/AVC, H.265/HEVC, VP9 Encoder – 4K H.265 and H.264 Simultaneous decoding and encoding supported System Memory – 2GB or 4GB 32-bit LPDDR5 Storage eMMC [...] The post ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5 appeared first on CNX Software - Embedded Systems News.
 
-### AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets
-Source: CNX Software
-Published: 2026-12-17 07:57 UTC
-URL: https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/
-Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: ok
-Attribution: CNX Software [hardware_radio_embedded] https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/
-
-The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC – Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory – 520 KB on-chip SRAM Package – QFN-60 Storage – 4MB Winbond QSPI flash (2MB allocated to flight logs) USB – 8-pin FFC connector for an external [...] The post AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets appeared first on CNX Software - Embedded Systems News.
-
 ### SondeHunter: An Android App for Tracking and Hunting Radiosondes with an RTL-SDR
 Source: RTL-SDR Blog
 Published: 2026-12-17 03:09 UTC
 URL: https://www.rtl-sdr.com/sondehunter-an-android-app-for-tracking-and-hunting-radiosondes-with-an-rtl-sdr/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RTL-SDR Blog [hardware_radio_embedded] https://www.rtl-sdr.com/sondehunter-an-android-app-for-tracking-and-hunting-radiosondes-with-an-rtl-sdr/
@@ -16277,7 +16288,7 @@ Source: ServeTheHome
 Published: 2026-12-17 02:58 UTC
 URL: https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ServeTheHome [hardware_radio_embedded] https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/
@@ -16289,7 +16300,7 @@ Source: RTL-SDR Blog
 Published: 2026-12-17 02:45 UTC
 URL: https://www.rtl-sdr.com/project-norn-volunteer-european-coastal-hosts-wanted-for-an-open-map-of-gnss-jamming-and-spoofing-at-sea/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RTL-SDR Blog [hardware_radio_embedded] https://www.rtl-sdr.com/project-norn-volunteer-european-coastal-hosts-wanted-for-an-open-map-of-gnss-jamming-and-spoofing-at-sea/
@@ -16301,7 +16312,7 @@ Source: RTL-SDR Blog
 Published: 2026-12-17 02:29 UTC
 URL: https://www.rtl-sdr.com/multiscan-for-android-a-multi-vfo-band-scanner-for-rtl-sdr-and-airspy-on-tablets-and-phones/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RTL-SDR Blog [hardware_radio_embedded] https://www.rtl-sdr.com/multiscan-for-android-a-multi-vfo-band-scanner-for-rtl-sdr-and-airspy-on-tablets-and-phones/
@@ -16313,7 +16324,7 @@ Source: RTL-SDR Blog
 Published: 2026-12-17 01:57 UTC
 URL: https://www.rtl-sdr.com/jr-d-receiver-decode-japanese-digital-train-radio-data-and-voice-with-an-rtl-sdr-hackrf-or-airspy/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RTL-SDR Blog [hardware_radio_embedded] https://www.rtl-sdr.com/jr-d-receiver-decode-japanese-digital-train-radio-data-and-voice-with-an-rtl-sdr-hackrf-or-airspy/
@@ -16325,7 +16336,7 @@ Source: RTL-SDR Blog
 Published: 2026-12-17 01:31 UTC
 URL: https://www.rtl-sdr.com/flipper-one-update-built-in-wi-fi-chip-turned-into-an-sdr-with-birriasdr/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RTL-SDR Blog [hardware_radio_embedded] https://www.rtl-sdr.com/flipper-one-update-built-in-wi-fi-chip-turned-into-an-sdr-with-birriasdr/
@@ -16337,7 +16348,7 @@ Source: ARRL News
 Published: 2026-12-16 20:59 UTC
 URL: http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARRL News [hardware_radio_embedded] http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended
@@ -16349,7 +16360,7 @@ Source: ARRL News
 Published: 2026-12-16 19:48 UTC
 URL: http://www.arrl.org/news/view/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARRL News [hardware_radio_embedded] http://www.arrl.org/news/view/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz
@@ -16359,7 +16370,7 @@ Source: IEEE Spectrum
 Published: 2026-12-16 19:00 UTC
 URL: https://spectrum.ieee.org/2026-ieee-future-tech-explorers
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum [hardware_radio_embedded] https://spectrum.ieee.org/2026-ieee-future-tech-explorers
@@ -16371,7 +16382,7 @@ Source: ARRL News
 Published: 2026-12-16 18:42 UTC
 URL: http://www.arrl.org/news/view/fcc-cites-pennsylvania-man-for-interference-to-emergency-services
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARRL News [hardware_radio_embedded] http://www.arrl.org/news/view/fcc-cites-pennsylvania-man-for-interference-to-emergency-services
@@ -16383,7 +16394,7 @@ Source: RTL-SDR Blog
 Published: 2026-12-16 04:28 UTC
 URL: https://www.rtl-sdr.com/cold-case-seti-re-checking-signals-discarded-by-breakthrough-listen-and-cataloging-the-interference/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: RTL-SDR Blog [hardware_radio_embedded] https://www.rtl-sdr.com/cold-case-seti-re-checking-signals-discarded-by-breakthrough-listen-and-cataloging-the-interference/
@@ -16395,7 +16406,7 @@ Source: SWLing Post
 Published: 2026-12-15 23:49 UTC
 URL: https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-1-0-b-26-music-on-shortwave-version-2-0/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SWLing Post [hardware_radio_embedded] https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-1-0-b-26-music-on-shortwave-version-2-0/
@@ -16407,7 +16418,7 @@ Source: ServeTheHome
 Published: 2026-12-15 23:00 UTC
 URL: https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ServeTheHome [hardware_radio_embedded] https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/
@@ -16419,7 +16430,7 @@ Source: SWLing Post
 Published: 2026-12-15 17:16 UTC
 URL: https://swling.com/blog/2026/12/digital-radio-mondiale-a-free-windows-receiver-application-from-newglee/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SWLing Post [hardware_radio_embedded] https://swling.com/blog/2026/12/digital-radio-mondiale-a-free-windows-receiver-application-from-newglee/
@@ -16431,7 +16442,7 @@ Source: IEEE Spectrum Robotics / IEEE Spectrum
 Published: 2026-12-15 09:00 UTC
 URL: https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
 Source meta: IEEE Spectrum Robotics [cybernetics_automation]: specialist_media · specialist · R4 · P4 · baseline | IEEE Spectrum [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum Robotics [cybernetics_automation] https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
@@ -16444,7 +16455,7 @@ Source: SWLing Post
 Published: 2026-12-15 04:00 UTC
 URL: https://swling.com/blog/2026/12/keep-warm-with-a-kzoo/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SWLing Post [hardware_radio_embedded] https://swling.com/blog/2026/12/keep-warm-with-a-kzoo/
@@ -16456,7 +16467,7 @@ Source: iFixit News
 Published: 2026-12-15 01:10 UTC
 URL: https://www.youtube.com/watch?v=XNUdgJ55X6I
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.youtube.com/watch?v=XNUdgJ55X6I
@@ -16467,7 +16478,7 @@ Source: iFixit News
 Published: 2026-12-15 00:52 UTC
 URL: https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all
@@ -16480,7 +16491,7 @@ Source: ServeTheHome
 Published: 2026-12-14 23:16 UTC
 URL: https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ServeTheHome [hardware_radio_embedded] https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/
@@ -16492,7 +16503,7 @@ Source: ARRL News
 Published: 2026-12-14 19:15 UTC
 URL: http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARRL News [hardware_radio_embedded] http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays
@@ -16504,7 +16515,7 @@ Source: IEEE Spectrum
 Published: 2026-12-14 19:00 UTC
 URL: https://spectrum.ieee.org/tryengineering-at-20
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum [hardware_radio_embedded] https://spectrum.ieee.org/tryengineering-at-20
@@ -16516,7 +16527,7 @@ Source: Raspberry Pi Blog
 Published: 2026-12-14 17:31 UTC
 URL: https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Raspberry Pi Blog [hardware_radio_embedded] https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/
@@ -16528,7 +16539,7 @@ Source: ServeTheHome
 Published: 2026-12-13 21:42 UTC
 URL: https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ServeTheHome [hardware_radio_embedded] https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/
@@ -16540,7 +16551,7 @@ Source: SWLing Post
 Published: 2026-12-13 13:01 UTC
 URL: https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SWLing Post [hardware_radio_embedded] https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/
@@ -16552,7 +16563,7 @@ Source: SWLing Post
 Published: 2026-12-13 12:52 UTC
 URL: https://swling.com/blog/2026/12/trans-world-radio-bonaire-then-and-now/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SWLing Post [hardware_radio_embedded] https://swling.com/blog/2026/12/trans-world-radio-bonaire-then-and-now/
@@ -16564,7 +16575,7 @@ Source: ARRL News
 Published: 2026-12-11 19:26 UTC
 URL: http://www.arrl.org/news/view/the-arrl-solar-update-52
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: ARRL News [hardware_radio_embedded] http://www.arrl.org/news/view/the-arrl-solar-update-52
@@ -16576,7 +16587,7 @@ Source: IEEE Spectrum
 Published: 2026-12-11 19:00 UTC
 URL: https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: IEEE Spectrum [hardware_radio_embedded] https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
@@ -16588,7 +16599,7 @@ Source: Raspberry Pi Blog
 Published: 2026-12-11 08:50 UTC
 URL: https://www.raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Raspberry Pi Blog [hardware_radio_embedded] https://www.raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes/
@@ -16600,7 +16611,7 @@ Source: iFixit News
 Published: 2026-12-10 22:43 UTC
 URL: https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up
@@ -16613,7 +16624,7 @@ Source: iFixit News
 Published: 2026-12-10 21:44 UTC
 URL: https://www.youtube.com/watch?v=p6FGqIQe8BI
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.youtube.com/watch?v=p6FGqIQe8BI
@@ -16624,7 +16635,7 @@ Source: iFixit News
 Published: 2026-12-10 13:30 UTC
 URL: https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff
@@ -16637,7 +16648,7 @@ Source: Raspberry Pi Blog
 Published: 2026-12-09 12:42 UTC
 URL: https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Raspberry Pi Blog [hardware_radio_embedded] https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/
@@ -16649,7 +16660,7 @@ Source: Raspberry Pi Blog
 Published: 2026-12-07 04:17 UTC
 URL: https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:28 UTC
+Fetched: 2026-12-19 10:27 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Raspberry Pi Blog [hardware_radio_embedded] https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/
@@ -16662,7 +16673,7 @@ We’re releasing a preview of suspend to RAM for some Raspberry Pi 5 models and
 Source: URL-only source / 仅网址源
 URL: https://www.eham.net/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16672,7 +16683,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hamradiocrashcourse.com/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16682,7 +16693,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.oarc.uk/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16692,7 +16703,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://rsgb.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16702,7 +16713,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.arrl.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16712,7 +16723,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cept.org/ecc/topics/amateur-radio
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16722,7 +16733,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.cept.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16732,7 +16743,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.darc.de/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16742,7 +16753,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.bundesnetzagentur.de/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16752,7 +16763,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://rsgb.org/main/clubs-training/training/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16762,7 +16773,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.ofcom.org.uk/spectrum/radio-equipment/amateur-radio
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16772,7 +16783,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.soumu.go.jp/english/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16782,7 +16793,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.jarl.org/English/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16792,7 +16803,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://exam.ham.upall.cn/?t=e
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16802,7 +16813,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://exam.ham.upall.cn/?t=g
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16812,7 +16823,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://exam.ham.upall.cn/?t=t
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16822,7 +16833,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.arrl.org/licensing-education-training
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16832,7 +16843,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16842,7 +16853,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://exam.ham.upall.cn/?t=c_2025
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16852,7 +16863,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ham-exam.iots.vip
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16862,7 +16873,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://exam.ham.upall.cn/?t=b_2025
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16872,7 +16883,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://exam.ham.upall.cn/?t=a_2025
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16882,7 +16893,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.crac.org.cn/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16892,7 +16903,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.miit.gov.cn/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16902,7 +16913,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://winlink.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16912,7 +16923,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.tapr.org/ax25.html
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16922,7 +16933,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://aprs.fi/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16932,7 +16943,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.psk31.com/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16942,7 +16953,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.wsprnet.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16952,7 +16963,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://wsjt.sourceforge.io/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16962,7 +16973,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://lotw.arrl.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16974,7 +16985,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://freedv.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16984,7 +16995,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.dmr-marc.net/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -16994,7 +17005,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ham.c5r.app
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17004,7 +17015,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://chirpmyradio.com/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17014,7 +17025,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.w1hkj.com/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17024,7 +17035,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://forum.pistar.uk/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17034,7 +17045,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.pistar.uk/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17044,7 +17055,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://dudestar.gw8szl.co.uk/Droidstar/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17054,7 +17065,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://pizzanbeer.net/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17064,7 +17075,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://github.com/nostar/DroidStar
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17074,7 +17085,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ham.c5r.app/maidenhead-grid
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17084,7 +17095,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://github.com/g4klx/MMDVM
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17094,7 +17105,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://dvswitch.groups.io/g/main/wiki
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17104,7 +17115,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://hamvoip.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17114,7 +17125,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.allstarlink.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17124,7 +17135,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.irlp.net/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17134,7 +17145,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.echolink.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17144,7 +17155,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://systemfusion.yaesu.com/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17154,7 +17165,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.dstar.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17164,7 +17175,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://tgif.network/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17174,7 +17185,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://brandmeister.network/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17184,7 +17195,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.magicbug.co.uk/cloudlog/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17194,7 +17205,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://radioid.net
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17204,7 +17215,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.qrz.com
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17216,7 +17227,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://satnogs.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17226,7 +17237,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://amsat-dl.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17236,7 +17247,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.amsat.org/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17246,7 +17257,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://issdetector.com/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17256,7 +17267,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://gosoftworks.com/apps/gosatwatch/users-guide/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17266,7 +17277,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.amsat.org/status/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17276,7 +17287,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://celestrak.org/NORAD/elements/supplemental/
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17288,7 +17299,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.lawfaremedia.org/topic/cybersecurity
 Source meta: specialist_media · specialist · R4 · P5 · baseline
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -17298,7 +17309,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.techpolicy.press/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: empty_feed
 
@@ -17310,7 +17321,7 @@ Published: 2026-12-18 22:03 UTC
 URL: https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-18 22:04 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Schneier on Security [technology_politics] https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html
@@ -17322,7 +17333,7 @@ Source: Electronic Frontier Foundation
 Published: 2026-12-18 20:11 UTC
 URL: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Electronic Frontier Foundation [technology_politics] https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
@@ -17334,7 +17345,7 @@ Source: 404 Media
 Published: 2026-12-18 19:57 UTC
 URL: https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: 404 Media [technology_politics] https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
@@ -17346,7 +17357,7 @@ Source: 404 Media
 Published: 2026-12-18 17:50 UTC
 URL: https://www.404media.co/behind-the-blog-internet-road-rage/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: 404 Media [technology_politics] https://www.404media.co/behind-the-blog-internet-road-rage/
@@ -17358,7 +17369,7 @@ Source: Electronic Frontier Foundation
 Published: 2026-12-18 16:46 UTC
 URL: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Electronic Frontier Foundation [technology_politics] https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
@@ -17370,7 +17381,7 @@ Source: 404 Media
 Published: 2026-12-18 14:41 UTC
 URL: https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: 404 Media [technology_politics] https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
@@ -17383,7 +17394,7 @@ Published: 2026-12-18 12:01 UTC
 URL: https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-18 12:02 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Schneier on Security [technology_politics] https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html
@@ -17395,7 +17406,7 @@ Source: Electronic Frontier Foundation
 Published: 2026-12-17 21:52 UTC
 URL: https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Electronic Frontier Foundation [technology_politics] https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search
@@ -17407,7 +17418,7 @@ Source: 404 Media
 Published: 2026-12-17 17:58 UTC
 URL: https://www.404media.co/christmas-story-astronomical-objects-study/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: 404 Media [technology_politics] https://www.404media.co/christmas-story-astronomical-objects-study/
@@ -17419,7 +17430,7 @@ Source: 404 Media
 Published: 2026-12-17 17:29 UTC
 URL: https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: 404 Media [technology_politics] https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/
@@ -17431,7 +17442,7 @@ Source: 404 Media
 Published: 2026-12-17 16:13 UTC
 URL: https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: 404 Media [technology_politics] https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
@@ -17443,7 +17454,7 @@ Source: Electronic Frontier Foundation
 Published: 2026-12-17 14:36 UTC
 URL: https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Electronic Frontier Foundation [technology_politics] https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition
@@ -17455,7 +17466,7 @@ Source: The Markup
 Published: 2026-12-17 13:00 UTC
 URL: https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Markup [technology_politics] https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law
@@ -17467,7 +17478,7 @@ Source: The Markup
 Published: 2026-12-17 13:00 UTC
 URL: https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Markup [technology_politics] https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded
@@ -17480,7 +17491,7 @@ Published: 2026-12-17 12:06 UTC
 URL: https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-17 19:07 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Schneier on Security [technology_politics] https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html
@@ -17492,7 +17503,7 @@ Source: Rest of World
 Published: 2026-12-17 11:00 UTC
 URL: https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -17505,7 +17516,7 @@ Source: Electronic Frontier Foundation
 Published: 2026-12-17 08:00 UTC
 URL: https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Electronic Frontier Foundation [technology_politics] https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires
@@ -17517,7 +17528,7 @@ Source: Electronic Frontier Foundation
 Published: 2026-12-16 20:20 UTC
 URL: https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Electronic Frontier Foundation [technology_politics] https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer
@@ -17530,7 +17541,7 @@ Published: 2026-12-16 12:02 UTC
 URL: https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-16 12:03 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Schneier on Security [technology_politics] https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html
@@ -17542,7 +17553,7 @@ Source: Krebs on Security
 Published: 2026-12-16 03:00 UTC
 URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Krebs on Security [technology_politics] https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
@@ -17555,7 +17566,7 @@ Published: 2026-12-15 12:03 UTC
 URL: https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-15 12:04 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Schneier on Security [technology_politics] https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html
@@ -17567,7 +17578,7 @@ Source: Access Now
 Published: 2026-12-15 09:00 UTC
 URL: https://www.accessnow.org/publication/frontiers-of-privacy-part-1/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Access Now [technology_politics] https://www.accessnow.org/publication/frontiers-of-privacy-part-1/
@@ -17579,7 +17590,7 @@ Source: Access Now
 Published: 2026-12-15 09:00 UTC
 URL: https://www.accessnow.org/frontiers-of-privacy-unpacking-ai-and-privacy/?pk_campaign=feed&pk_kwd=frontiers-of-privacy-unpacking-ai-and-privacy
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Access Now [technology_politics] https://www.accessnow.org/frontiers-of-privacy-unpacking-ai-and-privacy/?pk_campaign=feed&pk_kwd=frontiers-of-privacy-unpacking-ai-and-privacy
@@ -17592,7 +17603,7 @@ Published: 2026-12-14 17:09 UTC
 URL: https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html
 Source meta: specialist_media · specialist · R5 · P5 · baseline
 Updated: 2026-12-14 17:10 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Schneier on Security [technology_politics] https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html
@@ -17604,7 +17615,7 @@ Source: Rest of World
 Published: 2026-12-14 11:00 UTC
 URL: https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -17617,7 +17628,7 @@ Source: Access Now
 Published: 2026-12-14 09:00 UTC
 URL: https://www.accessnow.org/digital-security-helpline-protects-journalists/?pk_campaign=feed&pk_kwd=digital-security-helpline-protects-journalists
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Access Now [technology_politics] https://www.accessnow.org/digital-security-helpline-protects-journalists/?pk_campaign=feed&pk_kwd=digital-security-helpline-protects-journalists
@@ -17629,7 +17640,7 @@ Source: Krebs on Security
 Published: 2026-12-11 13:07 UTC
 URL: https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Krebs on Security [technology_politics] https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
@@ -17641,7 +17652,7 @@ Source: Rest of World
 Published: 2026-12-10 11:00 UTC
 URL: https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -17654,7 +17665,7 @@ Source: Access Now
 Published: 2026-12-10 09:12 UTC
 URL: https://www.accessnow.org/publication/livestreaming-genocide/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Access Now [technology_politics] https://www.accessnow.org/publication/livestreaming-genocide/
@@ -17666,7 +17677,7 @@ Source: Access Now
 Published: 2026-12-10 09:00 UTC
 URL: https://www.accessnow.org/livestreaming-genocide-in-gaza/?pk_campaign=feed&pk_kwd=livestreaming-genocide-in-gaza
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Access Now [technology_politics] https://www.accessnow.org/livestreaming-genocide-in-gaza/?pk_campaign=feed&pk_kwd=livestreaming-genocide-in-gaza
@@ -17678,7 +17689,7 @@ Source: Access Now
 Published: 2026-12-10 09:00 UTC
 URL: https://www.accessnow.org/press-release/livestreaming-genocide-new-report-gaza/
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Access Now [technology_politics] https://www.accessnow.org/press-release/livestreaming-genocide-new-report-gaza/
@@ -17690,7 +17701,7 @@ Source: Krebs on Security
 Published: 2026-12-09 00:42 UTC
 URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Krebs on Security [technology_politics] https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
@@ -17702,7 +17713,7 @@ Source: Rest of World
 Published: 2026-12-07 11:00 UTC
 URL: https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -17715,7 +17726,7 @@ Source: Rest of World
 Published: 2026-12-04 11:00 UTC
 URL: https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -17728,7 +17739,7 @@ Source: Rest of World
 Published: 2026-12-03 11:00 UTC
 URL: https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
 Source meta: Rest of World [civilizational_critique]: specialist_media · specialist · R4 · P4 · baseline | Rest of World [technology_politics]: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：以非西方技术经验补充文明批评。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。 | status: reviewed; checked: 2026-10-30; scope: 技术对非西方社会的影响与实地报道; identity: 官方定位为关注技术与社会的非营利新闻出版机构。; reliability: R4：公开编辑独立、利益冲突、匿名消息源与更正规则；保留现有评分。; professional_value: P4：技术权力、劳动和平台治理报道直接支持该分类。; evidence: ['https://restofworld.org/about/', 'https://restofworld.org/about/ethics-editorial-policies/']; limitations: 报道视角不等于全面地域代表性；个别匿名信源仍需交叉核验。; access: 保留已有公开 RSS，仅取 feed 返回内容。
 Fetch status: ok
 Attribution: Rest of World [civilizational_critique] https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
@@ -17741,7 +17752,7 @@ Source: Krebs on Security
 Published: 2026-12-02 15:17 UTC
 URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Krebs on Security [technology_politics] https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
@@ -17753,7 +17764,7 @@ Source: Krebs on Security
 Published: 2026-11-21 00:36 UTC
 URL: https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Krebs on Security [technology_politics] https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
@@ -17765,7 +17776,7 @@ Source: Krebs on Security
 Published: 2026-11-18 02:52 UTC
 URL: https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/
 Source meta: specialist_media · specialist · R5 · P5 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Krebs on Security [technology_politics] https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/
@@ -17777,7 +17788,7 @@ Source: The Markup
 Published: 2026-10-15 08:30 UTC
 URL: https://themarkup.org/privacy/2026/10/15/mychart-health-data-opt-out-epic-notary-hipaa
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Markup [technology_politics] https://themarkup.org/privacy/2026/10/15/mychart-health-data-opt-out-epic-notary-hipaa
@@ -17789,7 +17800,7 @@ Source: The Markup
 Published: 2026-10-15 08:30 UTC
 URL: https://themarkup.org/privacy/2026/10/15/tips-how-to-opt-out-of-data-sharing
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Markup [technology_politics] https://themarkup.org/privacy/2026/10/15/tips-how-to-opt-out-of-data-sharing
@@ -17801,7 +17812,7 @@ Source: The Markup
 Published: 2026-10-14 12:00 UTC
 URL: https://themarkup.org/privacy/2026/10/14/worlds-largest-health-appointment-platform-dumps-its-web-trackers-after-markup-investigation
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Markup [technology_politics] https://themarkup.org/privacy/2026/10/14/worlds-largest-health-appointment-platform-dumps-its-web-trackers-after-markup-investigation
@@ -17813,7 +17824,7 @@ Source: The Markup
 Published: 2026-10-10 12:00 UTC
 URL: https://themarkup.org/hello-world/2026/10/10/election-ai-resilience
 Source meta: specialist_media · specialist · R4 · P4 · baseline
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Markup [technology_politics] https://themarkup.org/hello-world/2026/10/10/election-ai-resilience
@@ -17826,7 +17837,7 @@ A conversation with political scientist Thessalia Merivaki
 Source: URL-only source / 仅网址源
 URL: https://www.nytimes.com/wirecutter/outdoors/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -17836,7 +17847,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://blademag.com/knife-news
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -17846,7 +17857,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.gearpatrol.com/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -17856,7 +17867,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.fieldmag.com/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -17866,7 +17877,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.outdoorgearlab.com/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -17877,7 +17888,7 @@ Source: SectionHiker
 Published: 2026-12-18 18:39 UTC
 URL: https://sectionhiker.com/ultralight-bivy-sacks-for-tarp-and-cowboy-camping/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SectionHiker [field_gear] https://sectionhiker.com/ultralight-bivy-sacks-for-tarp-and-cowboy-camping/
@@ -17889,7 +17900,7 @@ Source: Bikepacking.com
 Published: 2026-12-18 15:19 UTC
 URL: https://bikepacking.com/news/friday-debrief-252/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bikepacking.com [field_gear] https://bikepacking.com/news/friday-debrief-252/
@@ -17901,7 +17912,7 @@ Source: KnifeNews
 Published: 2026-12-18 14:04 UTC
 URL: https://knifenews.com/shop-talk-dry-creek-forge-goes-from-ford-to-ferrari/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: KnifeNews [field_gear] https://knifenews.com/shop-talk-dry-creek-forge-goes-from-ford-to-ferrari/
@@ -17913,7 +17924,7 @@ Source: Bikepacking.com
 Published: 2026-12-18 14:01 UTC
 URL: https://bikepacking.com/news/2027-cotic-flare-pre-order/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bikepacking.com [field_gear] https://bikepacking.com/news/2027-cotic-flare-pre-order/
@@ -17925,7 +17936,7 @@ Source: Bikepacking.com
 Published: 2026-12-18 13:44 UTC
 URL: https://bikepacking.com/news/readers-rig-fabios-8bar-mitte-steel-v3/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bikepacking.com [field_gear] https://bikepacking.com/news/readers-rig-fabios-8bar-mitte-steel-v3/
@@ -17937,7 +17948,7 @@ Source: Bikepacking.com
 Published: 2026-12-18 12:26 UTC
 URL: https://bikepacking.com/plog/inside-sufur-cycles/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bikepacking.com [field_gear] https://bikepacking.com/plog/inside-sufur-cycles/
@@ -17949,7 +17960,7 @@ Source: KnifeNews
 Published: 2026-12-17 20:41 UTC
 URL: https://knifenews.com/zero-tolerance-goes-for-the-rose-gold-with-latest-fss-piece/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: KnifeNews [field_gear] https://knifenews.com/zero-tolerance-goes-for-the-rose-gold-with-latest-fss-piece/
@@ -17961,7 +17972,7 @@ Source: Bikepacking.com
 Published: 2026-12-17 16:38 UTC
 URL: https://bikepacking.com/news/fix-things-fix-yourself-video/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bikepacking.com [field_gear] https://bikepacking.com/news/fix-things-fix-yourself-video/
@@ -17973,7 +17984,7 @@ Source: Bikepacking.com
 Published: 2026-12-17 14:05 UTC
 URL: https://bikepacking.com/bikes/alonukis-ti-midtail-intro/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Bikepacking.com [field_gear] https://bikepacking.com/bikes/alonukis-ti-midtail-intro/
@@ -17985,7 +17996,7 @@ Source: SectionHiker
 Published: 2026-12-17 06:18 UTC
 URL: https://sectionhiker.com/six-moon-designs-lunar-orbiter-tent-review/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: SectionHiker [field_gear] https://sectionhiker.com/six-moon-designs-lunar-orbiter-tent-review/
@@ -17997,7 +18008,7 @@ Source: Backpacking Light
 Published: 2026-12-17 04:08 UTC
 URL: https://backpackinglight.com/podcast-episode-152-performance/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Backpacking Light [field_gear] https://backpackinglight.com/podcast-episode-152-performance/
@@ -18009,7 +18020,7 @@ Source: KnifeNews
 Published: 2026-12-15 20:32 UTC
 URL: https://knifenews.com/santa-gives-buck-fans-a-drop-point-for-christmas/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: KnifeNews [field_gear] https://knifenews.com/santa-gives-buck-fans-a-drop-point-for-christmas/
@@ -18021,7 +18032,7 @@ Source: Backpacking Light
 Published: 2026-12-13 14:00 UTC
 URL: https://backpackinglight.com/winter-backpacking/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Backpacking Light [field_gear] https://backpackinglight.com/winter-backpacking/
@@ -18033,7 +18044,7 @@ Source: Adventure Journal
 Published: 2026-12-12 09:00 UTC
 URL: https://www.adventure-journal.com/intro-43/
 Source meta: specialist_media · specialist · R4 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adventure Journal [field_gear] https://www.adventure-journal.com/intro-43/
@@ -18045,7 +18056,7 @@ Source: Adventure Journal
 Published: 2026-12-12 08:50 UTC
 URL: https://www.adventure-journal.com/arts-sciences-43/
 Source meta: specialist_media · specialist · R4 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adventure Journal [field_gear] https://www.adventure-journal.com/arts-sciences-43/
@@ -18057,7 +18068,7 @@ Source: Adventure Journal
 Published: 2026-12-12 08:40 UTC
 URL: https://www.adventure-journal.com/recommended-reading-43/
 Source meta: specialist_media · specialist · R4 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adventure Journal [field_gear] https://www.adventure-journal.com/recommended-reading-43/
@@ -18069,7 +18080,7 @@ Source: Adventure Journal
 Published: 2026-12-12 08:30 UTC
 URL: https://www.adventure-journal.com/falling-into-powder/
 Source meta: specialist_media · specialist · R4 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adventure Journal [field_gear] https://www.adventure-journal.com/falling-into-powder/
@@ -18081,7 +18092,7 @@ Source: Adventure Journal
 Published: 2026-12-12 08:20 UTC
 URL: https://www.adventure-journal.com/marching-with-the-caterpillars/
 Source meta: specialist_media · specialist · R4 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adventure Journal [field_gear] https://www.adventure-journal.com/marching-with-the-caterpillars/
@@ -18093,7 +18104,7 @@ Source: Adventure Journal
 Published: 2026-12-12 08:10 UTC
 URL: https://www.adventure-journal.com/how-to-spot-a-snow-leopard/
 Source meta: specialist_media · specialist · R4 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Adventure Journal [field_gear] https://www.adventure-journal.com/how-to-spot-a-snow-leopard/
@@ -18105,7 +18116,7 @@ Source: KnifeNews
 Published: 2026-12-11 12:00 UTC
 URL: https://knifenews.com/bamba-forge-shows-off-skills-with-take-on-an-american-classic/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: KnifeNews [field_gear] https://knifenews.com/bamba-forge-shows-off-skills-with-take-on-an-american-classic/
@@ -18117,7 +18128,7 @@ Source: KnifeNews
 Published: 2026-12-10 01:50 UTC
 URL: https://knifenews.com/bestech-bharucha-ika-is-decked-out-with-premium-features/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: KnifeNews [field_gear] https://knifenews.com/bestech-bharucha-ika-is-decked-out-with-premium-features/
@@ -18129,7 +18140,7 @@ Source: KnifeNews
 Published: 2026-12-07 20:18 UTC
 URL: https://knifenews.com/boker-plays-the-mechanical-claw-game/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: KnifeNews [field_gear] https://knifenews.com/boker-plays-the-mechanical-claw-game/
@@ -18141,7 +18152,7 @@ Source: Backpacking Light
 Published: 2026-11-24 16:00 UTC
 URL: https://backpackinglight.com/gear-guide-ultralight-backpacking-small-startup-cottage-brands/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Backpacking Light [field_gear] https://backpackinglight.com/gear-guide-ultralight-backpacking-small-startup-cottage-brands/
@@ -18153,7 +18164,7 @@ Source: Backpacking Light
 Published: 2026-11-18 16:00 UTC
 URL: https://backpackinglight.com/satellite-messaging-market-report/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Backpacking Light [field_gear] https://backpackinglight.com/satellite-messaging-market-report/
@@ -18165,7 +18176,7 @@ Source: Backpacking Light
 Published: 2026-11-16 13:00 UTC
 URL: https://backpackinglight.com/podcast-episode-151-simplicity/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Backpacking Light [field_gear] https://backpackinglight.com/podcast-episode-151-simplicity/
@@ -18177,7 +18188,7 @@ Source: Backpacking Light
 Published: 2026-11-12 16:00 UTC
 URL: https://backpackinglight.com/rei/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Backpacking Light [field_gear] https://backpackinglight.com/rei/
@@ -18190,7 +18201,7 @@ Finding lightweight backpacking gear in REI’s vast catalog requires more ingen
 Source: URL-only source / 仅网址源
 URL: https://www.bestdamnedc.com/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -18201,7 +18212,7 @@ Source: Carryology
 Published: 2026-12-15 21:36 UTC
 URL: https://www.carryology.com/projects/carry-collaborations/unbound-merino-x-carryology-meili-travel-hoodie-2/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Carryology [everyday_carry] https://www.carryology.com/projects/carry-collaborations/unbound-merino-x-carryology-meili-travel-hoodie-2/
@@ -18213,7 +18224,7 @@ Source: Carryology
 Published: 2026-12-08 06:27 UTC
 URL: https://www.carryology.com/projects/carry-collaborations/miir-x-carryology-special-edition-titanium-camp-cup/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Carryology [everyday_carry] https://www.carryology.com/projects/carry-collaborations/miir-x-carryology-special-edition-titanium-camp-cup/
@@ -18225,7 +18236,7 @@ Source: Carryology
 Published: 2026-12-07 10:46 UTC
 URL: https://www.carryology.com/liking/the-case-for-blending-merino/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Carryology [everyday_carry] https://www.carryology.com/liking/the-case-for-blending-merino/
@@ -18237,7 +18248,7 @@ Source: Carryology
 Published: 2026-12-02 12:18 UTC
 URL: https://www.carryology.com/liking/scouted-november-2026s-most-interesting-carry/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Carryology [everyday_carry] https://www.carryology.com/liking/scouted-november-2026s-most-interesting-carry/
@@ -18249,7 +18260,7 @@ Source: Carryology
 Published: 2026-11-26 10:25 UTC
 URL: https://www.carryology.com/insights/how-insulated-drinkware-actually-works/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Carryology [everyday_carry] https://www.carryology.com/insights/how-insulated-drinkware-actually-works/
@@ -18261,7 +18272,7 @@ Source: Carryology
 Published: 2026-11-24 10:19 UTC
 URL: https://www.carryology.com/liking/brands/how-four-ukrainian-brands-keep-building-under-fire/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Carryology [everyday_carry] https://www.carryology.com/liking/brands/how-four-ukrainian-brands-keep-building-under-fire/
@@ -18273,7 +18284,7 @@ Source: Everyday Carry
 Published: 2025-09-22 19:00 UTC
 URL: https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-ruben-b-caeiro/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Everyday Carry [everyday_carry] https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-ruben-b-caeiro/
@@ -18285,7 +18296,7 @@ Source: Everyday Carry
 Published: 2025-09-20 17:06 UTC
 URL: https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-stephen/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Everyday Carry [everyday_carry] https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-stephen/
@@ -18297,7 +18308,7 @@ Source: Everyday Carry
 Published: 2025-09-18 16:49 UTC
 URL: https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-kamren/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Everyday Carry [everyday_carry] https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-kamren/
@@ -18309,7 +18320,7 @@ Source: Everyday Carry
 Published: 2025-09-06 16:00 UTC
 URL: https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-mando/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Everyday Carry [everyday_carry] https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-mando/
@@ -18321,7 +18332,7 @@ Source: Everyday Carry
 Published: 2025-09-03 22:00 UTC
 URL: https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-andythrifts/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Everyday Carry [everyday_carry] https://everydaycarry.com/the-best-community-edc-gear-pocket-dump-from-andythrifts/
@@ -18333,7 +18344,7 @@ Source: Everyday Carry
 Published: 2025-08-23 16:47 UTC
 URL: https://everydaycarry.com/best-community-edc-gear-pocket-dump-from-kinga-in-poland/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Everyday Carry [everyday_carry] https://everydaycarry.com/best-community-edc-gear-pocket-dump-from-kinga-in-poland/
@@ -18345,7 +18356,7 @@ Source: The Prepared
 Published: 2025-07-08 17:33 UTC
 URL: https://theprepared.com/prepping-basics/guides/prime-day-prepper-deals/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Prepared [everyday_carry] https://theprepared.com/prepping-basics/guides/prime-day-prepper-deals/
@@ -18357,7 +18368,7 @@ Source: The Prepared
 Published: 2025-03-14 20:56 UTC
 URL: https://theprepared.com/homestead/reviews/best-home-freeze-dryer/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Prepared [everyday_carry] https://theprepared.com/homestead/reviews/best-home-freeze-dryer/
@@ -18369,7 +18380,7 @@ Source: Tools and Toys
 Published: 2024-09-16 21:20 UTC
 URL: https://toolsandtoys.net/cobak-composition-notebook-case-for-the-remarkable-2-paper-tablet/
 Source meta: specialist_media · commentary · R3 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Tools and Toys [everyday_carry] https://toolsandtoys.net/cobak-composition-notebook-case-for-the-remarkable-2-paper-tablet/
@@ -18381,7 +18392,7 @@ Source: Tools and Toys
 Published: 2024-09-15 22:10 UTC
 URL: https://toolsandtoys.net/felo-ergonic-screwdriver-set/
 Source meta: specialist_media · commentary · R3 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Tools and Toys [everyday_carry] https://toolsandtoys.net/felo-ergonic-screwdriver-set/
@@ -18393,7 +18404,7 @@ Source: Tools and Toys
 Published: 2024-09-15 00:15 UTC
 URL: https://toolsandtoys.net/ooni-koda-2-max-24-inch-gas-powered-pizza-oven/
 Source meta: specialist_media · commentary · R3 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Tools and Toys [everyday_carry] https://toolsandtoys.net/ooni-koda-2-max-24-inch-gas-powered-pizza-oven/
@@ -18405,7 +18416,7 @@ Source: Tools and Toys
 Published: 2024-09-12 22:45 UTC
 URL: https://toolsandtoys.net/umoven-rfid-blocking-pop-up-bifold-wallet/
 Source meta: specialist_media · commentary · R3 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Tools and Toys [everyday_carry] https://toolsandtoys.net/umoven-rfid-blocking-pop-up-bifold-wallet/
@@ -18417,7 +18428,7 @@ Source: Tools and Toys
 Published: 2024-09-11 15:00 UTC
 URL: https://toolsandtoys.net/marshall-emberton-iii-and-willen-ii-portable-waterproof-bluetooth-speakers/
 Source meta: specialist_media · commentary · R3 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Tools and Toys [everyday_carry] https://toolsandtoys.net/marshall-emberton-iii-and-willen-ii-portable-waterproof-bluetooth-speakers/
@@ -18429,7 +18440,7 @@ Source: Tools and Toys
 Published: 2024-09-10 00:05 UTC
 URL: https://toolsandtoys.net/bridge-city-tool-works-chopstick-master-tool/
 Source meta: specialist_media · commentary · R3 · P3 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Tools and Toys [everyday_carry] https://toolsandtoys.net/bridge-city-tool-works-chopstick-master-tool/
@@ -18441,7 +18452,7 @@ Source: The Prepared
 Published: 2023-10-11 20:32 UTC
 URL: https://theprepared.com/blog/can-a-flower-pot-and-tealight-candle-create-enough-heat-to-save-you-in-a-cold-emergency/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Prepared [everyday_carry] https://theprepared.com/blog/can-a-flower-pot-and-tealight-candle-create-enough-heat-to-save-you-in-a-cold-emergency/
@@ -18453,7 +18464,7 @@ Source: The Prepared
 Published: 2023-10-11 14:58 UTC
 URL: https://theprepared.com/blog/choosing-a-hunting-rifle/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Prepared [everyday_carry] https://theprepared.com/blog/choosing-a-hunting-rifle/
@@ -18465,7 +18476,7 @@ Source: The Prepared
 Published: 2023-09-12 09:57 UTC
 URL: https://theprepared.com/self-defense/guides/beginners-guide-to-guns/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Prepared [everyday_carry] https://theprepared.com/self-defense/guides/beginners-guide-to-guns/
@@ -18477,7 +18488,7 @@ Source: The Prepared
 Published: 2023-09-12 07:30 UTC
 URL: https://theprepared.com/blog/cars-and-emps/
 Source meta: specialist_media · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Prepared [everyday_carry] https://theprepared.com/blog/cars-and-emps/
@@ -18490,7 +18501,7 @@ William S. Forschten’s post-apocalyptic novel, One Second After, famously desc
 Source: URL-only source / 仅网址源
 URL: https://ameblo.jp/corgibell/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -18500,7 +18511,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://tyouken.tendon.bz/index.html
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -18510,19 +18521,9 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://daikuhamono.sakura.ne.jp
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
-
-Source homepage / 来源主页
-
-### Low-Tech Magazine
-Source: URL-only source / 仅网址源
-URL: https://solar.lowtechmagazine.com/
-Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
-Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
-Fetch status: fetch_failed
 
 Source homepage / 来源主页
 
@@ -18530,7 +18531,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.core77.com/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: fetch_failed
 
@@ -18541,7 +18542,7 @@ Source: Make:
 Published: 2026-12-18 23:30 UTC
 URL: https://makezine.com/article/digital-fabrication/laser-cutting-digital-fabrication/creality-falcon-t1-laser-multitools-arent-just-for-3d-printers/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Make: [tools_workshop] https://makezine.com/article/digital-fabrication/laser-cutting-digital-fabrication/creality-falcon-t1-laser-multitools-arent-just-for-3d-printers/
@@ -18553,7 +18554,7 @@ Source: Popular Woodworking
 Published: 2026-12-18 20:50 UTC
 URL: https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Woodworking [tools_workshop] https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/
@@ -18565,7 +18566,7 @@ Source: Make:
 Published: 2026-12-18 20:22 UTC
 URL: https://makezine.com/article/maker-news/from-blinking-to-thinking-arduinos-way-forward/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Make: [tools_workshop] https://makezine.com/article/maker-news/from-blinking-to-thinking-arduinos-way-forward/
@@ -18577,7 +18578,7 @@ Source: Popular Woodworking
 Published: 2026-12-18 17:42 UTC
 URL: https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Woodworking [tools_workshop] https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/
@@ -18589,7 +18590,7 @@ Source: Cool Tools
 Published: 2026-12-18 16:00 UTC
 URL: https://kk.org/cooltools/reader-recomendo-gadgets/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cool Tools [tools_workshop] https://kk.org/cooltools/reader-recomendo-gadgets/
@@ -18601,7 +18602,7 @@ Source: Cool Tools
 Published: 2026-12-18 16:00 UTC
 URL: https://kk.org/cooltools/book-freak-234-make-it-stick/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cool Tools [tools_workshop] https://kk.org/cooltools/book-freak-234-make-it-stick/
@@ -18613,7 +18614,7 @@ Source: Popular Woodworking
 Published: 2026-12-17 20:16 UTC
 URL: https://www.popularwoodworking.com/finishing/a-fabulous-brush-on-wipe-on-finish/
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Woodworking [tools_workshop] https://www.popularwoodworking.com/finishing/a-fabulous-brush-on-wipe-on-finish/
@@ -18625,7 +18626,7 @@ Source: Fine Woodworking
 Published: 2026-12-17 16:10 UTC
 URL: https://www.finewoodworking.com/2026/12/17/on-the-confluence-of-inspiration
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Fine Woodworking [tools_workshop] https://www.finewoodworking.com/2026/12/17/on-the-confluence-of-inspiration
@@ -18637,7 +18638,7 @@ Source: Cool Tools
 Published: 2026-12-17 16:00 UTC
 URL: https://kk.org/cooltools/phone-camera-alternative-road-trip-stops-gifts-for-real-travelers/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cool Tools [tools_workshop] https://kk.org/cooltools/phone-camera-alternative-road-trip-stops-gifts-for-real-travelers/
@@ -18649,7 +18650,7 @@ Source: Fine Woodworking
 Published: 2026-12-17 15:10 UTC
 URL: https://www.finewoodworking.com/2026/12/17/more-affordable-loose-tenon-joiner
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Fine Woodworking [tools_workshop] https://www.finewoodworking.com/2026/12/17/more-affordable-loose-tenon-joiner
@@ -18661,7 +18662,7 @@ Source: Make:
 Published: 2026-12-16 19:16 UTC
 URL: https://makezine.com/article/maker-news/made-by-makers-global-maker-faire-yearbook-2026/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Make: [tools_workshop] https://makezine.com/article/maker-news/made-by-makers-global-maker-faire-yearbook-2026/
@@ -18673,7 +18674,7 @@ Source: Make:
 Published: 2026-12-16 18:20 UTC
 URL: https://makezine.com/article/technology/microcontrollers/guide-to-boards-2027-back-to-our-maker-roots/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Make: [tools_workshop] https://makezine.com/article/technology/microcontrollers/guide-to-boards-2027-back-to-our-maker-roots/
@@ -18685,7 +18686,7 @@ Source: Make:
 Published: 2026-12-16 18:19 UTC
 URL: https://makezine.com/article/technology/open-source/open-source-hardware-certifications-for-november-2026/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Make: [tools_workshop] https://makezine.com/article/technology/open-source/open-source-hardware-certifications-for-november-2026/
@@ -18697,7 +18698,7 @@ Source: Popular Woodworking
 Published: 2026-12-16 16:32 UTC
 URL: https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Woodworking [tools_workshop] https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/
@@ -18709,7 +18710,7 @@ Source: Cool Tools
 Published: 2026-12-16 16:00 UTC
 URL: https://kk.org/cooltools/whats-in-my-now-carlos-bruscoli/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cool Tools [tools_workshop] https://kk.org/cooltools/whats-in-my-now-carlos-bruscoli/
@@ -18721,7 +18722,7 @@ Source: Popular Woodworking
 Published: 2026-12-16 13:42 UTC
 URL: https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Woodworking [tools_workshop] https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/
@@ -18733,7 +18734,7 @@ Source: Popular Woodworking
 Published: 2026-12-15 17:37 UTC
 URL: https://www.popularwoodworking.com/projects/its-a-mystery/
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Popular Woodworking [tools_workshop] https://www.popularwoodworking.com/projects/its-a-mystery/
@@ -18745,7 +18746,7 @@ Source: Cool Tools
 Published: 2026-12-15 16:00 UTC
 URL: https://kk.org/cooltools/shoulder-to-shoulder-be-expert-with-map-and-compass/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cool Tools [tools_workshop] https://kk.org/cooltools/shoulder-to-shoulder-be-expert-with-map-and-compass/
@@ -18757,7 +18758,7 @@ Source: Fine Woodworking
 Published: 2026-12-15 15:10 UTC
 URL: https://www.finewoodworking.com/2026/12/15/make-a-drawing-bow-in-minutes
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Fine Woodworking [tools_workshop] https://www.finewoodworking.com/2026/12/15/make-a-drawing-bow-in-minutes
@@ -18769,7 +18770,7 @@ Source: Fine Woodworking
 Published: 2026-12-14 22:07 UTC
 URL: https://www.finewoodworking.com/2026/12/14/shaker-tailors-counter
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Fine Woodworking [tools_workshop] https://www.finewoodworking.com/2026/12/14/shaker-tailors-counter
@@ -18781,7 +18782,7 @@ Source: Cool Tools
 Published: 2026-12-14 16:00 UTC
 URL: https://kk.org/cooltools/construction-systems/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Cool Tools [tools_workshop] https://kk.org/cooltools/construction-systems/
@@ -18793,7 +18794,7 @@ Source: Make:
 Published: 2026-12-12 01:22 UTC
 URL: https://makezine.com/article/maker-news/making-room-for-possibility-inside-hudson-montessoris-school-maker-faire/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Make: [tools_workshop] https://makezine.com/article/maker-news/making-room-for-possibility-inside-hudson-montessoris-school-maker-faire/
@@ -18805,7 +18806,7 @@ Source: Fine Woodworking
 Published: 2026-12-11 10:00 UTC
 URL: https://www.finewoodworking.com/2026/12/11/making-a-leather-hatchet-sheath
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Fine Woodworking [tools_workshop] https://www.finewoodworking.com/2026/12/11/making-a-leather-hatchet-sheath
@@ -18817,12 +18818,48 @@ Source: Fine Woodworking
 Published: 2026-12-11 10:00 UTC
 URL: https://www.finewoodworking.com/2026/12/11/stl381-catching-up-with-christian-becksvoort
 Source meta: trade_publication · specialist · R4 · P4 · reference
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Fine Woodworking [tools_workshop] https://www.finewoodworking.com/2026/12/11/stl381-catching-up-with-christian-becksvoort
 
 Chris Becksvoort sits down with Anissa and Bridgid to discuss his long time working relationship with the Shaker community and the 100 articles he's written for Fine Woodworking over the years.
+
+### Out Now: Low-tech Magazine Volume IV
+Source: Low-Tech Magazine
+Published: 2026-09-24 00:00 UTC
+URL: https://solar.lowtechmagazine.com/2026/09/out-now-low-tech-magazine-volume-iv/
+Source meta: specialist_media · specialist · R3 · P4 · culture_probe
+Fetched: 2026-12-19 10:28 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Low-Tech Magazine [tools_workshop] https://solar.lowtechmagazine.com/2026/09/out-now-low-tech-magazine-volume-iv/
+
+Image: Low-tech Magazine Volume IV (2022-2026). Photo: Juliette Demaret. Low-tech Magazine presents the fourth volume in the chronological book series. It contains twenty articles that were published online between 2022 and 2026. Three earlier volumes collect articles written and published online between 2007 and 2021, which are also bundled in the “Compressed Edition”. This new volume is a bit different from the earlier books: eight of the articles are DIY guides or manuals, and we have grouped them together in the second part of the book. This volume covers the period that Marie Verdeil joined Low-tech Magazine, which partly shifted the focus from writing articles to building prototypes inspired by historical research. These prototypes also led us to conduct workshops in universities and participate in museum exhibitions. As is the case with all of our books, the articles have been edited and improved compared to the original web versions. Some articles gained extra or better images.
+
+### Rediscovering the Handcart
+Source: Low-Tech Magazine
+Published: 2026-04-22 00:00 UTC
+URL: https://solar.lowtechmagazine.com/2026/04/rediscovering-the-handcart/
+Source meta: specialist_media · specialist · R3 · P4 · culture_probe
+Fetched: 2026-12-19 10:28 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Low-Tech Magazine [tools_workshop] https://solar.lowtechmagazine.com/2026/04/rediscovering-the-handcart/
+
+Image: The handcart, equipped with a sail. Photo by Kris De Decker. The human-powered handcart is the oldest of vehicles, and it will likely be the last one around in the future. Of all vehicles, it’s the cheapest and least complex to build and use. It offers a large advantage over carrying a load on your back or dragging it over the ground - the even older concept of the sled. On the other hand, the handcart is cheaper and easier to use than the animal-powered cart. Oxen and donkeys eat more than humans, and they have their own will, which can work against the driver. Like any other wheeled vehicle, the handcart requires roads to drive on. This infrastructure has not always been available anywhere or at any time in history. For example, in medieval Europe, porters and pack animals were more common than handcarts because of poor roads. 1 In the West, the handcart only reached its heyday during the first decades of the Industrial Revolution, when it connected fast-growing cities to train stations and harbors.
+
+### Low-tech Magazine: The Uncompressed Book Series
+Source: Low-Tech Magazine
+Published: 2026-03-30 00:00 UTC
+URL: https://solar.lowtechmagazine.com/2026/03/low-tech-magazine-the-uncompressed-book-series/
+Source meta: specialist_media · specialist · R3 · P4 · culture_probe
+Fetched: 2026-12-19 10:28 UTC
+Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
+Fetch status: ok
+Attribution: Low-Tech Magazine [tools_workshop] https://solar.lowtechmagazine.com/2026/03/low-tech-magazine-the-uncompressed-book-series/
+
+Image: The redesigned and revised chronological book edition. Photo: Marie Verdeil. Between 2019 and 2021, Low-tech Magazine published three books containing selections of articles from the website, spanning 14 years (2007-2021). In 2024, we launched the “compressed edition”, which squeezes the article catalog of the three-volume book series into just one book of 620 pages. We did this by switching to a smaller font size, downsizing most images, and opting for a two-column layout. I rewrote some articles, especially older ones, resulting not only in fewer pages but also in better articles. This revised edition of the original, “uncompressed” series is based on the edits made for the compressed edition. However, we increased the font and image sizes and returned to a one-column layout for improved reading comfort. The book design is a collaborative effort by Laia Comellas, Marie Verdeil, and Johanna Gratzer. Marie Verdeil made the covers, Vaiva Vinskaitė did the typesetting. Image: The redesigned and revised chronological book edition. Photo: Marie Verdeil.
 
 ## repair maintenance / 维修与维护
 
@@ -18831,7 +18868,7 @@ Source: The Restart Project
 Published: 2026-12-18 12:31 UTC
 URL: https://therestartproject.org/news/a-look-back-at-2026/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Restart Project [repair_maintenance] https://therestartproject.org/news/a-look-back-at-2026/
@@ -18843,7 +18880,7 @@ Source: iFixit News
 Published: 2026-12-18 01:40 UTC
 URL: https://www.youtube.com/watch?v=MDp3X5CyMkM
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.youtube.com/watch?v=MDp3X5CyMkM
@@ -18854,7 +18891,7 @@ Source: iFixit News
 Published: 2026-12-15 01:10 UTC
 URL: https://www.youtube.com/watch?v=XNUdgJ55X6I
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.youtube.com/watch?v=XNUdgJ55X6I
@@ -18865,7 +18902,7 @@ Source: iFixit News
 Published: 2026-12-15 00:52 UTC
 URL: https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all
@@ -18878,7 +18915,7 @@ Source: iFixit News
 Published: 2026-12-10 22:43 UTC
 URL: https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up
@@ -18891,7 +18928,7 @@ Source: iFixit News
 Published: 2026-12-10 21:44 UTC
 URL: https://www.youtube.com/watch?v=p6FGqIQe8BI
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.youtube.com/watch?v=p6FGqIQe8BI
@@ -18902,7 +18939,7 @@ Source: iFixit News
 Published: 2026-12-10 13:30 UTC
 URL: https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff
 Source meta: iFixit News [hardware_radio_embedded]: specialist_media · specialist · R4 · P4 · baseline | iFixit News [repair_maintenance]: specialist_media · specialist · R4 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：硬件拆解、可维修性和设备设计提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。 | status: reviewed; checked: 2026-10-30; scope: News 编辑报道、拆解与维修议题；不含所有社区回答; identity: 官网区分编辑团队内容与社区维修指南，News 归属编辑团队。; reliability: R4：官方说明核验事实或自行测试，并经写作、编辑与技术人员审阅；同一 News feed 在两个相关领域没有支持降为 R3 的依据。; professional_value: P4：维修方法与维修权议题提供强支持。; evidence: ['https://www.ifixit.com/Info/content-quality', 'https://www.ifixit.com/about-us']; limitations: 有维修权倡议立场并经营零件业务；该评分不外推到社区回答或全部型号操作。; access: 保留 News RSS；不将社区内容视为已受同样编辑审查。
 Fetch status: ok
 Attribution: iFixit News [hardware_radio_embedded] https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff
@@ -18915,7 +18952,7 @@ Source: The Restart Project
 Published: 2026-12-02 15:39 UTC
 URL: https://therestartproject.org/right-to-repair/repair-reuse-declaration/our-repair-voucher-scheme-won-an-award/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Restart Project [repair_maintenance] https://therestartproject.org/right-to-repair/repair-reuse-declaration/our-repair-voucher-scheme-won-an-award/
@@ -18927,7 +18964,7 @@ Source: The Restart Project
 Published: 2026-11-26 16:04 UTC
 URL: https://therestartproject.org/news/12-black-friday-alternatives-that-dont-cost-the-earth/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Restart Project [repair_maintenance] https://therestartproject.org/news/12-black-friday-alternatives-that-dont-cost-the-earth/
@@ -18939,7 +18976,7 @@ Source: Repair.org
 Published: 2026-11-19 14:00 UTC
 URL: https://www.repair.org/blog/2026/11/18/new-report-finds-car-repair-software-locks-cost-mechanics-83-million-hours-a-year
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Repair.org [repair_maintenance] https://www.repair.org/blog/2026/11/18/new-report-finds-car-repair-software-locks-cost-mechanics-83-million-hours-a-year
@@ -18951,7 +18988,7 @@ Source: The Restart Project
 Published: 2026-10-28 15:08 UTC
 URL: https://therestartproject.org/news/repair-day-2026/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Restart Project [repair_maintenance] https://therestartproject.org/news/repair-day-2026/
@@ -18963,7 +19000,7 @@ Source: The Restart Project
 Published: 2026-10-20 12:52 UTC
 URL: https://therestartproject.org/data-and-insights/data-on-half-a-million-attempted-repairs/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Restart Project [repair_maintenance] https://therestartproject.org/data-and-insights/data-on-half-a-million-attempted-repairs/
@@ -18975,7 +19012,7 @@ Source: The Restart Project
 Published: 2026-09-23 15:03 UTC
 URL: https://therestartproject.org/news/a-new-chapter-for-fixing-factories/
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: The Restart Project [repair_maintenance] https://therestartproject.org/news/a-new-chapter-for-fixing-factories/
@@ -18987,7 +19024,7 @@ Source: Repair.org
 Published: 2026-05-11 18:06 UTC
 URL: https://www.repair.org/blog/2026/5/11/manufacturers-have-a-new-argument-against-repair-everyone-else-is-too-dangerous
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Repair.org [repair_maintenance] https://www.repair.org/blog/2026/5/11/manufacturers-have-a-new-argument-against-repair-everyone-else-is-too-dangerous
@@ -18999,7 +19036,7 @@ Source: Repair.org
 Published: 2026-05-04 16:20 UTC
 URL: https://www.repair.org/blog/2026/5/4/cisco-is-hiding-its-repair-monopoly-behind-security
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Repair.org [repair_maintenance] https://www.repair.org/blog/2026/5/4/cisco-is-hiding-its-repair-monopoly-behind-security
@@ -19011,7 +19048,7 @@ Source: Repair.org
 Published: 2025-10-18 13:20 UTC
 URL: https://www.repair.org/blog/2025/10/18/a-manufacturers-guide-to-right-to-repair-compliance
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Repair.org [repair_maintenance] https://www.repair.org/blog/2025/10/18/a-manufacturers-guide-to-right-to-repair-compliance
@@ -19023,7 +19060,7 @@ Source: Repair.org
 Published: 2025-07-21 17:57 UTC
 URL: https://www.repair.org/blog/2025/7/21/the-repair-association-backs-military-right-to-repair-s2209
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Repair.org [repair_maintenance] https://www.repair.org/blog/2025/7/21/the-repair-association-backs-military-right-to-repair-s2209
@@ -19035,7 +19072,7 @@ Source: Repair.org
 Published: 2025-02-24 10:00 UTC
 URL: https://www.repair.org/blog/2025/2/24/ptkkw1yziw8xv7u9iwhoohl42ojyvu
 Source meta: specialist_media · specialist · R3 · P4 · culture_probe
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Repair.org [repair_maintenance] https://www.repair.org/blog/2025/2/24/ptkkw1yziw8xv7u9iwhoohl42ojyvu
@@ -19048,7 +19085,7 @@ As of last week, all 50 states are now actively participating in the fight for o
 Source: URL-only source / 仅网址源
 URL: https://youtube.com/@clearviewdriving
 Source meta: video_channel · community · R3 · P3 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19058,7 +19095,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ns.suunto.com/Manuals/Suunto_Vertical/Userguides//Suunto_Vertical_UserGuide_ZH.pdf
 Source meta: manual · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19068,7 +19105,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://helpguide.sony.net/icd/pcma10/v1/zh-cn/index.html
 Source meta: manual · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19080,7 +19117,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://axutongxue.cccpan.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19090,7 +19127,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://pixabay.com/
 Source meta: reference_tool · community · R3 · P4 · tool
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: status: reviewed; checked: 2026-10-30; scope: 创作素材发现及许可核对入口，不作为事实报道源; identity: 官方将其定义为创作者分享图片、视频、音频等媒体的社区。; reliability: R3：社区上传素材的标签、真实性与第三方权利须逐项核对；平台许可不能替代单件作品审核。; professional_value: P4：跨媒介素材检索对参考来源暂存分类有直接工具价值。; evidence: ['https://pixabay.com/service/license-summary/', 'https://pixabay.com/api/docs/']; limitations: 不等同于公有领域或无限制授权；不将素材内容当成已核实的事实。; access: 仅保留网址；官方 API 需要密钥，当前未配置，且提供素材检索而非文章订阅。
 Fetch status: link_only
 
@@ -19102,7 +19139,7 @@ Published: 2025-08-27 12:00 UTC
 URL: http://www.data-is-plural.com/archive/2025-08-27-edition
 Source meta: aggregator · specialist · R4 · P5 · signal
 Updated: 2025-08-27 12:00 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Data is Plural [reference_pool] http://www.data-is-plural.com/archive/2025-08-27-edition
@@ -19115,7 +19152,7 @@ Published: 2025-07-16 12:00 UTC
 URL: http://www.data-is-plural.com/archive/2025-07-16-edition
 Source meta: aggregator · specialist · R4 · P5 · signal
 Updated: 2025-07-16 12:00 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Data is Plural [reference_pool] http://www.data-is-plural.com/archive/2025-07-16-edition
@@ -19128,7 +19165,7 @@ Published: 2025-05-21 12:00 UTC
 URL: http://www.data-is-plural.com/archive/2025-05-21-edition
 Source meta: aggregator · specialist · R4 · P5 · signal
 Updated: 2025-05-21 12:00 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Data is Plural [reference_pool] http://www.data-is-plural.com/archive/2025-05-21-edition
@@ -19141,7 +19178,7 @@ Published: 2025-05-14 12:00 UTC
 URL: http://www.data-is-plural.com/archive/2025-05-14-edition
 Source meta: aggregator · specialist · R4 · P5 · signal
 Updated: 2025-05-14 12:00 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Data is Plural [reference_pool] http://www.data-is-plural.com/archive/2025-05-14-edition
@@ -19154,7 +19191,7 @@ Published: 2025-04-30 12:00 UTC
 URL: http://www.data-is-plural.com/archive/2025-04-30-edition
 Source meta: aggregator · specialist · R4 · P5 · signal
 Updated: 2025-04-30 12:00 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Data is Plural [reference_pool] http://www.data-is-plural.com/archive/2025-04-30-edition
@@ -19167,7 +19204,7 @@ Published: 2025-02-26 13:00 UTC
 URL: http://www.data-is-plural.com/archive/2025-02-26-edition
 Source meta: aggregator · specialist · R4 · P5 · signal
 Updated: 2025-02-26 13:00 UTC
-Fetched: 2026-12-19 03:29 UTC
+Fetched: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: ok
 Attribution: Data is Plural [reference_pool] http://www.data-is-plural.com/archive/2025-02-26-edition
@@ -19180,7 +19217,7 @@ Presidential schedules, water availability, 18 million deceased veterans, Argent
 Source: URL-only source / 仅网址源
 URL: https://viewpre.com
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19190,7 +19227,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://storymaps.arcgis.com/stories/e927741a6a1c4157a1e3a91a2645f3f8
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19200,7 +19237,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://aviewfrommyseat.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19210,7 +19247,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://manhole.co.il
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19220,7 +19257,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://www.ccamc.co/chinese_historical_map/index.php
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19230,7 +19267,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://gissrv4.sinica.edu.tw/gis/puli.html
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19240,7 +19277,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.davidrumsey.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19250,7 +19287,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.darkmap.cn
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19260,7 +19297,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://anvaka.github.io/city-roads/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19270,7 +19307,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://native-land.ca
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19280,7 +19317,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://earth.nullschool.net/#current/wind/surface/level/orthographic=-240.00,0.00,402
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19290,7 +19327,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.tianditu.gov.cn
 Source meta: reference_tool · primary · R5 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19300,7 +19337,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: http://planecrashinfo.com
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19312,7 +19349,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://getzlib.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19322,7 +19359,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.crossref.org/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19332,7 +19369,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://openalex.org/
 Source meta: reference_tool · aggregator · R5 · P5 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19342,7 +19379,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://ieeexplore.ieee.org/
 Source meta: reference_tool · primary · R5 · P5 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19352,7 +19389,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.soopat.com
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19364,7 +19401,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://miniflux.app/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19374,7 +19411,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.inoreader.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19384,7 +19421,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://feedly.com/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19394,7 +19431,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://github.com/AboutRSS/ALL-about-RSS
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19406,7 +19443,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.librarystack.org/
 Source meta: reference_tool · aggregator · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19418,7 +19455,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://philosophy.stackexchange.com/
 Source meta: reference_tool · community · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19428,7 +19465,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reddit.com/r/Foodforthought
 Source meta: reference_tool · community · R2 · P3 · signal
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19438,7 +19475,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reddit.com/r/AskSocialScience
 Source meta: reference_tool · community · R3 · P4 · reference
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
@@ -19448,7 +19485,7 @@ Source homepage / 来源主页
 Source: URL-only source / 仅网址源
 URL: https://www.reddit.com/r/worldnews
 Source meta: reference_tool · community · R2 · P3 · signal
-Observed: 2026-12-19 03:29 UTC
+Observed: 2026-12-19 10:28 UTC
 Review: R/P: legacy rating, evidence review pending / 历史评分，依据待复核
 Fetch status: link_only
 
