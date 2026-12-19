@@ -1,6 +1,6 @@
 ---
 id: posts-2026-jung-psychologische-typen-001
-title: "◇ 荣格：内倾、外倾与八种心理类型"
+title: "◇ 荣格论心理类型 Ⅰ｜内倾、外倾与八种类型（1921）"
 
 module: posts
 submodule: "2026"
@@ -14,7 +14,7 @@ summary: >
   荣格区分内倾与外倾两种一般态度，分别考察意识与无意识的关系，描述思维、情感、感觉和直觉在两种态度下形成的八种类型，最后讨论主导功能与辅助功能的配合。
 
 parents: []
-related: []
+related: [posts-2026-jung-psychologische-typologie-001, posts-2026-jung-psychologische-typologie-002]
 
 tags: [c-g-jung, analytical-psychology, psychological-types, introversion, extraversion]
 
@@ -53,7 +53,9 @@ created: "2026-12-20"
 updated: "2026-12-20"
 ---
 
-# ◇ 荣格：内倾、外倾与八种心理类型
+# ◇ 荣格论心理类型 Ⅰ｜内倾、外倾与八种类型（1921）
+
+<a id="-荣格内倾外倾与八种心理类型"></a>
 
 SOURCE
 
@@ -69,6 +71,8 @@ NOTE
 
 ## 阅读说明
 
+**Ⅰ　八种类型**　·　[Ⅱ　行为与动机](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　[Ⅲ　观察者眼中的世界](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
+
 ### 关于原著
 
 《心理类型》（*Psychologische Typen*）是瑞士精神科医师、分析心理学创始人卡尔·古斯塔夫·荣格（Carl Gustav Jung，1875—1961）于1921年出版的心理学著作。
@@ -79,7 +83,7 @@ NOTE
 
 本文所译为该书**第十章《类型的一般描述》（Allgemeine Beschreibung der Typen）**，德文初版第473—583页，共111页。荣格在这一章集中论述了内倾、外倾两种心理态度，以及由四种基本心理功能与两种态度结合而形成的八种心理类型。
 
-本章与《寻求灵魂的现代人》（*Modern Man in Search of a Soul*）第四章《心理学的类型理论》是两篇不同的作品。后者源于荣格1928年的一次演讲，德文原题为《心理类型学》（*Psychologische Typologie*），1931年收入《当代的心灵问题》（*Seelenprobleme der Gegenwart*），主要介绍类型理论的基本观点，未对八种类型分别作详细描述。
+本章与《寻求灵魂的现代人》（*Modern Man in Search of a Soul*）[第四章《心理学的类型理论》](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)是两篇不同的作品。后者源于荣格1928年的一次演讲，德文原题为《心理类型学》（*Psychologische Typologie*），1931年收入《当代的心灵问题》（*Seelenprobleme der Gegenwart*），主要介绍类型理论的基本观点，未对八种类型分别作详细描述。
 
 **原著书目信息**
 

@@ -1,6 +1,6 @@
 ---
 id: posts-2026-jung-psychologische-typologie-001
-title: "◇ 荣格：心理类型学"
+title: "◇ 荣格论心理类型 Ⅱ｜从行为追问动机（1928 年演讲）"
 
 module: posts
 submodule: "2026"
@@ -14,7 +14,7 @@ summary: >
   荣格以五个人过一条小溪为例，说明行为相同而动机可以迥异。他回顾自己如何区分内倾与外倾，为什么还要引入思维、情感、感觉和直觉，以及研究者自身的成见怎样影响观察。
 
 parents: []
-related: [posts-2026-jung-psychologische-typen-001]
+related: [posts-2026-jung-psychologische-typen-001, posts-2026-jung-psychologische-typologie-002]
 
 tags: [c-g-jung, analytical-psychology, psychological-types, introversion, extraversion]
 
@@ -52,7 +52,9 @@ created: "2026-12-20"
 updated: "2026-12-20"
 ---
 
-# ◇ 荣格：心理类型学
+# ◇ 荣格论心理类型 Ⅱ｜从行为追问动机（1928 年演讲）
+
+<a id="-荣格心理类型学"></a>
 
 SOURCE
 
@@ -68,9 +70,11 @@ NOTE
 
 ## 阅读说明
 
+[Ⅰ　八种类型](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　**Ⅱ　行为与动机**　·　[Ⅲ　观察者眼中的世界](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
+
 这篇文章出自荣格《寻求灵魂的现代人》（*Modern Man in Search of a Soul*）第四章《心理学的类型理论》。本篇据 W. S. Dell 与 Cary F. Baynes 合译的 1933 年伦敦初版（第 85—108 页）转译，德文只核对了下列节录。
 
-荣格于 1928 年在苏黎世的瑞士精神科医师会议上作了这次演讲。1931 年，讲稿以《心理类型学》（*Psychologische Typologie*）为题，收入《当代的心灵问题》（*Seelenprobleme der Gegenwart*），在[德文目录](https://web.flu.cas.cz/scan/323505731.pdf)中列为第五篇，第 115—143 页。后来又收入[德文《荣格全集》第六卷](https://cgjung.de/carl-gustav-jung/)附录，列为第三篇（第 915—959 段）。紧接着的同名文章写于 1936 年。
+荣格于 1928 年在苏黎世的瑞士精神科医师会议上作了这次演讲。1931 年，讲稿以《心理类型学》（*Psychologische Typologie*）为题，收入《当代的心灵问题》（*Seelenprobleme der Gegenwart*），在[德文目录](https://web.flu.cas.cz/scan/323505731.pdf)中列为第五篇，第 115—143 页。后来又收入[德文《荣格全集》第六卷](https://cgjung.de/carl-gustav-jung/)附录，列为第三篇（第 915—959 段）。紧接着的[同名文章](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)发表于 1936 年。
 
 [《心理类型》第十章《类型的一般描述》](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/#X_Allgemeine_Beschreibung_der_Typen)逐一描写了八种心理类型。这次演讲中，荣格回过头来谈自己最初凭什么给人分类，哪些观察又使他一再修正分类的标准。他还把问题转向自己。倘若有人说，这一套分类不过是荣格个人的成见，他该怎样回答？
 
