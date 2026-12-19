@@ -47,11 +47,11 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
-- 2026.12.20 [◇ 荣格论心理类型 Ⅲ｜观察者眼中的世界（1936）](2026/12/posts-2026-jung-psychologische-typologie-002/index.md)
+- 2026.12.20 [◇ 荣格：心理类型（1936）](2026/12/posts-2026-jung-psychologische-typologie-002/index.md)
 
-- 2026.12.20 [◇ 荣格论心理类型 Ⅱ｜从行为追问动机（1928 年演讲）](2026/12/posts-2026-jung-psychologische-typologie-001/index.md)
+- 2026.12.20 [◇ 荣格：心理类型（1928）](2026/12/posts-2026-jung-psychologische-typologie-001/index.md)
 
-- 2026.12.20 [◇ 荣格论心理类型 Ⅰ｜内倾、外倾与八种类型（1921）](2026/12/posts-2026-jung-psychologische-typen-001/index.md)
+- 2026.12.20 [◇ 荣格：心理类型（1921）](2026/12/posts-2026-jung-psychologische-typen-001/index.md)
 
 - 2026.12.01 [◇ 齐美尔：作为社会化形式的冲突](2026/12/posts-2026-simmel-conflict-001/index.md)
 
