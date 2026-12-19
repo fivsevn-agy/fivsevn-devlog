@@ -1,6 +1,6 @@
 ---
 id: posts-2026-jung-psychologische-typologie-002
-title: "◇ 荣格论心理类型 Ⅲ｜观察者眼中的世界（1936）"
+title: "◇ 荣格：心理类型（1936）"
 
 module: posts
 submodule: "2026"
@@ -51,7 +51,7 @@ created: "2026-12-20"
 updated: "2026-12-20"
 ---
 
-# ◇ 荣格论心理类型 Ⅲ｜观察者眼中的世界（1936）
+# ◇ 荣格：心理类型（1936）
 
 SOURCE
 
@@ -67,9 +67,9 @@ NOTE
 
 ## 阅读说明
 
-[Ⅰ　八种类型](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　[Ⅱ　行为与动机](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　**Ⅲ　观察者眼中的世界**
+[1921](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　[1928](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　**1936**
 
-在[上一篇演讲](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/#parents)里，荣格问过，为什么同一家里的四个孩子，一个患了癔症，一个患了强迫性神经症，一个患了精神病，第四个看起来却毫无反应？八年后，他又举了[一家五个孩子](#family)的例子。兄弟姐妹几个都吃过同样的苦头，偏偏只有一个人病了。倘若把这些苦楚一一列举出来就算找到了病因，其余四个人为什么没有生病？荣格要追究的，正是各人怎样领受、怎样消化这些遭遇。
+在[1928 年的演讲](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/#parents)里，荣格问过，为什么同一家里的四个孩子，一个患了癔症，一个患了强迫性神经症，一个患了精神病，第四个看起来却毫无反应？八年后，他又举了[一家五个孩子](#family)的例子。兄弟姐妹几个都吃过同样的苦头，偏偏只有一个人病了。倘若把这些苦楚一一列举出来就算找到了病因，其余四个人为什么没有生病？荣格要追究的，正是各人怎样领受、怎样消化这些遭遇。
 
 随后的两幅性格素描，颇有几分讽刺意味。为一个情结所苦，[外倾者](#extraversion)往人群里躲，一天要听旁人说上好几回，自己确实没事。[内倾者](#introversion)关上门窗，把自己和情结一道锁在屋里。若旁人误解了他，他心里兴许还有几分满意，世道果然如他所料。
 

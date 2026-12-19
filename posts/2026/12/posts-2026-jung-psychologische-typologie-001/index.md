@@ -1,6 +1,6 @@
 ---
 id: posts-2026-jung-psychologische-typologie-001
-title: "◇ 荣格论心理类型 Ⅱ｜从行为追问动机（1928 年演讲）"
+title: "◇ 荣格：心理类型（1928）"
 
 module: posts
 submodule: "2026"
@@ -52,7 +52,7 @@ created: "2026-12-20"
 updated: "2026-12-20"
 ---
 
-# ◇ 荣格论心理类型 Ⅱ｜从行为追问动机（1928 年演讲）
+# ◇ 荣格：心理类型（1928）
 
 <a id="-荣格心理类型学"></a>
 
@@ -70,7 +70,7 @@ NOTE
 
 ## 阅读说明
 
-[Ⅰ　八种类型](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　**Ⅱ　行为与动机**　·　[Ⅲ　观察者眼中的世界](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
+[1921](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　**1928**　·　[1936](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
 
 这篇文章出自荣格《寻求灵魂的现代人》（*Modern Man in Search of a Soul*）第四章《心理学的类型理论》。本篇据 W. S. Dell 与 Cary F. Baynes 合译的 1933 年伦敦初版（第 85—108 页）转译，德文只核对了下列节录。
 

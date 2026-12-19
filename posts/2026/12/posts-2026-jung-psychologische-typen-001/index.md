@@ -1,6 +1,6 @@
 ---
 id: posts-2026-jung-psychologische-typen-001
-title: "◇ 荣格论心理类型 Ⅰ｜内倾、外倾与八种类型（1921）"
+title: "◇ 荣格：心理类型（1921）"
 
 module: posts
 submodule: "2026"
@@ -53,7 +53,7 @@ created: "2026-12-20"
 updated: "2026-12-20"
 ---
 
-# ◇ 荣格论心理类型 Ⅰ｜内倾、外倾与八种类型（1921）
+# ◇ 荣格：心理类型（1921）
 
 <a id="-荣格内倾外倾与八种心理类型"></a>
 
@@ -71,7 +71,7 @@ NOTE
 
 ## 阅读说明
 
-**Ⅰ　八种类型**　·　[Ⅱ　行为与动机](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　[Ⅲ　观察者眼中的世界](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
+**1921**　·　[1928](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　[1936](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
 
 ### 关于原著
 
