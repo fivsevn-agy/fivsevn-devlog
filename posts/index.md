@@ -47,6 +47,8 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
+- 2026.12.20 [◇ 荣格：心理类型学](2026/12/posts-2026-jung-psychologische-typologie-001/index.md)
+
 - 2026.12.20 [◇ 荣格：内倾、外倾与八种心理类型](2026/12/posts-2026-jung-psychologische-typen-001/index.md)
 
 - 2026.12.01 [◇ 齐美尔：作为社会化形式的冲突](2026/12/posts-2026-simmel-conflict-001/index.md)
