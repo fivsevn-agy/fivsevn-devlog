@@ -67,6 +67,130 @@ NOTE
 
 ---
 
+## 阅读说明
+
+### 关于原著
+
+《心理类型》（*Psychologische Typen*）是瑞士精神科医师、分析心理学创始人卡尔·古斯塔夫·荣格（Carl Gustav Jung，1875—1961）于1921年出版的心理学著作。
+
+荣格在序言中提到，这本书是他从事近二十年实践心理学工作的成果，其材料来自精神科与神经科的临床经验、与不同社会阶层人士的交往，以及对自身心理特征的反省。
+
+荣格试图通过考察人们在认识、判断和适应世界时所表现出的心理差异，解释某些长期存在于哲学、宗教、文学、美学及心理学中的思想分歧。为此，他将自己的临床观察置于更广阔的思想史背景之中，讨论了柏拉图与亚里士多德、席勒、尼采、歌德、威廉·詹姆斯等人的思想。
+
+本文所译为该书**第十章《类型的一般描述》（Allgemeine Beschreibung der Typen）**，德文初版第473—583页，共111页。荣格在这一章集中论述了内倾、外倾两种心理态度，以及由四种基本心理功能与两种态度结合而形成的八种心理类型。
+
+本章与《寻求灵魂的现代人》（*Modern Man in Search of a Soul*）第四章《心理学的类型理论》是两篇不同的作品。后者源于荣格1928年的一次演讲，德文原题为《心理类型学》（*Psychologische Typologie*），1931年收入《当代的心灵问题》（*Seelenprobleme der Gegenwart*），主要介绍类型理论的基本观点，未对八种类型分别作详细描述。
+
+**原著书目信息**
+
+Jung, C. G. *Psychologische Typen*. Zürich: Rascher & Cie., 1921.
+
+- 原著语言：德语
+- 初版年份：1921年
+- 全书正文止于第704页
+- 本章页码：473—583
+- [德文原著全文](https://www.gutenberg.org/files/61543/61543-h/61543-h.htm)
+- [德文原著第十章](https://www.gutenberg.org/files/61543/61543-h/61543-h.htm#X_Allgemeine_Beschreibung_der_Typen)
+
+*版本说明：《荣格全集》第十九卷《总书目》将1921年初版著录为704页，瑞士文学档案馆所藏同年版本著录为708页。本文页码依据德文初版正文的印刷页码。*
+
+### 《心理类型》全书目录
+
+以下仅列各章及其起始页，章内细目从略。
+
+| 章节 | 标题 | 页码 |
+|---|---|---:|
+| | 序言 | 5 |
+| | 绪论 | 7 |
+| I | 古代与中世纪思想史中的类型问题 | 17 |
+| II | 论席勒关于类型问题的思想 | 97 |
+| III | 日神精神与酒神精神 | 193 |
+| IV | 识人之学中的类型问题 | 211 |
+| V | 文学创作中的类型问题 | 239 |
+| VI | 精神病学中的类型问题 | 383 |
+| VII | 美学中的典型心理态度问题 | 407 |
+| VIII | 现代哲学中的类型问题 | 425 |
+| IX | 传记写作中的类型问题 | 459 |
+| **X** | **[类型的一般描述（本文）](#X_Allgemeine_Beschreibung_der_Typen)** | **473** |
+| XI | 定义 | 587 |
+| | 结语 | 693 |
+
+### 关于心理类型与 MBTI
+
+荣格首先区分了两种一般的心理态度（Einstellung），其区别在于心理能量的运动方向，以及主体与客体在心理活动中所占的相对地位。
+
+- **外倾（Extraversion）**：主要依据客体及客观给定的条件来确定自身的方向。（MBTI 中的 E）
+- **内倾（Introversion）**：主要依据外部事物在主体内部所激发的心理内容来确定自身的方向。（MBTI 中的 I）
+
+在此基础上，荣格又区分了四种基本心理功能（psychologische Grundfunktionen）。
+
+| 心理功能 | 德文 | 基本含义 | MBTI 对应 |
+|---|---|---|---|
+| 思维 | Denken | 通过概念建立事物之间的联系 | T（Thinking） |
+| 情感 | Fühlen | 依照价值对事物作出判断 | F（Feeling） |
+| 感觉 | Empfinden | 通过感官知觉具体的现实 | S（Sensing） |
+| 直觉 | Intuition | 通过无意识途径进行知觉 | N（Intuition） |
+
+荣格将思维与情感归为**理性功能**（rationale Funktionen），因为二者都涉及判断。感觉与直觉则属于**非理性功能**（irrationale Funktionen），因为二者首先涉及知觉，其活动并不以理性判断为前提。
+
+这里的“情感”具有价值判断的含义，与日常所说的情绪有所区别。“非理性”也不含有贬义。
+
+每一种心理功能都可以采取内倾或外倾的态度。随着某一种功能在个体的心理活动中占据主导地位，便形成了荣格所描述的八种基本类型。
+
+后来，凯瑟琳·布里格斯（Katharine Cook Briggs）与伊莎贝尔·布里格斯·迈尔斯（Isabel Briggs Myers）以荣格的类型理论为基础，发展出迈尔斯－布里格斯类型指标（Myers-Briggs Type Indicator，MBTI），沿用了内倾与外倾、感觉与直觉、思维与情感的区分，并引入判断与知觉（J/P）的偏好指标，形成了今天广为人知的十六种人格类型。
+
+荣格在本章中已经讨论了主导功能（Hauptfunktion）、辅助功能（Hilfsfunktion）以及分化程度较低的心理功能。今天常见的 Te、Ti、Fe、Fi 等缩写及其与十六型人格的具体组合方式，则属于后来发展起来的类型学体系。
+
+下表保留这些现代缩写，以便读者查找相关论述。其对应关系仅供参照，不能据此将现代 MBTI 对各项功能的解释完全等同于荣格原来的论述。
+
+## 本章目录与阅读导航
+
+点击中文标题可跳转至本文相应小节。译文各节标题后的上标数字为德文初版起始页码，点击数字可查阅对应的德文原文。
+
+### A. [引言](#A_Einleitung)
+
+### B. [外倾型](#B_Der_extravertierte_Typus) · C. [内倾型](#C_Der_introvertierte_Typus)
+
+| 论述内容 | 外倾型 | 内倾型 |
+|---|---|---|
+| 意识的一般态度 | [第478页](#I_Die_allgemeine_Einstellung_des_Bewusstseins) | [第535页](#I_Die_allgemeine_Einstellung_des_Bewusstseins_intro) |
+| 无意识的态度 | [第483页](#II_Die_Einstellung_des_Unbewussten) | [第542页](#II_Die_unbewusste_Einstellung) |
+| 各项基本心理功能的特点 | [第490页](#III_Die_Besonderheiten_in_der_extravertierten_Einstellung) | [第545页](#III_Die_Besonderheiten_in_der_introvertierten_Einstellung) |
+
+### 八种心理类型
+
+依照原著的论述顺序排列。
+
+| 现代缩写 | 德文原题 | 中文标题 | 起页 |
+|---|---|---|---:|
+| Te | Der extravertierte Denktypus | [外倾思维型](#Der_extravertierte_Denktypus) | 497 |
+| Fe | Der extravertierte Fühltypus | [外倾情感型](#Der_extravertierte_Fuehltypus) | 511 |
+| Se | Der extravertierte Empfindungstypus | [外倾感觉型](#Der_extravertierte_Empfindungstypus) | 521 |
+| Ne | Der extravertierte intuitive Typus | [外倾直觉型](#Der_extravertierte_intuitive_Typus) | 528 |
+| Ti | Der introvertierte Denktypus | [内倾思维型](#Der_introvertierte_Denktypus) | 549 |
+| Fi | Der introvertierte Fühltypus | [内倾情感型](#Der_introvertierte_Fuehltypus) | 556 |
+| Si | Der introvertierte Empfindungstypus | [内倾感觉型](#Der_introvertierte_Empfindungstypus) | 566 |
+| Ni | Der introvertierte intuitive Typus | [内倾直觉型](#Der_introvertierte_intuitive_Typus) | 574 |
+
+### 各项心理功能及类型概述
+
+荣格在分别描述每一种类型之前，先讨论了相应的心理功能在内倾或外倾态度下如何运作。两者在原著中各自成节，可以对照阅读。
+
+| 原著小节 | 外倾态度 | 内倾态度 |
+|---|---|---|
+| 1. 思维 | [外倾思维](#Das_Denken_extravertiert) | [内倾思维](#Das_Denken_introvertiert) |
+| 3. 情感 | [外倾情感](#Das_Fuehlen_extravertiert) | [内倾情感](#Das_Fuehlen_introvertiert) |
+| 5. 理性类型概述 | [第516页](#Zusammenfassung_der_rationalen_Typen) | [第561页](#rationale_Typen_introvertiert) |
+| 6. 感觉 | [外倾感觉](#Das_Empfinden) | [内倾感觉](#Empfinden_introvertiert) |
+| 8. 直觉 | [外倾直觉](#Die_Intuition_extravertiert) | [内倾直觉](#Die_Intuition_introvertiert) |
+| 10. 非理性类型概述 | [第531页](#Zusammenfassung_extravertiert) | [第577页](#Irrationale_Typen_introvertiert) |
+
+**11. [主导功能与辅助功能](#Hauptfunktion_und_Hilfsfunktion)（Hauptfunktion und Hilfsfunktion，第579页）**
+
+本章最后一节讨论各种心理功能在同一个体中的关系。荣格在这里特别提醒读者，前面所描述的纯粹类型，是将许多个体共有的特征集中呈现的结果。现实中的个人通常还具有其他不同程度发展的心理功能。
+
+---
+
 ## 第十章　类型的一般描述 <a id="X_Allgemeine_Beschreibung_der_Typen" href="https://www.gutenberg.org/files/61543/61543-h/61543-h.htm#X_Allgemeine_Beschreibung_der_Typen" title="德文初版，第 473 页"><sup>473</sup></a>
 
 ### A. 引言 <a id="A_Einleitung" href="https://www.gutenberg.org/files/61543/61543-h/61543-h.htm#A_Einleitung" title="德文初版，第 473 页"><sup>473</sup></a>
