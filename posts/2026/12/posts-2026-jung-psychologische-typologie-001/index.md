@@ -14,7 +14,7 @@ summary: >
   荣格以五个人过一条小溪为例，说明行为相同而动机可以迥异。他回顾自己如何区分内倾与外倾，为什么还要引入思维、情感、感觉和直觉，以及研究者自身的成见怎样影响观察。
 
 parents: []
-related: [posts-2026-jung-psychologische-typen-001, posts-2026-jung-psychologische-typologie-002]
+related: [posts-2026-jung-psychologische-typen-001, posts-2026-jung-psychologische-typologie-002, posts-2026-jung-introversion-extraversion-001]
 
 tags: [c-g-jung, analytical-psychology, psychological-types, introversion, extraversion]
 
@@ -49,7 +49,7 @@ note: >
   书中只列年份，未标明月日。未独立评估可靠度。
 
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-21"
 ---
 
 # ◇ 荣格：心理类型（1928）
@@ -71,6 +71,8 @@ NOTE
 ## 阅读说明
 
 [1921](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　**1928**　·　[1936](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
+
+延伸阅读　·　本站原创 [内倾与外倾可以“五五开”吗？](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-introversion-extraversion-001/)
 
 这篇文章出自荣格《寻求灵魂的现代人》（*Modern Man in Search of a Soul*）第四章《心理学的类型理论》。本篇据 W. S. Dell 与 Cary F. Baynes 合译的 1933 年伦敦初版（第 85—108 页）转译，德文只核对了下列节录。
 

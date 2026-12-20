@@ -14,7 +14,7 @@ summary: >
   一家五个孩子在相同的环境里长大，为什么只有一个人病了？荣格从这个疑问谈到内倾和外倾，继而追问，心理学家自己的性格又会怎样影响他对病人的判断。
 
 parents: []
-related: [posts-2026-jung-psychologische-typen-001, posts-2026-jung-psychologische-typologie-001]
+related: [posts-2026-jung-psychologische-typen-001, posts-2026-jung-psychologische-typologie-001, posts-2026-jung-introversion-extraversion-001]
 
 tags: [c-g-jung, analytical-psychology, psychological-types, introversion, extraversion]
 
@@ -48,7 +48,7 @@ note: >
   据 1936 年 2 月德文初刊全译。刊期只标年月，未见具体日期。未独立评估可靠度。
 
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-21"
 ---
 
 # ◇ 荣格：心理类型（1936）
@@ -68,6 +68,8 @@ NOTE
 ## 阅读说明
 
 [1921](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typen-001/)　·　[1928](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　**1936**
+
+延伸阅读　·　本站原创 [内倾与外倾可以“五五开”吗？](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-introversion-extraversion-001/)
 
 在[1928 年的演讲](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/#parents)里，荣格问过，为什么同一家里的四个孩子，一个患了癔症，一个患了强迫性神经症，一个患了精神病，第四个看起来却毫无反应？八年后，他又举了[一家五个孩子](#family)的例子。兄弟姐妹几个都吃过同样的苦头，偏偏只有一个人病了。倘若把这些苦楚一一列举出来就算找到了病因，其余四个人为什么没有生病？荣格要追究的，正是各人怎样领受、怎样消化这些遭遇。
 

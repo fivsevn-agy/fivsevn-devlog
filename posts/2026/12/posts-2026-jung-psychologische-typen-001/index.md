@@ -14,7 +14,7 @@ summary: >
   荣格区分内倾与外倾两种一般态度，分别考察意识与无意识的关系，描述思维、情感、感觉和直觉在两种态度下形成的八种类型，最后讨论主导功能与辅助功能的配合。
 
 parents: []
-related: [posts-2026-jung-psychologische-typologie-001, posts-2026-jung-psychologische-typologie-002]
+related: [posts-2026-jung-psychologische-typologie-001, posts-2026-jung-psychologische-typologie-002, posts-2026-jung-introversion-extraversion-001]
 
 tags: [c-g-jung, analytical-psychology, psychological-types, introversion, extraversion]
 
@@ -50,7 +50,7 @@ note: >
   初版只列出版年份，未标明月日。未独立评估可靠度。
 
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-21"
 ---
 
 # ◇ 荣格：心理类型（1921）
@@ -72,6 +72,8 @@ NOTE
 ## 阅读说明
 
 **1921**　·　[1928](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-001/)　·　[1936](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-psychologische-typologie-002/)
+
+延伸阅读　·　本站原创 [内倾与外倾可以“五五开”吗？](https://devlog.fivsevn.com/posts/2026/12/posts-2026-jung-introversion-extraversion-001/)
 
 ### 关于原著
 
