@@ -47,6 +47,8 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
+- 2026.12.21 [内倾与外倾可以“五五开”吗？](2026/12/posts-2026-jung-introversion-extraversion-001/index.md)
+
 - 2026.12.20 [◇ 荣格：心理类型（1936）](2026/12/posts-2026-jung-psychologische-typologie-002/index.md)
 
 - 2026.12.20 [◇ 荣格：心理类型（1928）](2026/12/posts-2026-jung-psychologische-typologie-001/index.md)
