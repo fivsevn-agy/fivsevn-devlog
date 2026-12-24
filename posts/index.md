@@ -47,6 +47,8 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
+- 2026.12.24 [影视分镜与镜头组接（中英日术语对照）｜ChatGPT 写给五月七日的指导笔记](2026/12/posts-2026-shot-design-editing-001/index.md)
+
 - 2026.12.21 [内倾与外倾可以“五五开”吗？](2026/12/posts-2026-jung-introversion-extraversion-001/index.md)
 
 - 2026.12.20 [◇ 荣格：心理类型（1936）](2026/12/posts-2026-jung-psychologische-typologie-002/index.md)
