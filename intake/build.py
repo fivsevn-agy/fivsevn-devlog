@@ -1405,7 +1405,10 @@ def render_gpt_markdown(config: dict[str, Any], sections_data: dict[str, list[di
             parts.append("No items fetched.")
         parts.append("")
 
-    return "\n".join(parts).rstrip() + "\n"
+    # The Pages build also renders this feed as Markdown. Escape only Liquid
+    # openers in imported text, including nested braces in TeX formulas.
+    markdown = "\n".join(parts).rstrip() + "\n"
+    return re.sub(r"\{(?=[{%])", "&#123;", markdown)
 
 
 def main() -> None:
