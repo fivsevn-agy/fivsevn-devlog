@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="zh-CN" width="760" height="672" viewBox="0 0 760 672" role="img" aria-labelledby="t d">
+<title id="t">同一间咖啡馆的四个观察位置</title><desc id="d">左上是全景，女子在桌边朝右坐，右边门口有拿着包裹的来人。右上是女子抬眼向画右看的近景。左下从她肩后望向来人。右下从她眼睛的高度看门口，不再出现她的肩膀。</desc>
+<rect width="760" height="672" fill="#171a21"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" fill="#e8e8e8">
+<rect x="28" y="23" width="6" height="27" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="50" y="47" font-size="29" font-weight="700" fill="#e8e8e8" text-anchor="start">过肩镜头与主观镜头</text>
+<text x="730" y="46" font-size="23" font-weight="500" fill="#a9b5c3" text-anchor="end">咖啡馆</text>
+<path d="M28 71H732" stroke="#43505b" stroke-width="2" fill="none" />
+<defs>
+<g id="woman">
+<path fill="#45a981" d="M-30 118Q-77 143 -56 240L-43 271L-52 302L32 309L25 264L44 200Q50 180 28 148L13 123Z"/>
+<path fill="#31896e" d="M-30 118Q-77 143 -56 240L-43 271L-52 302L-14 303L-16 221L-22 142Z"/>
+<path fill="#f6af86" d="M-24 53L-24 87L-27 117L2 137L11 116L8 84Z"/>
+<path fill="#d18865" d="M-24 79Q-12 105 10 111L8 88Z"/>
+<path fill="#ffcea8" d="M-30 60L-22 22Q0 0 27 17Q38 26 35 45L35 48L44 62Q45 65 36 66L36 72L33 75L36 78L33 82Q33 97 25 97Q-9 98 -21 76Z"/>
+<path fill="#c47b61" d="M24 75L35 72L33 75L36 78Q31 79 24 75Z"/>
+<path fill="none" stroke="#9a584c" stroke-width="1.35" d="M24 75L34 75"/>
+<circle cx="-50" cy="42" r="19" fill="#121921"/>
+<path fill="#26303b" d="M-65 47Q-64 26 -43 27Q-58 20 -65 36Z"/>
+<path fill="#151c26" d="M-26 89Q-30 77 -41 65C-71 23 -23 -13 14 4Q37 8 38 31Q27 23 17 21Q11 39 2 46L-3 64L-8 56L-17 63L-19 78Z"/>
+<path fill="#283039" d="M-47 42Q-29 15 -1 9Q-39 8 -47 42Z"/>
+<path fill="none" stroke="#19212b" stroke-width="2.7" stroke-linecap="round" d="M8 30Q8 49 -2 56M21 15Q23 29 15 34"/>
+<path fill="#ffcea8" d="M-4 58C-12 46 -20 56 -15 66Q-10 77 -4 71"/>
+<path fill="none" stroke="#c27c5e" stroke-width="1.6" stroke-linecap="round" d="M-13 61Q-12 55 -7 62L-9 66"/>
+<circle cx="-10" cy="72" r="3.4" fill="#fae4a1"/>
+<path fill="#281f25" d="M12 42Q24 35 30 39Q33 42 28 41Q20 41 12 42Z"/>
+<path fill="#fff6e9" d="M16 52Q21 47 30 47Q29 53 27 54Q25 55 16 52Z"/>
+<ellipse cx="26.5" cy="50.7" rx="2.95" ry="3.8" fill="#402c28"/>
+<ellipse cx="27.2" cy="50.45" rx="1.8" ry="2.75" fill="#131923"/>
+<circle cx="26" cy="49.5" r=".8" fill="#fffef2"/>
+<path fill="#221d24" d="M15 53Q19 47 26 46L31 45L30 48Q22 48 15 53Z"/>
+<path fill="none" stroke="#c98569" stroke-width=".9" stroke-linecap="round" d="M19 54Q27 57 29 54M18 47Q21 44 28 44"/>
+<path fill="#6becae" d="M-30 106L2 130L11 110L17 134L4 148L-35 127Z"/>
+<path fill="#225f54" d="M-39 128Q-11 149 6 147L15 138L27 151L11 149L6 174L-3 151Q-29 143 -39 128Z"/>
+<path fill="#6ac99a" d="M-52 160Q-49 134 -26 139Q-7 141 -6 170L-10 223L8 317L-19 325L-49 233Z"/>
+</g>
+</defs>
+<defs>
+<g id="door">
+<path fill="#182631" d="M-76 0H76V220H-76Z"/>
+<path fill="#a4bdbe" d="M-67 8H67V216H-67Z"/>
+<path fill="#c6d5ce" d="M-67 8H67L-67 154Z"/>
+<path fill="#7e9fa7" d="M-67 123H-48V57H-19V92H22V73H45V39H67V174H-67Z"/>
+<path fill="#5a7981" d="M-67 150H67V179H-67Z"/>
+<path fill="#d4ddd1" d="M-67 178H67V216H-67Z"/>
+<path fill="#4c6875" d="M44 8H48V216H44Z"/>
+<path fill="none" stroke="#263341" stroke-width="5" d="M-67 34H67M45 89H54V126H45"/>
+<path fill="#4e626a" d="M-67 214H67V220H-67Z"/>
+</g>
+<g id="courier">
+<ellipse cx="0" cy="181" rx="46" ry="5" fill="#344e57" opacity="0.38"/>
+<path fill="#213042" d="M-24 91L21 91L29 172L10 172L1 112L-9 172H-25Z"/>
+<path fill="#101920" d="M-25 168L-10 168L-9 182H-35Q-35 175 -27 173ZM11 168H29L30 173Q38 175 38 182H11Z"/>
+<path fill="#ce663e" d="M-23 38L-9 31H8L24 38L26 101H-26Z"/>
+<path fill="#ffd0a8" d="M-7 26V34L-1 39L7 34V25Z"/>
+<path fill="#392f2e" d="M-15 16Q-18 32 -9 32H8Q18 26 14 15Z"/>
+<path fill="#ecaa7b" d="M-13 13L-11 26L-6 32L1 33L10 25L12 13Z"/>
+<path d="M-16 16Q-17 -2 -1 0Q14 0 15 16Z" fill="#d96737"/>
+<path d="M-15 11Q-21 12 -24 16H9L15 13Z" fill="#ffad77"/>
+<path fill="none" stroke="#342724" stroke-width="2.5" d="M-9 20H-6M1 20H4"/>
+<path fill="none" stroke="#af6a4b" stroke-width="1.5" d="M-6 27H0"/>
+<path fill="#ffad77" d="M-25 61L-22 37L-8 32L3 44L10 32L24 37L23 60Z"/>
+<path fill="#91562d" d="M-28 49H30V89H-28Z"/>
+<path fill="#deb072" d="M-28 49H19V89H-28Z"/>
+<path fill="#ffe8b6" d="M-8 49H0V60H-8Z"/>
+<path fill="#f4ede2" d="M-22 64H-7V74H-22Z"/>
+<path fill="#8f704e" d="M-20 66H-9V68H-20ZM-20 70H-12V71H-20Z"/>
+<path fill="#cd6336" d="M-24 38Q-35 40 -37 80L-25 93L-17 84L-27 73L-26 53ZM25 38Q34 40 39 80L27 93L19 84L29 73L26 53Z"/>
+<path fill="#ffad77" d="M-37 77L-23 84L-18 94L-32 94Q-39 92 -37 77ZM39 77L24 84L20 94L34 94Q41 92 39 77Z"/>
+<path fill="#f1b287" d="M-26 85L-21 81L-16 85L-10 88L-12 94H-22ZM27 85L22 81L17 85L11 88L13 94H23Z"/>
+</g>
+<g id="cup">
+<path d="M16 3Q29 -1 23 8L17 11" stroke="#f4ead4" stroke-width="3" fill="none"/>
+<path fill="#f4ead4" d="M0 0H20L17 14H4ZM-4 15H24V17H-4Z"/>
+</g>
+<g id="hanging">
+<path d="M0 -90V-6" fill="none" stroke="#101a21" stroke-width="3"/>
+<circle cx="0" cy="4" r="7" fill="#fbd295"/>
+<path d="M-22 4Q-18 -12 -8 -14H8Q18 -12 22 4Z" fill="#18232c"/>
+</g>
+</defs>
+<defs><clipPath id="crop0"><rect x="0" y="0" width="340" height="210"/></clipPath></defs>
+<g transform="translate(28 95)">
+<g clip-path="url(#crop0)">
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#324653" stroke="none" stroke-width="2"/>
+<rect x="0" y="102" width="340" height="56" rx="0" fill="#2b3844" stroke="none" stroke-width="2"/>
+<rect x="0" y="102" width="340" height="5" rx="0" fill="#18252d" stroke="none" stroke-width="2"/>
+<rect x="0" y="158" width="340" height="52" rx="0" fill="#202d36" stroke="none" stroke-width="2"/>
+<path d="M0 8H98V98H0Z" stroke="none" stroke-width="0" fill="#1b2a34" />
+<path d="M0 13H92V92H0Z" stroke="none" stroke-width="0" fill="#435e64" />
+<path d="M0 13H50L0 84Z" stroke="none" stroke-width="0" fill="#547076" />
+<path d="M40 13V92M0 39H92" stroke="#243943" stroke-width="4" fill="none" />
+<use xlink:href="#hanging" transform="translate(139 26) scale(1.05000) rotate(0)"/>
+<use xlink:href="#door" transform="translate(253 6) scale(0.74000) rotate(0)"/>
+<path d="M201 169H306L340 210H105Z" stroke="none" stroke-width="0" fill="#32434a" />
+<use xlink:href="#courier" transform="translate(251 34) scale(0.80000) rotate(0)"/>
+<path d="M24 115L28 185M26 159H87L89 185" stroke="#131b20" stroke-width="7" fill="none" />
+<path d="M34 136H89Q110 137 103 162V185H89L84 158H34Z" stroke="none" stroke-width="0" fill="#101820" />
+<use xlink:href="#woman" transform="translate(57 58) scale(0.26500) rotate(-7)"/>
+<path d="M58 117L75 135H98" stroke="#70cda0" stroke-width="8" fill="none" />
+<path d="M98 136H110" stroke="#ffcea8" stroke-width="6" fill="none" />
+<use xlink:href="#cup" transform="translate(111 125) scale(0.81000) rotate(0)"/>
+<use xlink:href="#cup" transform="translate(156 125) scale(0.81000) rotate(0)"/>
+<path d="M91 142H186M138 142V189M111 189H166" stroke="#121921" stroke-width="7" fill="none" />
+<path d="M90 140H187" stroke="#a8774d" stroke-width="5" fill="none" />
+</g>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="28" y="344" font-size="25" font-weight="700" fill="#6becae" text-anchor="start">01</text>
+<text x="80" y="344" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="start">全景</text>
+<defs><clipPath id="crop1"><rect x="0" y="0" width="340" height="210"/></clipPath></defs>
+<g transform="translate(392 95)">
+<g clip-path="url(#crop1)">
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#324653" stroke="none" stroke-width="2"/>
+<rect x="0" y="152" width="340" height="56" rx="0" fill="#2b3844" stroke="none" stroke-width="2"/>
+<rect x="0" y="152" width="340" height="5" rx="0" fill="#18252d" stroke="none" stroke-width="2"/>
+<rect x="0" y="208" width="340" height="2" rx="0" fill="#202d36" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="66" height="126" rx="0" fill="#263741" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="56" height="118" rx="0" fill="#486169" stroke="none" stroke-width="2"/>
+<rect x="0" y="38" width="59" height="7" rx="0" fill="#2a3e46" stroke="none" stroke-width="2"/>
+<use xlink:href="#woman" transform="translate(103 17) scale(1.27000) rotate(-7)"/>
+</g>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="392" y="344" font-size="25" font-weight="700" fill="#6becae" text-anchor="start">02</text>
+<text x="444" y="344" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="start">单人近景</text>
+<defs><clipPath id="crop2"><rect x="0" y="0" width="340" height="210"/></clipPath></defs>
+<g transform="translate(28 380)">
+<g clip-path="url(#crop2)">
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#324653" stroke="none" stroke-width="2"/>
+<rect x="0" y="113" width="340" height="56" rx="0" fill="#2b3844" stroke="none" stroke-width="2"/>
+<rect x="0" y="113" width="340" height="5" rx="0" fill="#18252d" stroke="none" stroke-width="2"/>
+<rect x="0" y="169" width="340" height="41" rx="0" fill="#202d36" stroke="none" stroke-width="2"/>
+<use xlink:href="#door" transform="translate(224 -15) scale(0.92300) rotate(0)"/>
+<use xlink:href="#courier" transform="translate(220 17) scale(0.94900) rotate(0)"/>
+<path d="M162 186H286L317 210H94Z" stroke="none" stroke-width="0" fill="#32434a" />
+<use xlink:href="#hanging" transform="translate(108 26) scale(0.88000) rotate(0)"/>
+<path d="M-8 -16H92Q140 5 123 81L103 119L98 155L154 210H-8Z" stroke="none" stroke-width="0" fill="#101921" />
+<path d="M120 52Q122 68 139 89L129 92Q126 129 117 128L91 127L98 146H60L66 96Z" stroke="none" stroke-width="0" fill="#bc866d" />
+<path d="M0 -16H98Q145 3 127 66L99 84Q82 112 34 135L-9 133Z" stroke="none" stroke-width="0" fill="#141b25" />
+<circle cx="89" cy="110" r="6" fill="#e9d48c"/>
+<path d="M-10 121L77 116L89 137Q151 142 186 210H-10Z" stroke="none" stroke-width="0" fill="#216258" />
+<path d="M74 134Q152 136 186 210H127Q123 182 74 134Z" stroke="none" stroke-width="0" fill="#328474" />
+<path d="M-2 116L86 112L100 134L0 144Z" stroke="none" stroke-width="0" fill="#4ba083" />
+</g>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="28" y="629" font-size="25" font-weight="700" fill="#6becae" text-anchor="start">03</text>
+<text x="80" y="629" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="start">过肩镜头</text>
+<defs><clipPath id="crop3"><rect x="0" y="0" width="340" height="210"/></clipPath></defs>
+<g transform="translate(392 380)">
+<g clip-path="url(#crop3)">
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="#324653" stroke="none" stroke-width="2"/>
+<rect x="0" y="113" width="340" height="56" rx="0" fill="#2b3844" stroke="none" stroke-width="2"/>
+<rect x="0" y="113" width="340" height="5" rx="0" fill="#18252d" stroke="none" stroke-width="2"/>
+<rect x="0" y="169" width="340" height="41" rx="0" fill="#202d36" stroke="none" stroke-width="2"/>
+<use xlink:href="#door" transform="translate(167 -15) scale(0.92300) rotate(0)"/>
+<use xlink:href="#courier" transform="translate(163 17) scale(0.94900) rotate(0)"/>
+<path d="M105 186H229L260 210H37Z" stroke="none" stroke-width="0" fill="#32434a" />
+<use xlink:href="#hanging" transform="translate(51 26) scale(0.88000) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="210" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="392" y="629" font-size="25" font-weight="700" fill="#6becae" text-anchor="start">04</text>
+<text x="444" y="629" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="start">主观镜头</text>
+</g></svg>

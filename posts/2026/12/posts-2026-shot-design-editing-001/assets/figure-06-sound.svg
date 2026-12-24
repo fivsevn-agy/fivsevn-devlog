@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="zh-CN" width="760" height="618" viewBox="0 0 760 618" role="img" aria-labelledby="t d">
+<title id="t">声画同切、J-cut 与 L-cut</title><desc id="d">时间从左向右，画面在上，声音在下。声画同切时两条轨道同时由甲转到乙。J-cut 中乙的声音先进入，L-cut 中甲的声音在画面切换后延续。</desc>
+<rect width="760" height="618" fill="#171a21"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" fill="#e8e8e8">
+<rect x="28" y="23" width="6" height="27" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="50" y="47" font-size="29" font-weight="700" fill="#e8e8e8" text-anchor="start">画面和声音的切点</text>
+<text x="730" y="46" font-size="23" font-weight="500" fill="#a9b5c3" text-anchor="end"></text>
+<path d="M28 71H732" stroke="#43505b" stroke-width="2" fill="none" />
+<text x="570" y="46" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="middle">时间</text>
+<g transform="translate(615 38) rotate(0)">
+<path d="M0 0 H102" stroke="#a9b5c3" stroke-width="3" fill="none" />
+<path d="M115 0l-14 -8.4v16.8Z" stroke="none" stroke-width="0" fill="#a9b5c3" />
+</g>
+<text x="30" y="121" font-size="28" font-weight="700" fill="#e8e8e8" text-anchor="start">声画同切</text>
+<text x="730" y="121" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="end">两轨同时切换</text>
+<text x="28" y="172" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="start">画面</text>
+<rect x="112" y="142" width="310" height="42" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="267" y="172" font-size="25" font-weight="650" fill="#171a21" text-anchor="middle">甲</text>
+<rect x="422" y="142" width="310" height="42" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="577" y="172" font-size="25" font-weight="650" fill="#171a21" text-anchor="middle">乙</text>
+<text x="28" y="219" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="start">声音</text>
+<rect x="112" y="189" width="310" height="42" rx="0" fill="#20453d" stroke="none" stroke-width="2"/>
+<text x="267" y="219" font-size="25" font-weight="650" fill="#6becae" text-anchor="middle">甲</text>
+<rect x="422" y="189" width="310" height="42" rx="0" fill="#50382c" stroke="none" stroke-width="2"/>
+<text x="577" y="219" font-size="25" font-weight="650" fill="#ffad77" text-anchor="middle">乙</text>
+<path d="M422 136v103" stroke="#e8e8e8" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+<path d="M28 257H732" stroke="#43505b" stroke-width="2" fill="none" />
+<text x="30" y="298" font-size="28" font-weight="700" fill="#e8e8e8" text-anchor="start">J-cut</text>
+<text x="730" y="298" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="end">乙的声音先入</text>
+<text x="28" y="349" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="start">画面</text>
+<rect x="112" y="319" width="310" height="42" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="267" y="349" font-size="25" font-weight="650" fill="#171a21" text-anchor="middle">甲</text>
+<rect x="422" y="319" width="310" height="42" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="577" y="349" font-size="25" font-weight="650" fill="#171a21" text-anchor="middle">乙</text>
+<text x="28" y="396" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="start">声音</text>
+<rect x="112" y="366" width="184" height="42" rx="0" fill="#20453d" stroke="none" stroke-width="2"/>
+<text x="204" y="396" font-size="25" font-weight="650" fill="#6becae" text-anchor="middle">甲</text>
+<rect x="296" y="366" width="436" height="42" rx="0" fill="#50382c" stroke="none" stroke-width="2"/>
+<text x="514" y="396" font-size="25" font-weight="650" fill="#ffad77" text-anchor="middle">乙</text>
+<path d="M422 313v103" stroke="#e8e8e8" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+<path d="M296.0 365v44" stroke="#e8e8e8" stroke-width="2.5" fill="none" />
+<path d="M28 434H732" stroke="#43505b" stroke-width="2" fill="none" />
+<text x="30" y="475" font-size="28" font-weight="700" fill="#e8e8e8" text-anchor="start">L-cut</text>
+<text x="730" y="475" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="end">甲的声音延续</text>
+<text x="28" y="526" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="start">画面</text>
+<rect x="112" y="496" width="310" height="42" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="267" y="526" font-size="25" font-weight="650" fill="#171a21" text-anchor="middle">甲</text>
+<rect x="422" y="496" width="310" height="42" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="577" y="526" font-size="25" font-weight="650" fill="#171a21" text-anchor="middle">乙</text>
+<text x="28" y="573" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="start">声音</text>
+<rect x="112" y="543" width="436" height="42" rx="0" fill="#20453d" stroke="none" stroke-width="2"/>
+<text x="330" y="573" font-size="25" font-weight="650" fill="#6becae" text-anchor="middle">甲</text>
+<rect x="548" y="543" width="184" height="42" rx="0" fill="#50382c" stroke="none" stroke-width="2"/>
+<text x="640" y="573" font-size="25" font-weight="650" fill="#ffad77" text-anchor="middle">乙</text>
+<path d="M422 490v103" stroke="#e8e8e8" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+<path d="M548.0 542v44" stroke="#e8e8e8" stroke-width="2.5" fill="none" />
+</g></svg>

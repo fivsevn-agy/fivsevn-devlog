@@ -1,0 +1,62 @@
+/* Page-local additions for the film glossary. All text inherits devlog's type. */
+#film-lookup {
+  margin: 1.2em 0;
+  padding: .9rem 0;
+  border-block: 1px solid var(--border);
+}
+#film-lookup[hidden] {display: none}
+#film-lookup label {display:block; font-weight:700; color:var(--text); margin-bottom:.5em}
+#film-lookup input {
+  box-sizing: border-box; padding: .58em .75em;
+  min-width: 0; width: min(100%,34rem); color:var(--text);
+  background:var(--panel); border:1px solid #586371; border-radius:4px;
+  font-size:16px; color-scheme:dark;
+}
+#film-lookup input:focus-visible {outline:2px solid var(--accent); outline-offset:2px}
+#film-lookup output {display:block; margin-top:.45rem; color:var(--muted)}
+#film-lookup ul {padding:0; margin:.45em 0 0; max-height:44vh; overflow:auto; overscroll-behavior:contain}
+#film-lookup li {list-style:none; border-top:1px solid var(--border); padding:.55em 0; overflow-wrap:anywhere}
+#film-lookup li span {display:block; color:#b5bfc9}
+#film-lookup ~ table {
+  display:table; width:100%; table-layout:fixed;
+  border-collapse:collapse; margin:1rem 0 1.6rem;
+}
+#film-lookup ~ table :is(td,th) {
+  padding:.68em .65em;
+  vertical-align:top;
+  white-space:normal; overflow-wrap:anywhere; text-align:left;
+  border:0!important; border-bottom:1px solid var(--border)!important;
+}
+#film-lookup ~ table th {color:var(--text); border-bottom-color:#57636f!important}
+#film-lookup ~ table td:first-child {color:var(--text); font-weight:600}
+#film-lookup ~ table th:nth-child(1) {width:17%}
+#film-lookup ~ table th:nth-child(2) {width:21%}
+#film-lookup ~ table th:nth-child(3):not(:last-child) {width:22%}
+#film-lookup ~ table tr {scroll-margin-top:16vh}
+#film-lookup ~ table tr:target {outline:1px solid var(--accent); outline-offset:-1px}
+#film-lookup ~ table tr:target td:first-child {color:var(--accent)!important}
+#film-lookup ~ p img {display:block; margin:1.5rem auto .45rem; max-width:100%;height:auto}
+#film-lookup ~ h2 {margin-top:2.4em}
+#film-lookup ~ p a[href="#film-index"] {display:inline-block; margin-top: .6em}
+@media(max-width:740px) {
+  #film-lookup ~ table, #film-lookup ~ table tbody {display:block; width:100%}
+  #film-lookup ~ table thead {
+    position:absolute; width:1px; height:1px; padding:0; overflow:hidden;
+    clip-path:inset(50%); white-space:nowrap;
+  }
+  #film-lookup ~ table tbody tr {
+    display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:.22em .8em; padding:.87rem .4rem;
+    border:0!important; border-top:1px solid #374047!important;
+  }
+  #film-lookup ~ table tbody td {
+    padding:0; border:0!important; display:block;
+    grid-column:1/-1; min-width:0;
+  }
+  #film-lookup ~ table tbody tr:has(td:nth-child(4)) td:nth-child(2) {grid-column:1}
+  #film-lookup ~ table tbody tr:has(td:nth-child(4)) td:nth-child(3) {grid-column:2}
+  #film-lookup ~ table tbody td:last-child {color:#c0c9d2}
+  #film-lookup ~ table tbody td:first-child {font-size:14px!important}
+  #film-lookup ~ table tbody tr td[data-label]::before {content:attr(data-label) "　";color:#90c6b2}
+}
+@media print {#film-lookup, a[href="#film-index"] {display:none} tr,img {break-inside:avoid}}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="zh-CN" width="760" height="655" viewBox="0 0 760 655" role="img" aria-labelledby="t d">
+<title id="t">180° 原则与关系轴线</title><desc id="d">甲在左，乙在右。轴线下方的机位 1 拍甲、机位 2 拍乙，切换时两人相向。轴线上方的机位 3 拍乙，若从 1 切到 3，两人都望向画面右边。</desc>
+<rect width="760" height="655" fill="#171a21"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" fill="#e8e8e8">
+<rect x="28" y="23" width="6" height="27" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="50" y="47" font-size="29" font-weight="700" fill="#e8e8e8" text-anchor="start">180° 原则与关系轴线</text>
+<text x="730" y="46" font-size="23" font-weight="500" fill="#a9b5c3" text-anchor="end">俯视图</text>
+<path d="M28 71H732" stroke="#43505b" stroke-width="2" fill="none" />
+<defs><g id="cam"><rect x="-19" y="-14" width="34" height="28" rx="4"/><path d="M17 -6L30 -13V13L17 6Z"/></g></defs>
+<path d="M28 216H732" stroke="#a9b5c3" stroke-width="2" fill="none" stroke-dasharray="8 7"/>
+<circle cx="145" cy="216" r="30" fill="#e8e8e8"/>
+<text x="145" y="225" font-size="25" font-weight="700" fill="#171a21" text-anchor="middle">甲</text>
+<g transform="translate(187 216) rotate(0)">
+<path d="M0 0 H53" stroke="#e8e8e8" stroke-width="3" fill="none" />
+<path d="M65 0l-13 -7.8v15.6Z" stroke="none" stroke-width="0" fill="#e8e8e8" />
+</g>
+<circle cx="615" cy="216" r="30" fill="#e8e8e8"/>
+<text x="615" y="225" font-size="25" font-weight="700" fill="#171a21" text-anchor="middle">乙</text>
+<g transform="translate(573 216) rotate(180)">
+<path d="M0 0 H53" stroke="#e8e8e8" stroke-width="3" fill="none" />
+<path d="M65 0l-13 -7.8v15.6Z" stroke="none" stroke-width="0" fill="#e8e8e8" />
+</g>
+<rect x="299" y="192" width="162" height="46" rx="0" fill="#171a21" stroke="none" stroke-width="2"/>
+<text x="380" y="224" font-size="25" font-weight="500" fill="#a9b5c3" text-anchor="middle">关系轴线</text>
+<use xlink:href="#cam" transform="translate(560 334) rotate(-164.13)" fill="#6becae"/>
+<g transform="translate(525.37 324.15) rotate(-164.13)">
+<path d="M0 0 H341.45" stroke="#6becae" stroke-width="2.5" fill="none" />
+<path d="M353.45 0l-13 -7.8v15.6Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+<text x="596" y="343" font-size="25" font-weight="600" fill="#6becae" text-anchor="start">机位 1</text>
+<use xlink:href="#cam" transform="translate(200 334) rotate(-15.87)" fill="#6becae"/>
+<g transform="translate(234.63 324.15) rotate(-15.87)">
+<path d="M0 0 H341.45" stroke="#6becae" stroke-width="2.5" fill="none" />
+<path d="M353.45 0l-13 -7.8v15.6Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+<text x="164" y="343" font-size="25" font-weight="600" fill="#6becae" text-anchor="end">机位 2</text>
+<use xlink:href="#cam" transform="translate(200 103) rotate(15.23)" fill="#ffad77"/>
+<g transform="translate(234.74 112.46) rotate(15.23)">
+<path d="M0 0 H340.11" stroke="#ffad77" stroke-width="2.5" fill="none" />
+<path d="M352.11 0l-13 -7.8v15.6Z" stroke="none" stroke-width="0" fill="#ffad77" />
+</g>
+<text x="164" y="112" font-size="25" font-weight="600" fill="#ffad77" text-anchor="end">机位 3</text>
+<path d="M28 369H732" stroke="#43505b" stroke-width="2" fill="none" />
+<rect x="28" y="394" width="224" height="126" rx="2" fill="#1d222b" stroke="#43505b" stroke-width="2"/>
+<g transform="translate(94 453) scale(1 1)">
+<path d="M-46 66Q-46 50 -19 40L-16 28C-21 18 -31 12 -31 -4C-31 -43 23 -47 27 -14L27 -9L35 2L27 4Q26 26 17 26H11L12 39Q44 47 46 66Z" stroke="none" stroke-width="0" fill="#e8e8e8" />
+<circle cx="16" cy="-9" r="3.7" fill="#171a21"/>
+<g transform="translate(48 -9) rotate(0)">
+<path d="M0 0 H63" stroke="#6becae" stroke-width="3" fill="none" />
+<path d="M77 0l-15 -9v18Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+</g>
+<text x="140" y="556" font-size="25" font-weight="600" fill="#6becae" text-anchor="middle">1　甲向右</text>
+<rect x="268" y="394" width="224" height="126" rx="2" fill="#1d222b" stroke="#43505b" stroke-width="2"/>
+<g transform="translate(426 453) scale(-1 1)">
+<path d="M-46 66Q-46 50 -19 40L-16 28C-21 18 -31 12 -31 -4C-31 -43 23 -47 27 -14L27 -9L35 2L27 4Q26 26 17 26H11L12 39Q44 47 46 66Z" stroke="none" stroke-width="0" fill="#e8e8e8" />
+<circle cx="16" cy="-9" r="3.7" fill="#171a21"/>
+<g transform="translate(48 -9) rotate(0)">
+<path d="M0 0 H63" stroke="#6becae" stroke-width="3" fill="none" />
+<path d="M77 0l-15 -9v18Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+</g>
+<text x="380" y="556" font-size="25" font-weight="600" fill="#6becae" text-anchor="middle">2　乙向左</text>
+<rect x="508" y="394" width="224" height="126" rx="2" fill="#1d222b" stroke="#43505b" stroke-width="2"/>
+<g transform="translate(574 453) scale(1 1)">
+<path d="M-46 66Q-46 50 -19 40L-16 28C-21 18 -31 12 -31 -4C-31 -43 23 -47 27 -14L27 -9L35 2L27 4Q26 26 17 26H11L12 39Q44 47 46 66Z" stroke="none" stroke-width="0" fill="#e8e8e8" />
+<circle cx="16" cy="-9" r="3.7" fill="#171a21"/>
+<g transform="translate(48 -9) rotate(0)">
+<path d="M0 0 H63" stroke="#ffad77" stroke-width="3" fill="none" />
+<path d="M77 0l-15 -9v18Z" stroke="none" stroke-width="0" fill="#ffad77" />
+</g>
+</g>
+<text x="620" y="556" font-size="25" font-weight="600" fill="#ffad77" text-anchor="middle">3　乙向右</text>
+<path d="M28 582H732" stroke="#43505b" stroke-width="2" fill="none" />
+<text x="190" y="628" font-size="25" font-weight="600" fill="#6becae" text-anchor="middle">1 接 2，视线相对</text>
+<text x="570" y="628" font-size="25" font-weight="600" fill="#ffad77" text-anchor="middle">1 接 3，视线同向</text>
+</g></svg>

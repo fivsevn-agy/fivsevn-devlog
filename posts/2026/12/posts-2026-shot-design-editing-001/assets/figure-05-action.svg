@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="zh-CN" width="760" height="535" viewBox="0 0 760 535" role="img" aria-labelledby="t d">
+<title id="t">动作匹配剪辑</title><desc id="d">两条素材都拍了伸手、握住杯耳、提起、送到嘴边四个阶段。成片用中景拍到握住杯耳，换成特写接着提起，握杯动作只出现一次。</desc>
+<rect width="760" height="535" fill="#171a21"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" fill="#e8e8e8">
+<rect x="28" y="23" width="6" height="27" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="50" y="47" font-size="29" font-weight="700" fill="#e8e8e8" text-anchor="start">同一次端杯动作</text>
+<text x="730" y="46" font-size="23" font-weight="500" fill="#a9b5c3" text-anchor="end">两条完整素材</text>
+<path d="M28 71H732" stroke="#43505b" stroke-width="2" fill="none" />
+<defs>
+<g id="cup">
+<path fill="none" stroke="#e2ddd0" stroke-width="7" d="M8 10C-33 -6 -22 40 9 35"/>
+<path fill="#f7f1df" d="M0 0H54L51 31Q50 43 41 45H13Q4 43 3 31Z"/>
+<path fill="#cbc5b7" d="M0 0H6L9 31Q10 42 15 45H13Q4 43 3 31Z"/>
+<path d="M3 0H51" fill="none" stroke="#925c3e" stroke-linecap="round" stroke-width="2.5"/>
+</g>
+<g id="grip">
+<path fill="#55af8a" d="M-99 18H-44L-41 50L-99 57Z"/>
+<path fill="#ffc89d" d="M-46 20L-35 18L-27 8Q-25 5 -19 5L-6 6Q-1 9 -7 13L-17 15L-11 17Q-7 18 -8 22L-11 25Q-7 29 -12 32L-14 33Q-11 39 -16 41L-21 43Q-25 46 -33 45L-46 43Z"/>
+<path fill="none" stroke="#c78360" stroke-linecap="round" stroke-width="1.6" d="M-23 18L-12 17M-24 25L-11 25M-23 32L-14 33"/>
+<path fill="#6becae" d="M-52 17H-41L-40 51H-50Z"/>
+</g></defs>
+<text x="27" y="152" font-size="25" font-weight="600" fill="#e8e8e8" text-anchor="start">动作</text>
+<defs><clipPath id="frame0"><rect x="0" y="0" width="148" height="119"/></clipPath></defs>
+<g transform="translate(118 87)" clip-path="url(#frame0)">
+<rect x="0" y="0" width="148" height="119" rx="0" fill="#30434f" stroke="none" stroke-width="2"/>
+<rect x="0" y="100" width="148" height="19" rx="0" fill="#202c38" stroke="none" stroke-width="2"/>
+<rect x="0" y="100" width="148" height="4" rx="0" fill="#b58d65" stroke="none" stroke-width="2"/>
+<use xlink:href="#cup" x="87" y="55"/>
+<path d="M0 55H14L26 48L53 47Q60 50 54 54L35 58L49 60Q54 61 52 65L48 68Q52 74 45 76Q47 82 42 83L29 85L0 82Z" stroke="none" stroke-width="0" fill="#ffc89d" />
+<path d="M33 65L48 68M32 73L45 76" stroke="#c78360" stroke-width="1.6" fill="none" />
+<rect x="0" y="52" width="13" height="34" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<g transform="translate(16 30) rotate(0)">
+<path d="M0 0 H31" stroke="#6becae" stroke-width="3" fill="none" />
+<path d="M40 0l-10 -6v12Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+</g>
+<defs><clipPath id="frame1"><rect x="0" y="0" width="148" height="119"/></clipPath></defs>
+<g transform="translate(272 87)" clip-path="url(#frame1)">
+<rect x="0" y="0" width="148" height="119" rx="0" fill="#30434f" stroke="none" stroke-width="2"/>
+<rect x="0" y="100" width="148" height="19" rx="0" fill="#202c38" stroke="none" stroke-width="2"/>
+<rect x="0" y="100" width="148" height="4" rx="0" fill="#b58d65" stroke="none" stroke-width="2"/>
+<use xlink:href="#cup" x="87" y="55"/>
+<use xlink:href="#grip" x="87" y="55"/>
+</g>
+<defs><clipPath id="frame2"><rect x="0" y="0" width="148" height="119"/></clipPath></defs>
+<g transform="translate(426 87)" clip-path="url(#frame2)">
+<rect x="0" y="0" width="148" height="119" rx="0" fill="#30434f" stroke="none" stroke-width="2"/>
+<rect x="0" y="100" width="148" height="19" rx="0" fill="#202c38" stroke="none" stroke-width="2"/>
+<rect x="0" y="100" width="148" height="4" rx="0" fill="#b58d65" stroke="none" stroke-width="2"/>
+<use xlink:href="#cup" x="83" y="27"/>
+<use xlink:href="#grip" x="83" y="27"/>
+<g transform="translate(26 33) rotate(-90)">
+<path d="M0 0 H17" stroke="#6becae" stroke-width="3" fill="none" />
+<path d="M26 0l-10 -6v12Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+</g>
+<defs><clipPath id="frame3"><rect x="0" y="0" width="148" height="119"/></clipPath></defs>
+<g transform="translate(580 87)" clip-path="url(#frame3)">
+<rect x="0" y="0" width="148" height="119" rx="0" fill="#30434f" stroke="none" stroke-width="2"/>
+<path d="M0 0H50L65 16L58 20L59 27L65 31L59 36L55 49Q51 56 28 49L10 83H0Z" stroke="none" stroke-width="0" fill="#ffcea8" />
+<path d="M44 29L59 27L65 31L59 36Z" stroke="none" stroke-width="0" fill="#c47b61" />
+<path d="M45 30L64 31" stroke="#9a584c" stroke-width="2" fill="none" />
+<use xlink:href="#cup" x="65" y="31"/>
+<use xlink:href="#grip" x="65" y="31"/>
+</g>
+<text x="27" y="258" font-size="25" font-weight="600" fill="#e8e8e8" text-anchor="start">中景</text>
+<rect x="118" y="220" width="148" height="54" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="192" y="256" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">伸手</text>
+<rect x="272" y="220" width="148" height="54" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="346" y="256" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">握住杯耳</text>
+<rect x="426" y="220" width="148" height="54" rx="0" fill="#29313c" stroke="none" stroke-width="2"/>
+<text x="500" y="256" font-size="25" font-weight="600" fill="#a9b5c3" text-anchor="middle">提起</text>
+<rect x="580" y="220" width="148" height="54" rx="0" fill="#29313c" stroke="none" stroke-width="2"/>
+<text x="654" y="256" font-size="25" font-weight="600" fill="#a9b5c3" text-anchor="middle">送到嘴边</text>
+<text x="27" y="322" font-size="25" font-weight="600" fill="#e8e8e8" text-anchor="start">特写</text>
+<rect x="118" y="284" width="148" height="54" rx="0" fill="#29313c" stroke="none" stroke-width="2"/>
+<text x="192" y="320" font-size="25" font-weight="600" fill="#a9b5c3" text-anchor="middle">伸手</text>
+<rect x="272" y="284" width="148" height="54" rx="0" fill="#29313c" stroke="none" stroke-width="2"/>
+<text x="346" y="320" font-size="25" font-weight="600" fill="#a9b5c3" text-anchor="middle">握住杯耳</text>
+<rect x="426" y="284" width="148" height="54" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="500" y="320" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">提起</text>
+<rect x="580" y="284" width="148" height="54" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="654" y="320" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">送到嘴边</text>
+<text x="27" y="447" font-size="25" font-weight="600" fill="#e8e8e8" text-anchor="start">成片</text>
+<rect x="118" y="409" width="148" height="54" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="192" y="445" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">伸手</text>
+<rect x="272" y="409" width="148" height="54" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="346" y="445" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">握住杯耳</text>
+<rect x="426" y="409" width="148" height="54" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="500" y="445" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">提起</text>
+<rect x="580" y="409" width="148" height="54" rx="0" fill="#ffad77" stroke="none" stroke-width="2"/>
+<text x="654" y="445" font-size="25" font-weight="600" fill="#171a21" text-anchor="middle">送到嘴边</text>
+<text x="423" y="382" font-size="24" font-weight="600" fill="#e8e8e8" text-anchor="middle">切点</text>
+<g transform="translate(423 388) rotate(90)">
+<path d="M0 0 H13" stroke="#e8e8e8" stroke-width="2.6" fill="none" />
+<path d="M22 0l-10 -6v12Z" stroke="none" stroke-width="0" fill="#e8e8e8" />
+</g>
+<g transform="translate(268 350) rotate(90)">
+<path d="M0 0 H38" stroke="#6becae" stroke-width="3" fill="none" />
+<path d="M49 0l-12 -7.2v14.4Z" stroke="none" stroke-width="0" fill="#6becae" />
+</g>
+<g transform="translate(576 350) rotate(90)">
+<path d="M0 0 H38" stroke="#ffad77" stroke-width="3" fill="none" />
+<path d="M49 0l-12 -7.2v14.4Z" stroke="none" stroke-width="0" fill="#ffad77" />
+</g>
+<path d="M118 471V480H420V471" stroke="#6becae" stroke-width="2" fill="none" />
+<path d="M426 471V480H728V471" stroke="#ffad77" stroke-width="2" fill="none" />
+<text x="269" y="514" font-size="25" font-weight="600" fill="#6becae" text-anchor="middle">中景</text>
+<text x="577" y="514" font-size="25" font-weight="600" fill="#ffad77" text-anchor="middle">特写</text>
+</g></svg>

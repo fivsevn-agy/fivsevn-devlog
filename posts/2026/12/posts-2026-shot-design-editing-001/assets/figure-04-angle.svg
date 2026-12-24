@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="zh-CN" width="760" height="515" viewBox="0 0 760 515" role="img" aria-labelledby="t d">
+<title id="t">30° 经验法则与相邻机位的角度差</title><desc id="d">在主体和机位距离相同的条件下，对比两机位在主体处形成的 15° 与 45° 夹角。30° 只是参考值。</desc>
+<rect width="760" height="515" fill="#171a21"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" fill="#e8e8e8">
+<rect x="28" y="23" width="6" height="27" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="50" y="47" font-size="29" font-weight="700" fill="#e8e8e8" text-anchor="start">30° 经验法则</text>
+<text x="730" y="46" font-size="23" font-weight="500" fill="#a9b5c3" text-anchor="end">相邻机位俯视图</text>
+<path d="M28 71H732" stroke="#43505b" stroke-width="2" fill="none" />
+<defs><g id="cam"><rect x="-19" y="-14" width="34" height="28" rx="4"/><path d="M17 -6L30 -13V13L17 6Z"/></g></defs>
+<path d="M380 96V418" stroke="#43505b" stroke-width="2" fill="none" />
+<path d="M190 150L171.07 293.76A145 145 0 0 0 208.93 293.76Z" stroke="none" stroke-width="0" fill="#ffad77" opacity="0.14"/>
+<path d="M171.07 293.76A145 145 0 0 0 208.93 293.76" stroke="#ffad77" stroke-width="4" fill="none" />
+<path d="M187.91 165.86L161.02 370.1" stroke="#ffad77" stroke-width="2.5" fill="none" />
+<use xlink:href="#cam" transform="translate(161.02 370.1) rotate(-82.5)" fill="#ffad77"/>
+<path d="M192.09 165.86L218.98 370.1" stroke="#ffad77" stroke-width="2.5" fill="none" />
+<use xlink:href="#cam" transform="translate(218.98 370.1) rotate(-97.5)" fill="#ffad77"/>
+<circle cx="190" cy="150" r="13" fill="#e8e8e8"/>
+<text x="190" y="124" font-size="23" font-weight="500" fill="#e8e8e8" text-anchor="middle">同一主体</text>
+<text x="190" y="428" font-size="31" font-weight="700" fill="#ffad77" text-anchor="middle">15°</text>
+<path d="M570 150L514.51 283.96A145 145 0 0 0 625.49 283.96Z" stroke="none" stroke-width="0" fill="#6becae" opacity="0.14"/>
+<path d="M514.51 283.96A145 145 0 0 0 625.49 283.96" stroke="#6becae" stroke-width="4" fill="none" />
+<path d="M563.88 164.78L485.04 355.1" stroke="#6becae" stroke-width="2.5" fill="none" />
+<use xlink:href="#cam" transform="translate(485.04 355.1) rotate(-67.5)" fill="#6becae"/>
+<path d="M576.12 164.78L654.96 355.1" stroke="#6becae" stroke-width="2.5" fill="none" />
+<use xlink:href="#cam" transform="translate(654.96 355.1) rotate(-112.5)" fill="#6becae"/>
+<circle cx="570" cy="150" r="13" fill="#e8e8e8"/>
+<text x="570" y="124" font-size="23" font-weight="500" fill="#e8e8e8" text-anchor="middle">同一主体</text>
+<text x="570" y="428" font-size="31" font-weight="700" fill="#6becae" text-anchor="middle">45°</text>
+<path d="M28 450H732" stroke="#43505b" stroke-width="2" fill="none" />
+<text x="380" y="491" font-size="24" font-weight="500" fill="#a9b5c3" text-anchor="middle">以主体为顶点，量两个机位之间的夹角。</text>
+</g></svg>

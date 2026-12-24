@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="zh-CN" width="760" height="864" viewBox="0 0 760 864" role="img" aria-labelledby="t d">
+<title id="t">六种取景范围</title><desc id="d">同一人物由全身到眼部。按从左往右、从上往下的顺序，依次为全身、膝上、腰上、胸上、脸部特写和眼部大特写。</desc>
+<rect width="760" height="864" fill="#171a21"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Microsoft YaHei&quot;, sans-serif" fill="#e8e8e8">
+<rect x="28" y="23" width="6" height="27" rx="0" fill="#6becae" stroke="none" stroke-width="2"/>
+<text x="50" y="47" font-size="29" font-weight="700" fill="#e8e8e8" text-anchor="start">景别与取景范围</text>
+<text x="730" y="46" font-size="23" font-weight="500" fill="#a9b5c3" text-anchor="end">同一人物</text>
+<path d="M28 71H732" stroke="#43505b" stroke-width="2" fill="none" />
+<defs>
+<g id="woman">
+<path fill="#45a981" d="M-30 118Q-77 143 -56 240L-43 271L-52 302L32 309L25 264L44 200Q50 180 28 148L13 123Z"/>
+<path fill="#31896e" d="M-30 118Q-77 143 -56 240L-43 271L-52 302L-14 303L-16 221L-22 142Z"/>
+<path fill="#f6af86" d="M-24 53L-24 87L-27 117L2 137L11 116L8 84Z"/>
+<path fill="#d18865" d="M-24 79Q-12 105 10 111L8 88Z"/>
+<path fill="#ffcea8" d="M-30 60L-22 22Q0 0 27 17Q38 26 35 45L35 48L44 62Q45 65 36 66L36 72L33 75L36 78L33 82Q33 97 25 97Q-9 98 -21 76Z"/>
+<path fill="#c47b61" d="M24 75L35 72L33 75L36 78Q31 79 24 75Z"/>
+<path fill="none" stroke="#9a584c" stroke-width="1.35" d="M24 75L34 75"/>
+<circle cx="-50" cy="42" r="19" fill="#121921"/>
+<path fill="#26303b" d="M-65 47Q-64 26 -43 27Q-58 20 -65 36Z"/>
+<path fill="#151c26" d="M-26 89Q-30 77 -41 65C-71 23 -23 -13 14 4Q37 8 38 31Q27 23 17 21Q11 39 2 46L-3 64L-8 56L-17 63L-19 78Z"/>
+<path fill="#283039" d="M-47 42Q-29 15 -1 9Q-39 8 -47 42Z"/>
+<path fill="none" stroke="#19212b" stroke-width="2.7" stroke-linecap="round" d="M8 30Q8 49 -2 56M21 15Q23 29 15 34"/>
+<path fill="#ffcea8" d="M-4 58C-12 46 -20 56 -15 66Q-10 77 -4 71"/>
+<path fill="none" stroke="#c27c5e" stroke-width="1.6" stroke-linecap="round" d="M-13 61Q-12 55 -7 62L-9 66"/>
+<circle cx="-10" cy="72" r="3.4" fill="#fae4a1"/>
+<path fill="#281f25" d="M12 42Q24 35 30 39Q33 42 28 41Q20 41 12 42Z"/>
+<path fill="#fff6e9" d="M16 52Q21 47 30 47Q29 53 27 54Q25 55 16 52Z"/>
+<ellipse cx="26.5" cy="50.7" rx="2.95" ry="3.8" fill="#402c28"/>
+<ellipse cx="27.2" cy="50.45" rx="1.8" ry="2.75" fill="#131923"/>
+<circle cx="26" cy="49.5" r=".8" fill="#fffef2"/>
+<path fill="#221d24" d="M15 53Q19 47 26 46L31 45L30 48Q22 48 15 53Z"/>
+<path fill="none" stroke="#c98569" stroke-width=".9" stroke-linecap="round" d="M19 54Q27 57 29 54M18 47Q21 44 28 44"/>
+<path fill="#6becae" d="M-30 106L2 130L11 110L17 134L4 148L-35 127Z"/>
+<path fill="#225f54" d="M-39 128Q-11 149 6 147L15 138L27 151L11 149L6 174L-3 151Q-29 143 -39 128Z"/>
+<path fill="#6ac99a" d="M-52 160Q-49 134 -26 139Q-7 141 -6 170L-10 223L8 317L-19 325L-49 233Z"/>
+</g>
+<g id="standing">
+<path fill="#151d28" d="M-43 278L21 278Q41 303 36 340L50 465L53 657L17 657L0 470L-38 349Z"/>
+<path fill="#202c38" d="M-43 278L22 283L8 355L-13 462L-31 658L-70 658L-55 455L-58 335Q-60 302 -43 278Z"/>
+<path fill="#101721" d="M-69 648L-32 648L-25 661L4 674Q9 676 9 688H-72ZM18 648L53 648L56 661L84 674Q90 676 90 688H16Z"/>
+<path d="M-72 688H9M16 688H90" fill="none" stroke="#71828c" stroke-width="3"/>
+<use xlink:href="#woman"/>
+<path d="M-13 323L-7 357L7 381Q18 385 19 379L12 361L9 348L19 356Q25 356 22 348L6 319Z" fill="#ffcea8"/>
+<path d="M-24 313L8 305L13 325L-18 332Z" fill="#6becae"/>
+</g>
+</defs>
+<defs><clipPath id="crop0"><rect x="0" y="0" width="340" height="183"/></clipPath></defs>
+<g transform="translate(28 92)">
+<g clip-path="url(#crop0)">
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#344553" stroke="none" stroke-width="2"/>
+<path d="M0 0H345L125 201H0Z" stroke="none" stroke-width="0" fill="#3d525e" />
+<use xlink:href="#standing" transform="translate(147 8.41) scale(0.24016) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="198" y="312" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="middle">全身</text>
+<defs><clipPath id="crop1"><rect x="0" y="0" width="340" height="183"/></clipPath></defs>
+<g transform="translate(392 92)">
+<g clip-path="url(#crop1)">
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#344553" stroke="none" stroke-width="2"/>
+<path d="M0 0H345L125 201H0Z" stroke="none" stroke-width="0" fill="#3d525e" />
+<use xlink:href="#standing" transform="translate(147 9.59) scale(0.38365) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="562" y="312" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="middle">膝上</text>
+<defs><clipPath id="crop2"><rect x="0" y="0" width="340" height="183"/></clipPath></defs>
+<g transform="translate(28 342)">
+<g clip-path="url(#crop2)">
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#344553" stroke="none" stroke-width="2"/>
+<path d="M0 0H345L125 201H0Z" stroke="none" stroke-width="0" fill="#3d525e" />
+<use xlink:href="#standing" transform="translate(147 13.84) scale(0.62887) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="198" y="562" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="middle">腰上</text>
+<defs><clipPath id="crop3"><rect x="0" y="0" width="340" height="183"/></clipPath></defs>
+<g transform="translate(392 342)">
+<g clip-path="url(#crop3)">
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#344553" stroke="none" stroke-width="2"/>
+<path d="M0 0H345L125 201H0Z" stroke="none" stroke-width="0" fill="#3d525e" />
+<use xlink:href="#standing" transform="translate(147 14.64) scale(0.91500) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="562" y="562" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="middle">胸上</text>
+<defs><clipPath id="crop4"><rect x="0" y="0" width="340" height="183"/></clipPath></defs>
+<g transform="translate(28 592)">
+<g clip-path="url(#crop4)">
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#344553" stroke="none" stroke-width="2"/>
+<path d="M0 0H345L125 201H0Z" stroke="none" stroke-width="0" fill="#3d525e" />
+<use xlink:href="#standing" transform="translate(158 9.47) scale(1.57759) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="198" y="812" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="middle">脸部特写</text>
+<defs><clipPath id="crop5"><rect x="0" y="0" width="340" height="183"/></clipPath></defs>
+<g transform="translate(392 592)">
+<g clip-path="url(#crop5)">
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#2d3d47" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="#344553" stroke="none" stroke-width="2"/>
+<path d="M0 0H345L125 201H0Z" stroke="none" stroke-width="0" fill="#3d525e" />
+<use xlink:href="#standing" transform="translate(87.32 -154.11) scale(4.81579) rotate(0)"/>
+</g>
+<rect x="0" y="0" width="340" height="183" rx="0" fill="none" stroke="#43505b" stroke-width="2"/>
+</g>
+<text x="562" y="812" font-size="26" font-weight="600" fill="#e8e8e8" text-anchor="middle">大特写 · 眼睛</text>
+</g></svg>
