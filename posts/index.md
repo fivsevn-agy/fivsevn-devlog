@@ -47,6 +47,8 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
+- 2026.12.27 [地域刻板印象究竟有多少事实依据？](2026/12/posts-2026-regional-stereotypes-001/index.md)
+
 - 2026.12.26 [◇ 讲故事如何影响网络对话？](2026/12/posts-2026-stories-online-conversations-001/index.md)
 
 - 2026.12.24 [影视分镜与镜头组接（中英日术语对照）｜ChatGPT 写给五月七日的指导笔记](2026/12/posts-2026-shot-design-editing-001/index.md)
