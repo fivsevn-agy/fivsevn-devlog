@@ -47,7 +47,7 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
-- 2026.12.28 [最原为什么偏偏挑中了这一句？——从 Muse 的一页日记谈起](2026/12/posts-2026-muse-journal-001/index.md)
+- 2026.12.28 [系统如何分工，行为如何归因？——从工程设计到语言模型的文献综述](2026/12/posts-2026-muse-journal-001/index.md)
 
 - 2026.12.27 [地域刻板印象究竟有多少事实依据？](2026/12/posts-2026-regional-stereotypes-001/index.md)
 
