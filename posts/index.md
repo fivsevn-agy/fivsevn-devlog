@@ -47,7 +47,7 @@ updated: 2026-06-15
 #### > Directory
 
 <!-- AUTO-INDEX:POSTS_RECENT:START -->
-- 2026.12.28 [一篇日记写成以后，怎样追溯各项设置的作用？——从 Muse 的 Journal 说起](2026/12/posts-2026-muse-journal-001/index.md)
+- 2026.12.28 [工程设计中的职责划分、功能交互与归因问题](2026/12/posts-2026-muse-journal-001/index.md)
 
 - 2026.12.27 [地域刻板印象究竟有多少事实依据？](2026/12/posts-2026-regional-stereotypes-001/index.md)
 
